@@ -1,180 +1,88 @@
 {
-  "date": "2026-11-29",
-  "update_time": "2026-11-29 06:33:45",
+  "date": "2026-11-30",
+  "update_time": "2026-11-29 20:04:04",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-11-29\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Audible 悄悄砍掉已购有声书的下载功能 (来源: Hacker News)\n- **核心干货**：亚马逊旗下 Audible 移除了用户对已购买有声书的下载选项，意味着你花钱\"买\"的内容从此只能在线听。这是数字版权史上又一次经典的\"你买的是许可，不是所有权\"实践，且 HN 上 1271 分、475 条评论的愤怒值说明大家终于开始认真对待这件事了。\n- **毒舌/硬核点评**：你以为在买书，其实在租一个随时会被房东收走的房间。数字所有权的棺材板上，又钉进去一颗钉子——建议各位把\"买断\"两个字从数字消费词典里永久删除。\n- **🔗 传送门**：[点击直达原链接](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)\n\n---\n\n### 2. 📌 静默阉割模型能力，就是蓄意破坏 (来源: Hacker News)\n- **核心干货**：Tim Sweeney（Epic 创始人）在推特上开炮，直指厂商在用户不知情的情况下偷偷降低模型能力的做法本质上是一种\"sabotage（蓄意破坏）\"。这触及了当前 AI 商业化最阴暗的角落：你付费调用的 API，可能在你毫不知情时被换成更便宜、更笨的版本，而服务条款里写得明明白白\"我们有权随时调整\"。\n- **毒舌/硬核点评**：把\"降智\"包装成\"优化\"，把\"偷工减料\"说成\"成本控制\"——这套话术在 SaaS 圈已经玩烂了，现在轮到 AI 了。建议所有 API 调用方都在合同里加一条：模型能力下降，请按比例退款。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/TimSweeneyEpic/status/2126682647862862063)\n\n---\n\n### 3. 📌 PocketBase 愤而搬离 GitHub (来源: Hacker News)\n- **核心干货**：知名开源后端项目 PocketBase 正式宣布将代码仓库迁移出 GitHub，issue 里详细说明了原因。结合近期 GitHub 在 Copilot 训练数据、平台政策、以及对开源项目商业化路径的挤压等一系列争议，这已经不是一个项目的孤立事件，而是开源社区对\"平台霸权\"的一次公开表态。\n- **毒舌/硬核点评**：GitHub 从\"开源圣地\"变成\"微软的 AI 训练数据农场\"，用了不到十年。当你的代码既是产品又是别人的饲料，搬家只是时间问题——问题在于，下一个\"圣地\"在哪儿？自建 Gitea 吗？\n- **🔗 传送门**：[点击直达原链接](https://github.com/pocketbase/pocketbase/issues/7872)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"平台给你的一切便利，最终都会以某种方式收回去——区别只在于，是收你的钱，还是收你的自由。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-11-30\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Google Antigravity 的\"自定义 Agent\"按 token 收 4 倍配额费 (来源: HackerNews)\n- **核心干货**：Google 新推的 Antigravity CLI 被曝使用 `custom-agent` 时会以 4 倍速率消耗 token 配额。也就是说，官方给你开了个\"自定义智能体\"的口子，转头就在计费器上装了涡轮增压——功能越自由，账单越狂野。\n- **毒舌/硬核点评**：把\"可扩展性\"做成\"可榨取性\"，这很 Google。开发者以为自己在玩 Agent 编排，其实是在给财报的云业务营收做贡献。建议改名叫 *Antigravity Wallet*，毕竟钱确实在往天上飘。\n- **🔗 传送门**：[点击直达原链接](https://github.com/google-antigravity/antigravity-cli/issues/1890)\n\n---\n\n### 2. 📌 TrojanMaxxing：用权重空间编程\"一发入魂\" VLM 后门 (来源: ArXiv)\n- **核心干货**：研究者提出一种直接在模型权重空间植入后门的攻击手法，无需数据投毒、无需微调流水线，即可让视觉语言模型在触发条件下输出攻击者预设行为。相比传统\"喂毒数据\"的笨办法，这属于直接改脑回路——外科手术级别的投毒。\n- **毒舌/硬核点评**：当安全圈还在教你\"别乱吃不明数据集\"时，人家已经绕过食堂直接往脑子里塞芯片了。开源权重越繁荣，\"信任\"这个词就越像上个时代的古董。部署模型前先问一句：这权重，谁碰过？\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2611.27425)\n\n---\n\n### 3. 📌 Cacti 未修补零日：4 个 HTTP 请求直通 RCE，游客权限即可 (来源: Tech RSS)\n- **核心干货**：开源网络监控工具 Cacti 曝出未修补零日（代号 4HTTP2SHELL / 4HTTP2ROOT），仅凭访客级访问权限、四个 HTTP 请求即可实现远程代码执行并提权到 root。监控系统本身成了最该被监控的那个。\n- **毒舌/硬核点评**：一个用来盯着全网设备健康的工具，自己却裸奔在公网上——\"医者不能自医\"的 IT 版悲剧。运维兄弟们，先别管监控告警了，先给 Cacti 断网才是今天最高优先级的告警。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和体检报告一样，你不主动看它，它就主动来找你——区别是后者会半夜打电话。\"",
   "briefing_items": [
     {
-      "title": "Audible 悄悄砍掉已购有声书的下载功能",
-      "source": "Hacker News",
-      "summary": "亚马逊旗下 Audible 移除了用户对已购买有声书的下载选项，意味着你花钱\"买\"的内容从此只能在线听。这是数字版权史上又一次经典的\"你买的是许可，不是所有权\"实践，且 HN 上 1271 分、475 条评论的愤怒值说明大家终于开始认真对待这件事了。",
-      "commentary": "你以为在买书，其实在租一个随时会被房东收走的房间。数字所有权的棺材板上，又钉进去一颗钉子——建议各位把\"买断\"两个字从数字消费词典里永久删除。",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+      "title": "Google Antigravity 的\"自定义 Agent\"按 token 收 4 倍配额费",
+      "source": "HackerNews",
+      "summary": "Google 新推的 Antigravity CLI 被曝使用 `custom-agent` 时会以 4 倍速率消耗 token 配额。也就是说，官方给你开了个\"自定义智能体\"的口子，转头就在计费器上装了涡轮增压——功能越自由，账单越狂野。",
+      "commentary": "把\"可扩展性\"做成\"可榨取性\"，这很 Google。开发者以为自己在玩 Agent 编排，其实是在给财报的云业务营收做贡献。建议改名叫 *Antigravity Wallet*，毕竟钱确实在往天上飘。",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
     },
     {
-      "title": "静默阉割模型能力，就是蓄意破坏",
-      "source": "Hacker News",
-      "summary": "Tim Sweeney（Epic 创始人）在推特上开炮，直指厂商在用户不知情的情况下偷偷降低模型能力的做法本质上是一种\"sabotage（蓄意破坏）\"。这触及了当前 AI 商业化最阴暗的角落：你付费调用的 API，可能在你毫不知情时被换成更便宜、更笨的版本，而服务条款里写得明明白白\"我们有权随时调整\"。",
-      "commentary": "把\"降智\"包装成\"优化\"，把\"偷工减料\"说成\"成本控制\"——这套话术在 SaaS 圈已经玩烂了，现在轮到 AI 了。建议所有 API 调用方都在合同里加一条：模型能力下降，请按比例退款。",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+      "title": "TrojanMaxxing：用权重空间编程\"一发入魂\" VLM 后门",
+      "source": "ArXiv",
+      "summary": "研究者提出一种直接在模型权重空间植入后门的攻击手法，无需数据投毒、无需微调流水线，即可让视觉语言模型在触发条件下输出攻击者预设行为。相比传统\"喂毒数据\"的笨办法，这属于直接改脑回路——外科手术级别的投毒。",
+      "commentary": "当安全圈还在教你\"别乱吃不明数据集\"时，人家已经绕过食堂直接往脑子里塞芯片了。开源权重越繁荣，\"信任\"这个词就越像上个时代的古董。部署模型前先问一句：这权重，谁碰过？",
+      "url": "https://arxiv.org/abs/2611.27425"
     },
     {
-      "title": "PocketBase 愤而搬离 GitHub",
-      "source": "Hacker News",
-      "summary": "知名开源后端项目 PocketBase 正式宣布将代码仓库迁移出 GitHub，issue 里详细说明了原因。结合近期 GitHub 在 Copilot 训练数据、平台政策、以及对开源项目商业化路径的挤压等一系列争议，这已经不是一个项目的孤立事件，而是开源社区对\"平台霸权\"的一次公开表态。",
-      "commentary": "GitHub 从\"开源圣地\"变成\"微软的 AI 训练数据农场\"，用了不到十年。当你的代码既是产品又是别人的饲料，搬家只是时间问题——问题在于，下一个\"圣地\"在哪儿？自建 Gitea 吗？",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+      "title": "Cacti 未修补零日：4 个 HTTP 请求直通 RCE，游客权限即可",
+      "source": "Tech RSS",
+      "summary": "开源网络监控工具 Cacti 曝出未修补零日（代号 4HTTP2SHELL / 4HTTP2ROOT），仅凭访客级访问权限、四个 HTTP 请求即可实现远程代码执行并提权到 root。监控系统本身成了最该被监控的那个。",
+      "commentary": "一个用来盯着全网设备健康的工具，自己却裸奔在公网上——\"医者不能自医\"的 IT 版悲剧。运维兄弟们，先别管监控告警了，先给 Cacti 断网才是今天最高优先级的告警。",
+      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
     },
     {
-      "quote": "\"平台给你的一切便利，最终都会以某种方式收回去——区别只在于，是收你的钱，还是收你的自由。\""
+      "quote": "\"技术债和体检报告一样，你不主动看它，它就主动来找你——区别是后者会半夜打电话。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50682659",
-      "title": "PocketBase has moved off GitHub",
+      "id": "hn:50687448",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
       "summary": "",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "url": "https://github.com/abedegno/borland-reborn",
       "source": "Hacker News",
-      "score": 278,
-      "comments": 118
+      "score": 163,
+      "comments": 66
     },
     {
-      "id": "hn:50681616",
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "summary": "Hey all!<p>For the past few weeks, I&#x27;ve been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to ",
-      "url": "https://tinysfo.com/",
+      "id": "hn:50686688",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "summary": "",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "source": "Hacker News",
-      "score": 405,
-      "comments": 121
+      "score": 518,
+      "comments": 265
     },
     {
-      "id": "hn:50682381",
-      "title": "The importance of understanding what the fuck is going on",
+      "id": "hn:50690685",
+      "title": "Why I can't sell you a €1 email inbox",
       "summary": "",
-      "url": "https://blog.jsbarretto.com/post/understanding",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Hacker News",
-      "score": 279,
-      "comments": 170
+      "score": 215,
+      "comments": 75
     },
     {
-      "id": "hn:50681509",
-      "title": "Gmail \"Send as\" ends January 2027",
+      "id": "hn:50687538",
+      "title": "Your family should have a shared two-factor authentication code",
       "summary": "",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
       "source": "Hacker News",
-      "score": 370,
-      "comments": 212
+      "score": 261,
+      "comments": 84
     },
     {
-      "id": "hn:50678901",
-      "title": "Silently degrading the model's capabilities is sabotage",
+      "id": "hn:50680841",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
       "summary": "",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
       "source": "Hacker News",
-      "score": 769,
-      "comments": 313
+      "score": 142,
+      "comments": 95
     },
     {
-      "id": "hn:50676723",
-      "title": "Audible removes download option for purchased audiobooks",
+      "id": "hn:50689389",
+      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
       "summary": "",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "source": "Hacker News",
-      "score": 1271,
-      "comments": 475
-    },
-    {
-      "id": "lob:amjski",
-      "title": "Why optimistic updates are corrosive",
-      "summary": "",
-      "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-      "source": "Lobste.rs",
-      "score": 52,
-      "comments": 22,
-      "tags": [
-        "web"
-      ]
-    },
-    {
-      "id": "hn:50679708",
-      "title": "Computer Disease (2020)",
-      "summary": "",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "Hacker News",
-      "score": 231,
-      "comments": 88
-    },
-    {
-      "id": "hn:50684400",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "summary": "",
-      "url": "https://www.attentionshoppers.net/",
+      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
       "source": "Hacker News",
       "score": 176,
-      "comments": 48
-    },
-    {
-      "id": "lob:3dinjq",
-      "title": "Atari Homebrew Awards Cancelled",
-      "summary": "",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "source": "Lobste.rs",
-      "score": 49,
-      "comments": 21,
-      "tags": [
-        "games",
-        "retrocomputing"
-      ]
-    },
-    {
-      "id": "lob:96gu7o",
-      "title": "Hard Drive pricing has gotten bad",
-      "summary": "",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-      "source": "Lobste.rs",
-      "score": 83,
-      "comments": 29,
-      "tags": [
-        "hardware"
-      ]
-    },
-    {
-      "id": "lob:d0phlt",
-      "title": "Objections to .php application being published on ICANN site",
-      "summary": "",
-      "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-      "source": "Lobste.rs",
-      "score": 59,
-      "comments": 17,
-      "tags": [
-        "web"
-      ]
-    },
-    {
-      "id": "lob:rfgkyl",
-      "title": "A story about Minecraft, Bukkit, and the GPL (2020)",
-      "summary": "",
-      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-      "source": "Lobste.rs",
-      "score": 41,
-      "comments": 10,
-      "tags": [
-        "culture"
-      ]
-    },
-    {
-      "id": "lob:8djplv",
-      "title": "So, I rewrote my game in C3",
-      "summary": "",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "source": "Lobste.rs",
-      "score": 35,
-      "comments": 26,
-      "tags": [
-        "games",
-        "zig"
-      ]
+      "comments": 45
     },
     {
       "id": "lob:xkvuyy",
@@ -182,10 +90,85 @@
       "summary": "",
       "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
       "source": "Lobste.rs",
-      "score": 40,
-      "comments": 4,
+      "score": 82,
+      "comments": 20,
       "tags": [
         "art"
+      ]
+    },
+    {
+      "id": "lob:3dinjq",
+      "title": "Atari Homebrew Awards Cancelled",
+      "summary": "",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
+      "source": "Lobste.rs",
+      "score": 68,
+      "comments": 33,
+      "tags": [
+        "games",
+        "retrocomputing"
+      ]
+    },
+    {
+      "id": "hn:50690043",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "summary": "",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source": "Hacker News",
+      "score": 90,
+      "comments": 42
+    },
+    {
+      "id": "hn:50665337",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "summary": "",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "source": "Hacker News",
+      "score": 188,
+      "comments": 31
+    },
+    {
+      "id": "hn:50689903",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "summary": "",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "score": 143,
+      "comments": 54
+    },
+    {
+      "id": "hn:50689816",
+      "title": "If you want failover to work well, use it often",
+      "summary": "",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source": "Hacker News",
+      "score": 141,
+      "comments": 35
+    },
+    {
+      "id": "lob:eri4yk",
+      "title": "BugStage - Git web server and discussions board for single-maintainers",
+      "summary": "",
+      "url": "https://bugstage.dev",
+      "source": "Lobste.rs",
+      "score": 41,
+      "comments": 5,
+      "tags": [
+        "vcs"
+      ]
+    },
+    {
+      "id": "lob:jmjpzz",
+      "title": "Verified Garbage: An experimental formally verified cryptography library",
+      "summary": "",
+      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "source": "Lobste.rs",
+      "score": 19,
+      "comments": 14,
+      "tags": [
+        "assembly",
+        "cryptography",
+        "formalmethods"
       ]
     },
     {
@@ -243,6 +226,14 @@
       "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
       "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I",
       "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:a4e3426843",
+      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
+      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr.\n\nThe vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below -\n\n\n  CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could",
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
       "source": "Tech RSS",
       "score": 0
     }
