@@ -1,140 +1,61 @@
 {
   "date": "2026-11-30",
-  "update_time": "2026-11-29 20:04:04",
+  "update_time": "2026-11-30 07:14:32",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-11-30\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Google Antigravity 的\"自定义 Agent\"按 token 收 4 倍配额费 (来源: HackerNews)\n- **核心干货**：Google 新推的 Antigravity CLI 被曝使用 `custom-agent` 时会以 4 倍速率消耗 token 配额。也就是说，官方给你开了个\"自定义智能体\"的口子，转头就在计费器上装了涡轮增压——功能越自由，账单越狂野。\n- **毒舌/硬核点评**：把\"可扩展性\"做成\"可榨取性\"，这很 Google。开发者以为自己在玩 Agent 编排，其实是在给财报的云业务营收做贡献。建议改名叫 *Antigravity Wallet*，毕竟钱确实在往天上飘。\n- **🔗 传送门**：[点击直达原链接](https://github.com/google-antigravity/antigravity-cli/issues/1890)\n\n---\n\n### 2. 📌 TrojanMaxxing：用权重空间编程\"一发入魂\" VLM 后门 (来源: ArXiv)\n- **核心干货**：研究者提出一种直接在模型权重空间植入后门的攻击手法，无需数据投毒、无需微调流水线，即可让视觉语言模型在触发条件下输出攻击者预设行为。相比传统\"喂毒数据\"的笨办法，这属于直接改脑回路——外科手术级别的投毒。\n- **毒舌/硬核点评**：当安全圈还在教你\"别乱吃不明数据集\"时，人家已经绕过食堂直接往脑子里塞芯片了。开源权重越繁荣，\"信任\"这个词就越像上个时代的古董。部署模型前先问一句：这权重，谁碰过？\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2611.27425)\n\n---\n\n### 3. 📌 Cacti 未修补零日：4 个 HTTP 请求直通 RCE，游客权限即可 (来源: Tech RSS)\n- **核心干货**：开源网络监控工具 Cacti 曝出未修补零日（代号 4HTTP2SHELL / 4HTTP2ROOT），仅凭访客级访问权限、四个 HTTP 请求即可实现远程代码执行并提权到 root。监控系统本身成了最该被监控的那个。\n- **毒舌/硬核点评**：一个用来盯着全网设备健康的工具，自己却裸奔在公网上——\"医者不能自医\"的 IT 版悲剧。运维兄弟们，先别管监控告警了，先给 Cacti 断网才是今天最高优先级的告警。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和体检报告一样，你不主动看它，它就主动来找你——区别是后者会半夜打电话。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-11-30\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 20亿条凭据裸奔在公网数据库 (来源: HackerNews)\n- **核心干货**：ExpressVPN 研究团队发现一个公开可访问的数据库，里面躺着近20亿条账号密码/凭据。不是被\"黑\"出来的，是压根没人给它上锁——属于把家门拆了还贴张纸条说\"欢迎光临\"。\n- **毒舌/硬核点评**：每次这种新闻底下都有人说\"反正我的密码早泄露八百回了\"。对，这就是问题所在——泄露已成常态，但把20亿条堆在公网裸奔，属于把\"常态\"干成了\"行为艺术\"。\n- **🔗 传送门**：[点击直达原链接](https://www.expressvpn.com/research/2billion-credentials-exposed)\n\n---\n\n### 2. 📌 PocketRL：一张 RTX 5090 就能给 7B 模型做强化学习 (来源: ArXiv)\n- **核心干货**：RLVR（可验证奖励强化学习）是当下后训练大模型的主流套路，但吃显存、烧钱，把一堆研究者挡在门外。PocketRL 把内存开销压到单张消费级显卡（RTX 5090）就能跑 7B 模型的 RL 训练——科研平权，从显卡开始。\n- **毒舌/硬核点评**：前沿实验室烧几百万美元做的后训练，现在客厅里的游戏卡也能摸一摸了。当然，能跑通和能跑出 SOTA 是两码事，但至少\"入场券\"从 VIP 包厢降到了站票——对学术界来说，这比任何 benchmark 都值钱。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2611.37942v1)\n\n---\n\n### 3. 📌 业余天文爱好者 + Claude，找到一个矮行星候选体 (来源: HackerNews)\n- **核心干货**：Scientific American 报道，业余天文观测者借助 Claude 分析巡天数据，筛出一个潜在的矮行星候选体。AI 不再是\"帮你写邮件\"的玩具，而是开始参与真实的科学发现流程——数据挖掘、模式识别、候选筛选。\n- **毒舌/硬核点评**：以后发论文的致谢栏是不是得加一行\"感谢 Claude 老师不嫌我数据脏\"？玩笑归玩笑，这事的信号很明确：AI 的价值不在替你思考，而在替你干那些你一个人干不完的脏活累活，然后让你去干真正需要人脑的部分。\n- **🔗 传送门**：[点击直达原链接](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)\n\n---\n\n### 🗣️ 今日顶男金句\n> 别总等着\"工具成熟了再用\"，成熟是别人用出来的，不是等出来的——你等的那张显卡，早被人拿去训练下一个颠覆你的模型了。",
   "briefing_items": [
     {
-      "title": "Google Antigravity 的\"自定义 Agent\"按 token 收 4 倍配额费",
+      "title": "20亿条凭据裸奔在公网数据库",
       "source": "HackerNews",
-      "summary": "Google 新推的 Antigravity CLI 被曝使用 `custom-agent` 时会以 4 倍速率消耗 token 配额。也就是说，官方给你开了个\"自定义智能体\"的口子，转头就在计费器上装了涡轮增压——功能越自由，账单越狂野。",
-      "commentary": "把\"可扩展性\"做成\"可榨取性\"，这很 Google。开发者以为自己在玩 Agent 编排，其实是在给财报的云业务营收做贡献。建议改名叫 *Antigravity Wallet*，毕竟钱确实在往天上飘。",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+      "summary": "ExpressVPN 研究团队发现一个公开可访问的数据库，里面躺着近20亿条账号密码/凭据。不是被\"黑\"出来的，是压根没人给它上锁——属于把家门拆了还贴张纸条说\"欢迎光临\"。",
+      "commentary": "每次这种新闻底下都有人说\"反正我的密码早泄露八百回了\"。对，这就是问题所在——泄露已成常态，但把20亿条堆在公网裸奔，属于把\"常态\"干成了\"行为艺术\"。",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
     },
     {
-      "title": "TrojanMaxxing：用权重空间编程\"一发入魂\" VLM 后门",
+      "title": "PocketRL：一张 RTX 5090 就能给 7B 模型做强化学习",
       "source": "ArXiv",
-      "summary": "研究者提出一种直接在模型权重空间植入后门的攻击手法，无需数据投毒、无需微调流水线，即可让视觉语言模型在触发条件下输出攻击者预设行为。相比传统\"喂毒数据\"的笨办法，这属于直接改脑回路——外科手术级别的投毒。",
-      "commentary": "当安全圈还在教你\"别乱吃不明数据集\"时，人家已经绕过食堂直接往脑子里塞芯片了。开源权重越繁荣，\"信任\"这个词就越像上个时代的古董。部署模型前先问一句：这权重，谁碰过？",
-      "url": "https://arxiv.org/abs/2611.27425"
+      "summary": "RLVR（可验证奖励强化学习）是当下后训练大模型的主流套路，但吃显存、烧钱，把一堆研究者挡在门外。PocketRL 把内存开销压到单张消费级显卡（RTX 5090）就能跑 7B 模型的 RL 训练——科研平权，从显卡开始。",
+      "commentary": "前沿实验室烧几百万美元做的后训练，现在客厅里的游戏卡也能摸一摸了。当然，能跑通和能跑出 SOTA 是两码事，但至少\"入场券\"从 VIP 包厢降到了站票——对学术界来说，这比任何 benchmark 都值钱。",
+      "url": "https://arxiv.org/abs/2611.37942v1"
     },
     {
-      "title": "Cacti 未修补零日：4 个 HTTP 请求直通 RCE，游客权限即可",
-      "source": "Tech RSS",
-      "summary": "开源网络监控工具 Cacti 曝出未修补零日（代号 4HTTP2SHELL / 4HTTP2ROOT），仅凭访客级访问权限、四个 HTTP 请求即可实现远程代码执行并提权到 root。监控系统本身成了最该被监控的那个。",
-      "commentary": "一个用来盯着全网设备健康的工具，自己却裸奔在公网上——\"医者不能自医\"的 IT 版悲剧。运维兄弟们，先别管监控告警了，先给 Cacti 断网才是今天最高优先级的告警。",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
+      "title": "业余天文爱好者 + Claude，找到一个矮行星候选体",
+      "source": "HackerNews",
+      "summary": "Scientific American 报道，业余天文观测者借助 Claude 分析巡天数据，筛出一个潜在的矮行星候选体。AI 不再是\"帮你写邮件\"的玩具，而是开始参与真实的科学发现流程——数据挖掘、模式识别、候选筛选。",
+      "commentary": "以后发论文的致谢栏是不是得加一行\"感谢 Claude 老师不嫌我数据脏\"？玩笑归玩笑，这事的信号很明确：AI 的价值不在替你思考，而在替你干那些你一个人干不完的脏活累活，然后让你去干真正需要人脑的部分。",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
     },
     {
-      "quote": "\"技术债和体检报告一样，你不主动看它，它就主动来找你——区别是后者会半夜打电话。\""
+      "quote": "别总等着\"工具成熟了再用\"，成熟是别人用出来的，不是等出来的——你等的那张显卡，早被人拿去训练下一个颠覆你的模型了。"
     }
   ],
   "candidates": [
-    {
-      "id": "hn:50687448",
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "summary": "",
-      "url": "https://github.com/abedegno/borland-reborn",
-      "source": "Hacker News",
-      "score": 163,
-      "comments": 66
-    },
-    {
-      "id": "hn:50686688",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "summary": "",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "source": "Hacker News",
-      "score": 518,
-      "comments": 265
-    },
-    {
-      "id": "hn:50690685",
-      "title": "Why I can't sell you a €1 email inbox",
-      "summary": "",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-      "source": "Hacker News",
-      "score": 215,
-      "comments": 75
-    },
-    {
-      "id": "hn:50687538",
-      "title": "Your family should have a shared two-factor authentication code",
-      "summary": "",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "source": "Hacker News",
-      "score": 261,
-      "comments": 84
-    },
-    {
-      "id": "hn:50680841",
-      "title": "\"This message has been on the screen for almost two hours now.\"",
-      "summary": "",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "source": "Hacker News",
-      "score": 142,
-      "comments": 95
-    },
-    {
-      "id": "hn:50689389",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "summary": "",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "source": "Hacker News",
-      "score": 176,
-      "comments": 45
-    },
-    {
-      "id": "lob:xkvuyy",
-      "title": "Knuth: Moratorium on Bug Reports",
-      "summary": "",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "source": "Lobste.rs",
-      "score": 82,
-      "comments": 20,
-      "tags": [
-        "art"
-      ]
-    },
-    {
-      "id": "lob:3dinjq",
-      "title": "Atari Homebrew Awards Cancelled",
-      "summary": "",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "source": "Lobste.rs",
-      "score": 68,
-      "comments": 33,
-      "tags": [
-        "games",
-        "retrocomputing"
-      ]
-    },
     {
       "id": "hn:50690043",
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
       "summary": "",
       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
       "source": "Hacker News",
-      "score": 90,
-      "comments": 42
+      "score": 231,
+      "comments": 111
     },
     {
-      "id": "hn:50665337",
-      "title": "The Math Behind Counter-Strike Surfing",
+      "id": "hn:50693569",
+      "title": "Post-quantum encryption adoption",
       "summary": "",
-      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "url": "https://radar.cloudflare.com/post-quantum",
       "source": "Hacker News",
-      "score": 188,
-      "comments": 31
+      "score": 211,
+      "comments": 93
     },
     {
-      "id": "hn:50689903",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "summary": "",
-      "url": "https://arxiv.org/abs/2611.27425",
+      "id": "hn:50693649",
+      "title": "Claude and I found a dwarf planet candidate",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...</a>",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "source": "Hacker News",
-      "score": 143,
-      "comments": 54
+      "score": 300,
+      "comments": 126
     },
     {
       "id": "hn:50689816",
@@ -142,8 +63,69 @@
       "summary": "",
       "url": "https://bencane.com/posts/2026-11-25-failover-often/",
       "source": "Hacker News",
-      "score": 141,
-      "comments": 35
+      "score": 377,
+      "comments": 89
+    },
+    {
+      "id": "hn:50689903",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "summary": "",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": "Hacker News",
+      "score": 224,
+      "comments": 71
+    },
+    {
+      "id": "hn:50693315",
+      "title": "Banned from Google?",
+      "summary": "",
+      "url": "https://bannedfromgoogle.com/",
+      "source": "Hacker News",
+      "score": 465,
+      "comments": 219
+    },
+    {
+      "id": "hn:50693701",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "summary": "",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "source": "Hacker News",
+      "score": 135,
+      "comments": 92
+    },
+    {
+      "id": "hn:50693617",
+      "title": "Self-hosted software development factory",
+      "summary": "",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source": "Hacker News",
+      "score": 130,
+      "comments": 54
+    },
+    {
+      "id": "lob:xkvuyy",
+      "title": "Knuth: Moratorium on Bug Reports",
+      "summary": "",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "source": "Lobste.rs",
+      "score": 93,
+      "comments": 20,
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "id": "lob:jjotej",
+      "title": "Post-quantum cryptography is breaking government censors",
+      "summary": "",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "source": "Lobste.rs",
+      "score": 85,
+      "comments": 4,
+      "tags": [
+        "cryptography",
+        "networking"
+      ]
     },
     {
       "id": "lob:eri4yk",
@@ -151,89 +133,113 @@
       "summary": "",
       "url": "https://bugstage.dev",
       "source": "Lobste.rs",
-      "score": 41,
-      "comments": 5,
+      "score": 50,
+      "comments": 7,
       "tags": [
         "vcs"
       ]
     },
     {
-      "id": "lob:jmjpzz",
-      "title": "Verified Garbage: An experimental formally verified cryptography library",
+      "id": "hn:50695539",
+      "title": "Sudoku's Hidden Rule",
       "summary": "",
-      "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "Hacker News",
+      "score": 126,
+      "comments": 58
+    },
+    {
+      "id": "lob:i4igjb",
+      "title": "Would you reconsider your Tufte CSS sidenotes?",
+      "summary": "",
+      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
       "source": "Lobste.rs",
-      "score": 19,
-      "comments": 14,
+      "score": 37,
+      "comments": 8,
       "tags": [
-        "assembly",
-        "cryptography",
-        "formalmethods"
+        "a11y",
+        "css",
+        "design"
       ]
     },
     {
-      "id": "arxiv:2611.34935v1",
-      "title": "Can image generation help visual reasoning? An empirical study",
-      "summary": "Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and gene",
-      "url": "https://arxiv.org/abs/2611.34935v1",
+      "id": "arxiv:2611.37957v1",
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Mor",
+      "url": "https://arxiv.org/abs/2611.37957v1",
       "source": "ArXiv",
       "categories": [
-        "cs.LG",
-        "cs.CL",
-        "cs.CV"
-      ],
-      "arxiv_id": "2611.34935v1"
-    },
-    {
-      "id": "arxiv:2611.34928v1",
-      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-      "summary": "Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning T",
-      "url": "https://arxiv.org/abs/2611.34928v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
         "cs.AI",
-        "cs.LG"
+        "cs.CL"
       ],
-      "arxiv_id": "2611.34928v1"
+      "arxiv_id": "2611.37957v1"
     },
     {
-      "id": "arxiv:2611.34920v1",
-      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-      "summary": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in ",
-      "url": "https://arxiv.org/abs/2611.34920v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "arxiv_id": "2611.34920v1"
-    },
-    {
-      "id": "arxiv:2611.34887v1",
-      "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
-      "summary": "Decision trees are among the most well-known interpretable models in Machine Learning. Over the years, a wide variety of strategies have been proposed to define split conditions within the greedy learning framework, aiming to guide instance routing and enhance predictive performance. These strategie",
-      "url": "https://arxiv.org/abs/2611.34887v1",
+      "id": "arxiv:2611.37942v1",
+      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
+      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-effi",
+      "url": "https://arxiv.org/abs/2611.37942v1",
       "source": "ArXiv",
       "categories": [
         "cs.LG",
-        "cs.AI"
+        "cs.CL"
       ],
-      "arxiv_id": "2611.34887v1"
+      "arxiv_id": "2611.37942v1"
     },
     {
-      "id": "rss:7fbb7e5b84",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.\n\n\"I",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "arxiv:2611.37934v1",
+      "title": "A Quantum Duality for Grokking Transformers",
+      "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chao",
+      "url": "https://arxiv.org/abs/2611.37934v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cond-mat.dis-nn",
+        "cs.AI",
+        "hep-th",
+        "quant-ph"
+      ],
+      "arxiv_id": "2611.37934v1"
     },
     {
-      "id": "rss:a4e3426843",
-      "title": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "summary": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr.\n\nThe vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below -\n\n\n  CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could",
-      "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html",
+      "id": "hn:50635246",
+      "title": "New York Ban AI Chatbot Toys for 5 Years",
+      "summary": "",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "source": "Hacker News",
+      "score": 103,
+      "comments": 45
+    },
+    {
+      "id": "lob:abzfxx",
+      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "summary": "<p>Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\".</p>\n<p>I'm not a physicist;",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "source": "Lobste.rs",
+      "score": 25,
+      "comments": 6,
+      "tags": [
+        "compsci"
+      ]
+    },
+    {
+      "id": "arxiv:2611.37936v1",
+      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a pub",
+      "url": "https://arxiv.org/abs/2611.37936v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2611.37936v1"
+    },
+    {
+      "id": "rss:38a6c013a9",
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
       "source": "Tech RSS",
       "score": 0
     }
