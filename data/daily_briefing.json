@@ -1,85 +1,52 @@
 {
   "date": "2026-12-01",
-  "update_time": "2026-12-01 01:22:03",
+  "update_time": "2026-12-01 15:10:24",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-01\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Nvdriver：用 Rust 从零手搓的 NVIDIA 开源内核驱动 (来源: HackerNews)\n- **核心干货**：一个 clean-room（无参考闭源代码污染风险）的 Rust 实现，直接绕开 NVIDIA 官方那坨臃肿的闭源 blob，为 Linux 内核提供 GPU 驱动。痛点是 Linux 用户被老黄生态绑架多年、驱动质量全看官方心情；这事儿的价值在于它可能是\"开源显卡栈\"真正能落地的一条新路径。\n- **毒舌/硬核点评**：老黄的闭源驱动就像家里那位不干家务还挑食的远房亲戚——你骂归骂，日子还得过。现在有人拿 Rust 重写一遍，先别急着感动，能跑通 4K 桌面再说；但方向值得一个 respect，至少比每年在论坛里哀嚎\"Wayland 又崩了\"有建设性。\n- **🔗 传送门**：[点击直达原链接](https://github.com/QuixiAI/nvdriver)\n\n---\n\n### 2. 📌 Anthropic 疑似攻破抗量子格密码，CIRG 已发初步评估 (来源: HackerNews / Guardian)\n- **核心干货**：Anthropic 被曝出在格密码（lattice cryptography）上取得密码分析级突破——而这正是 NIST 后量子标准（Kyber 等）赖以生存的数学地基。配套还有一篇关于\"格上量子准多项式算法\"的论文流出，CIRG 已出面做初步评估。如果属实，整个\"抗量子加密\"产业的安全叙事要重新洗牌。\n- **毒舌/硬核点评**：昨天还在给客户画饼\"后量子迁移\"的安全厂商，今天可能得连夜改 PPT。最黑色幽默的是：一边是 Dario 发长文喊\"我们要放慢 AI 前沿\"，一边自家团队可能把密码学前沿给掀了——这叫\"我减速，但我顺手把全世界的锁换了\"。\n- **🔗 传送门**：[点击直达原链接](https://cirg.org/statements/1/?dedupe)\n\n---\n\n### 3. 📌 PocketRL：一张 RTX 5090 就能给 7B 模型做 RL 训练 (来源: ArXiv)\n- **核心干货**：把 RLVR（可验证奖励强化学习）的内存开销压下来，让研究者用单张消费级显卡就能对 7B 模型做后训练。这直接砍掉了\"强化学习微调=烧钱大厂专属\"的护城河，论文作者、小团队、独立 hacker 终于能自己动手调 agent 了。\n- **毒舌/硬核点评**：过去做 RLHF 微调的门槛是\"你得先有一台能买得起小城市一套房的机器\"，现在门槛降到\"一张首发抢到的 5090\"。技术民主化从来不是靠喊口号，是靠这种把显存占用摁在地上摩擦的工程脏活。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2611.37942v1)\n\n---\n\n### 🗣️ 今日顶男金句\n**\"当别人还在争论要不要给 AI 踩刹车时，真正的高手已经在研究怎么用一张显卡把方向盘自己焊上。\"**",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-01\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 格密码研究初步评估 (来源: Hacker News)\n- **核心干货**：密码学界的\"地震预警\"。社区对 Anthropic 在格密码（Lattice Cryptography）方向的最新发现做了初步评估，核心争议点在于其研究是否对现有格基加密方案（如 Kyber/ML-KEM 这类后量子标准）构成实质性威胁。HN 上 737 分、384 条评论的讨论热度说明——这不是学术八卦，是让整个安全圈半夜爬起来的那种东西。\n- **毒舌/硬核点评**：后量子密码的棺材板刚钉上，Anthropic 就来敲钉子了。建议所有把\"抗量子\"写进 PPT 的厂商先别急着融资，等这波评估结论落地再说——毕竟密码学界的\"初步评估\"往往等于\"我们也很慌\"。\n- **🔗 传送门**：[点击直达原链接](https://cirg.org/statements/1/)\n\n---\n\n### 2. 📌 Cloudflare 开源 Clairic 模型权重 (来源: Hacker News)\n- **核心干货**：Cloudflare 把 Clairic 系统的一套抽取/解析模型直接开源放权重了。对做数据管道、日志解析、结构化提取的团队来说，这是白捡的基建——不用再从零训一个抽取模型，直接拿工业级权重微调。Cloudflare 这步棋本质是把\"数据入口\"的护城河再挖深一层：模型免费，流量和场景归我。\n- **毒舌/硬核点评**：又一家云厂商用\"开源\"做客户获取。权重给你，推理账单归它——这套路比健身房年卡还熟。但话说回来，白嫖工业级抽取模型，这便宜不占白不占。\n- **🔗 传送门**：[点击直达原链接](https://blog.cloudflare.com/open-clairic/)\n\n---\n\n### 3. 📌 Roc 语言发布 v0.1.0：八年磨一剑 (来源: Lobste.rs)\n- **核心干货**：Richard Feldman 的 Roc 终于憋出 0.1.0，距离项目启动整整八年。Roc 主打\"快速、友好、函数式\"，试图在 Rust 的性能与 Elm 的开发体验之间找第三条路。0.1.0 意味着 API 开始趋于稳定，是时候认真评估它能不能进你的技术选型清单了——尤其是那些被 Rust 借用检查器折磨到想转行的团队。\n- **毒舌/硬核点评**：八年发一个 0.1.0，这发布节奏比某些大厂的\"即将到来\"还克制。但正经说，愿意花八年打磨一门语言的人，比花八天套壳一个\"AI 编程语言\"的靠谱一万倍。函数式原教旨主义者可以开始狂欢了，前提是你能说服老板不用 Rust。\n- **🔗 传送门**：[点击直达原链接](https://rtfeldman.com/roc-0.1.0)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"八年的 0.1.0 胜过八天的 1.0——技术这行，愿意慢的人，往往最后跑得最快。\"",
   "briefing_items": [
     {
-      "title": "Nvdriver：用 Rust 从零手搓的 NVIDIA 开源内核驱动",
-      "source": "HackerNews",
-      "summary": "一个 clean-room（无参考闭源代码污染风险）的 Rust 实现，直接绕开 NVIDIA 官方那坨臃肿的闭源 blob，为 Linux 内核提供 GPU 驱动。痛点是 Linux 用户被老黄生态绑架多年、驱动质量全看官方心情；这事儿的价值在于它可能是\"开源显卡栈\"真正能落地的一条新路径。",
-      "commentary": "老黄的闭源驱动就像家里那位不干家务还挑食的远房亲戚——你骂归骂，日子还得过。现在有人拿 Rust 重写一遍，先别急着感动，能跑通 4K 桌面再说；但方向值得一个 respect，至少比每年在论坛里哀嚎\"Wayland 又崩了\"有建设性。",
-      "url": "https://github.com/QuixiAI/nvdriver"
+      "title": "Anthropic 格密码研究初步评估",
+      "source": "Hacker News",
+      "summary": "密码学界的\"地震预警\"。社区对 Anthropic 在格密码（Lattice Cryptography）方向的最新发现做了初步评估，核心争议点在于其研究是否对现有格基加密方案（如 Kyber/ML-KEM 这类后量子标准）构成实质性威胁。HN 上 737 分、384 条评论的讨论热度说明——这不是学术八卦，是让整个安全圈半夜爬起来的那种东西。",
+      "commentary": "后量子密码的棺材板刚钉上，Anthropic 就来敲钉子了。建议所有把\"抗量子\"写进 PPT 的厂商先别急着融资，等这波评估结论落地再说——毕竟密码学界的\"初步评估\"往往等于\"我们也很慌\"。",
+      "url": "https://cirg.org/statements/1/"
     },
     {
-      "title": "Anthropic 疑似攻破抗量子格密码，CIRG 已发初步评估",
-      "source": "HackerNews / Guardian",
-      "summary": "Anthropic 被曝出在格密码（lattice cryptography）上取得密码分析级突破——而这正是 NIST 后量子标准（Kyber 等）赖以生存的数学地基。配套还有一篇关于\"格上量子准多项式算法\"的论文流出，CIRG 已出面做初步评估。如果属实，整个\"抗量子加密\"产业的安全叙事要重新洗牌。",
-      "commentary": "昨天还在给客户画饼\"后量子迁移\"的安全厂商，今天可能得连夜改 PPT。最黑色幽默的是：一边是 Dario 发长文喊\"我们要放慢 AI 前沿\"，一边自家团队可能把密码学前沿给掀了——这叫\"我减速，但我顺手把全世界的锁换了\"。",
-      "url": "https://cirg.org/statements/1/?dedupe"
+      "title": "Cloudflare 开源 Clairic 模型权重",
+      "source": "Hacker News",
+      "summary": "Cloudflare 把 Clairic 系统的一套抽取/解析模型直接开源放权重了。对做数据管道、日志解析、结构化提取的团队来说，这是白捡的基建——不用再从零训一个抽取模型，直接拿工业级权重微调。Cloudflare 这步棋本质是把\"数据入口\"的护城河再挖深一层：模型免费，流量和场景归我。",
+      "commentary": "又一家云厂商用\"开源\"做客户获取。权重给你，推理账单归它——这套路比健身房年卡还熟。但话说回来，白嫖工业级抽取模型，这便宜不占白不占。",
+      "url": "https://blog.cloudflare.com/open-clairic/"
     },
     {
-      "title": "PocketRL：一张 RTX 5090 就能给 7B 模型做 RL 训练",
-      "source": "ArXiv",
-      "summary": "把 RLVR（可验证奖励强化学习）的内存开销压下来，让研究者用单张消费级显卡就能对 7B 模型做后训练。这直接砍掉了\"强化学习微调=烧钱大厂专属\"的护城河，论文作者、小团队、独立 hacker 终于能自己动手调 agent 了。",
-      "commentary": "过去做 RLHF 微调的门槛是\"你得先有一台能买得起小城市一套房的机器\"，现在门槛降到\"一张首发抢到的 5090\"。技术民主化从来不是靠喊口号，是靠这种把显存占用摁在地上摩擦的工程脏活。",
-      "url": "https://arxiv.org/abs/2611.37942v1"
+      "title": "Roc 语言发布 v0.1.0：八年磨一剑",
+      "source": "Lobste.rs",
+      "summary": "Richard Feldman 的 Roc 终于憋出 0.1.0，距离项目启动整整八年。Roc 主打\"快速、友好、函数式\"，试图在 Rust 的性能与 Elm 的开发体验之间找第三条路。0.1.0 意味着 API 开始趋于稳定，是时候认真评估它能不能进你的技术选型清单了——尤其是那些被 Rust 借用检查器折磨到想转行的团队。",
+      "commentary": "八年发一个 0.1.0，这发布节奏比某些大厂的\"即将到来\"还克制。但正经说，愿意花八年打磨一门语言的人，比花八天套壳一个\"AI 编程语言\"的靠谱一万倍。函数式原教旨主义者可以开始狂欢了，前提是你能说服老板不用 Rust。",
+      "url": "https://rtfeldman.com/roc-0.1.0"
+    },
+    {
+      "quote": "\"八年的 0.1.0 胜过八天的 1.0——技术这行，愿意慢的人，往往最后跑得最快。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50698903",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "summary": "",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "Hacker News",
-      "score": 795,
-      "comments": 397
-    },
-    {
-      "id": "hn:50705136",
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "summary": "",
-      "url": "https://www.crowdgpt.net/",
-      "source": "Hacker News",
-      "score": 293,
-      "comments": 116
-    },
-    {
       "id": "hn:50707834",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "summary": "",
-      "url": "https://cirg.org/statements/1/?dedupe",
+      "url": "https://cirg.org/statements/1/",
       "source": "Hacker News",
-      "score": 269,
-      "comments": 173
+      "score": 737,
+      "comments": 384
     },
     {
-      "id": "hn:50701252",
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "summary": "See also \n<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F",
-      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-      "source": "Hacker News",
-      "score": 511,
-      "comments": 706
-    },
-    {
-      "id": "hn:50699609",
-      "title": "We Must Pace the Frontier, Part 2",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...</a>",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "source": "Hacker News",
-      "score": 360,
-      "comments": 710
-    },
-    {
-      "id": "hn:50699217",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "id": "hn:50707866",
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
       "summary": "",
-      "url": "https://weights-as-code.pages.dev/",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
       "source": "Hacker News",
-      "score": 478,
-      "comments": 157
+      "score": 558,
+      "comments": 400
     },
     {
       "id": "lob:bbo39t",
@@ -87,23 +54,47 @@
       "summary": "",
       "url": "https://rtfeldman.com/roc-0.1.0",
       "source": "Lobste.rs",
-      "score": 126,
-      "comments": 37,
+      "score": 164,
+      "comments": 50,
       "tags": [
         "release"
       ]
     },
     {
-      "id": "lob:thxyni",
-      "title": "“This message has been on the screen for almost two hours now.”",
+      "id": "hn:50710269",
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
       "summary": "",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "source": "Lobste.rs",
-      "score": 58,
-      "comments": 13,
-      "tags": [
-        "historical"
-      ]
+      "url": "https://blog.cloudflare.com/open-clairic/",
+      "source": "Hacker News",
+      "score": 233,
+      "comments": 47
+    },
+    {
+      "id": "hn:50714945",
+      "title": "Advent of Code 2026",
+      "summary": "",
+      "url": "https://adventofcode.com/2026",
+      "source": "Hacker News",
+      "score": 234,
+      "comments": 101
+    },
+    {
+      "id": "hn:50712373",
+      "title": "Bob's Company",
+      "summary": "",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "source": "Hacker News",
+      "score": 331,
+      "comments": 173
+    },
+    {
+      "id": "hn:50713966",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "summary": "",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "source": "Hacker News",
+      "score": 163,
+      "comments": 110
     },
     {
       "id": "lob:foohpo",
@@ -111,136 +102,144 @@
       "summary": "",
       "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
       "source": "Lobste.rs",
-      "score": 131,
-      "comments": 28,
+      "score": 142,
+      "comments": 30,
       "tags": [
         "email",
         "law"
       ]
     },
     {
-      "id": "lob:jjotej",
-      "title": "Post-quantum cryptography is breaking government censors",
+      "id": "lob:jm6vtf",
+      "title": "Now It Can Be Told",
       "summary": "",
-      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "url": "https://scottaaronson.blog/?p=10405",
       "source": "Lobste.rs",
-      "score": 138,
-      "comments": 8,
+      "score": 49,
+      "comments": 25,
       "tags": [
-        "cryptography",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "hn:50713342",
+      "title": "Goals don't work. Rely on your values",
+      "summary": "",
+      "url": "https://adam.ci/train/goals-do-not-work/",
+      "source": "Hacker News",
+      "score": 137,
+      "comments": 58
+    },
+    {
+      "id": "hn:50714812",
+      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+      "summary": "",
+      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+      "source": "Hacker News",
+      "score": 133,
+      "comments": 52
+    },
+    {
+      "id": "lob:5tvkbt",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "summary": "",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "Lobste.rs",
+      "score": 34,
+      "comments": 2,
+      "tags": [
+        "linux",
         "networking"
       ]
     },
     {
-      "id": "lob:i4igjb",
-      "title": "Would you reconsider your Tufte CSS sidenotes?",
+      "id": "hn:50713581",
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
       "summary": "",
-      "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
-      "source": "Lobste.rs",
-      "score": 51,
-      "comments": 13,
-      "tags": [
-        "a11y",
-        "css",
-        "design"
-      ]
-    },
-    {
-      "id": "hn:50707904",
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "summary": "",
-      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "url": "https://draftmux.raine.dev/",
       "source": "Hacker News",
-      "score": 142,
-      "comments": 57
+      "score": 103,
+      "comments": 34
     },
     {
-      "id": "lob:ckfcg1",
-      "title": "Advent of Code 2026",
-      "summary": "",
-      "url": "https://adventofcode.com/2026/",
-      "source": "Lobste.rs",
-      "score": 76,
-      "comments": 26,
-      "tags": [
-        "event",
-        "programming"
-      ]
-    },
-    {
-      "id": "hn:50706614",
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "summary": "",
-      "url": "https://usb2shell.com/",
-      "source": "Hacker News",
-      "score": 113,
-      "comments": 40
-    },
-    {
-      "id": "hn:50704063",
-      "title": "People must remain in control of the future",
-      "summary": "",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "source": "Hacker News",
-      "score": 132,
-      "comments": 206
-    },
-    {
-      "id": "hn:50707866",
-      "title": "Best Buy will officially sell physical media in stores again",
-      "summary": "",
-      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
-      "source": "Hacker News",
-      "score": 117,
-      "comments": 61
-    },
-    {
-      "id": "hn:50704595",
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "summary": "",
-      "url": "https://devicedaw.github.io/",
-      "source": "Hacker News",
-      "score": 87,
-      "comments": 38
-    },
-    {
-      "id": "arxiv:2611.37957v1",
-      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-      "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Mor",
-      "url": "https://arxiv.org/abs/2611.37957v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2611.37957v1"
-    },
-    {
-      "id": "arxiv:2611.37942v1",
-      "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-      "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-effi",
-      "url": "https://arxiv.org/abs/2611.37942v1",
+      "id": "arxiv:2611.41888v1",
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent ",
+      "url": "https://arxiv.org/abs/2611.41888v1",
       "source": "ArXiv",
       "categories": [
         "cs.LG",
-        "cs.CL"
+        "cs.AI"
       ],
-      "arxiv_id": "2611.37942v1"
+      "arxiv_id": "2611.41888v1"
     },
     {
-      "id": "arxiv:2611.37934v1",
-      "title": "A Quantum Duality for Grokking Transformers",
-      "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chao",
-      "url": "https://arxiv.org/abs/2611.37934v1",
+      "id": "arxiv:2611.41862v1",
+      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Th",
+      "url": "https://arxiv.org/abs/2611.41862v1",
       "source": "ArXiv",
       "categories": [
         "cs.LG",
-        "cond-mat.dis-nn",
         "cs.AI",
-        "hep-th",
-        "quant-ph"
+        "cs.CL"
       ],
-      "arxiv_id": "2611.37934v1"
+      "arxiv_id": "2611.41862v1"
+    },
+    {
+      "id": "lob:nahfmq",
+      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "summary": "",
+      "url": "https://www.cs.cmu.edu/learn/index",
+      "source": "Lobste.rs",
+      "score": 53,
+      "comments": 3,
+      "tags": [
+        "compsci",
+        "education"
+      ]
+    },
+    {
+      "id": "lob:8tyiy7",
+      "title": "The Math Behind Counter-Strike Surfing",
+      "summary": "",
+      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+      "source": "Lobste.rs",
+      "score": 40,
+      "comments": 2,
+      "tags": [
+        "games",
+        "math"
+      ]
+    },
+    {
+      "id": "rss:5f6516f9bd",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on No",
+      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:348ae7a8c5",
+      "title": "Ollama v1 OpenAI Compat Drops Think Toggle",
+      "summary": "This week, the AI world buzzed with Decrypt’s deep dive into Alibaba’s Qwen model family, sparking renewed interest in how large language models are being deployed across different ecosystems. While the article highlights the versatility of Qwen, it didn’t mention a subtle but critical issue we rece",
+      "url": "https://dev.to/apexgridtech/ollama-v1-openai-compat-drops-think-toggle-3om0",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:mcodii",
+      "title": "A Better UTF-8 Automaton",
+      "summary": "",
+      "url": "https://orlp.net/blog/utf8-dfa/",
+      "source": "Lobste.rs",
+      "score": 59,
+      "comments": 3,
+      "tags": [
+        "c",
+        "performance"
+      ]
     }
   ],
   "ai_curated": true
