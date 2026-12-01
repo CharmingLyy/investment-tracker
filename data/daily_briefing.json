@@ -1,117 +1,121 @@
 {
-  "date": "2026-11-30",
-  "update_time": "2026-11-30 07:14:32",
+  "date": "2026-12-01",
+  "update_time": "2026-12-01 01:22:03",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-11-30\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 20亿条凭据裸奔在公网数据库 (来源: HackerNews)\n- **核心干货**：ExpressVPN 研究团队发现一个公开可访问的数据库，里面躺着近20亿条账号密码/凭据。不是被\"黑\"出来的，是压根没人给它上锁——属于把家门拆了还贴张纸条说\"欢迎光临\"。\n- **毒舌/硬核点评**：每次这种新闻底下都有人说\"反正我的密码早泄露八百回了\"。对，这就是问题所在——泄露已成常态，但把20亿条堆在公网裸奔，属于把\"常态\"干成了\"行为艺术\"。\n- **🔗 传送门**：[点击直达原链接](https://www.expressvpn.com/research/2billion-credentials-exposed)\n\n---\n\n### 2. 📌 PocketRL：一张 RTX 5090 就能给 7B 模型做强化学习 (来源: ArXiv)\n- **核心干货**：RLVR（可验证奖励强化学习）是当下后训练大模型的主流套路，但吃显存、烧钱，把一堆研究者挡在门外。PocketRL 把内存开销压到单张消费级显卡（RTX 5090）就能跑 7B 模型的 RL 训练——科研平权，从显卡开始。\n- **毒舌/硬核点评**：前沿实验室烧几百万美元做的后训练，现在客厅里的游戏卡也能摸一摸了。当然，能跑通和能跑出 SOTA 是两码事，但至少\"入场券\"从 VIP 包厢降到了站票——对学术界来说，这比任何 benchmark 都值钱。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2611.37942v1)\n\n---\n\n### 3. 📌 业余天文爱好者 + Claude，找到一个矮行星候选体 (来源: HackerNews)\n- **核心干货**：Scientific American 报道，业余天文观测者借助 Claude 分析巡天数据，筛出一个潜在的矮行星候选体。AI 不再是\"帮你写邮件\"的玩具，而是开始参与真实的科学发现流程——数据挖掘、模式识别、候选筛选。\n- **毒舌/硬核点评**：以后发论文的致谢栏是不是得加一行\"感谢 Claude 老师不嫌我数据脏\"？玩笑归玩笑，这事的信号很明确：AI 的价值不在替你思考，而在替你干那些你一个人干不完的脏活累活，然后让你去干真正需要人脑的部分。\n- **🔗 传送门**：[点击直达原链接](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)\n\n---\n\n### 🗣️ 今日顶男金句\n> 别总等着\"工具成熟了再用\"，成熟是别人用出来的，不是等出来的——你等的那张显卡，早被人拿去训练下一个颠覆你的模型了。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-01\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Nvdriver：用 Rust 从零手搓的 NVIDIA 开源内核驱动 (来源: HackerNews)\n- **核心干货**：一个 clean-room（无参考闭源代码污染风险）的 Rust 实现，直接绕开 NVIDIA 官方那坨臃肿的闭源 blob，为 Linux 内核提供 GPU 驱动。痛点是 Linux 用户被老黄生态绑架多年、驱动质量全看官方心情；这事儿的价值在于它可能是\"开源显卡栈\"真正能落地的一条新路径。\n- **毒舌/硬核点评**：老黄的闭源驱动就像家里那位不干家务还挑食的远房亲戚——你骂归骂，日子还得过。现在有人拿 Rust 重写一遍，先别急着感动，能跑通 4K 桌面再说；但方向值得一个 respect，至少比每年在论坛里哀嚎\"Wayland 又崩了\"有建设性。\n- **🔗 传送门**：[点击直达原链接](https://github.com/QuixiAI/nvdriver)\n\n---\n\n### 2. 📌 Anthropic 疑似攻破抗量子格密码，CIRG 已发初步评估 (来源: HackerNews / Guardian)\n- **核心干货**：Anthropic 被曝出在格密码（lattice cryptography）上取得密码分析级突破——而这正是 NIST 后量子标准（Kyber 等）赖以生存的数学地基。配套还有一篇关于\"格上量子准多项式算法\"的论文流出，CIRG 已出面做初步评估。如果属实，整个\"抗量子加密\"产业的安全叙事要重新洗牌。\n- **毒舌/硬核点评**：昨天还在给客户画饼\"后量子迁移\"的安全厂商，今天可能得连夜改 PPT。最黑色幽默的是：一边是 Dario 发长文喊\"我们要放慢 AI 前沿\"，一边自家团队可能把密码学前沿给掀了——这叫\"我减速，但我顺手把全世界的锁换了\"。\n- **🔗 传送门**：[点击直达原链接](https://cirg.org/statements/1/?dedupe)\n\n---\n\n### 3. 📌 PocketRL：一张 RTX 5090 就能给 7B 模型做 RL 训练 (来源: ArXiv)\n- **核心干货**：把 RLVR（可验证奖励强化学习）的内存开销压下来，让研究者用单张消费级显卡就能对 7B 模型做后训练。这直接砍掉了\"强化学习微调=烧钱大厂专属\"的护城河，论文作者、小团队、独立 hacker 终于能自己动手调 agent 了。\n- **毒舌/硬核点评**：过去做 RLHF 微调的门槛是\"你得先有一台能买得起小城市一套房的机器\"，现在门槛降到\"一张首发抢到的 5090\"。技术民主化从来不是靠喊口号，是靠这种把显存占用摁在地上摩擦的工程脏活。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2611.37942v1)\n\n---\n\n### 🗣️ 今日顶男金句\n**\"当别人还在争论要不要给 AI 踩刹车时，真正的高手已经在研究怎么用一张显卡把方向盘自己焊上。\"**",
   "briefing_items": [
     {
-      "title": "20亿条凭据裸奔在公网数据库",
+      "title": "Nvdriver：用 Rust 从零手搓的 NVIDIA 开源内核驱动",
       "source": "HackerNews",
-      "summary": "ExpressVPN 研究团队发现一个公开可访问的数据库，里面躺着近20亿条账号密码/凭据。不是被\"黑\"出来的，是压根没人给它上锁——属于把家门拆了还贴张纸条说\"欢迎光临\"。",
-      "commentary": "每次这种新闻底下都有人说\"反正我的密码早泄露八百回了\"。对，这就是问题所在——泄露已成常态，但把20亿条堆在公网裸奔，属于把\"常态\"干成了\"行为艺术\"。",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed"
+      "summary": "一个 clean-room（无参考闭源代码污染风险）的 Rust 实现，直接绕开 NVIDIA 官方那坨臃肿的闭源 blob，为 Linux 内核提供 GPU 驱动。痛点是 Linux 用户被老黄生态绑架多年、驱动质量全看官方心情；这事儿的价值在于它可能是\"开源显卡栈\"真正能落地的一条新路径。",
+      "commentary": "老黄的闭源驱动就像家里那位不干家务还挑食的远房亲戚——你骂归骂，日子还得过。现在有人拿 Rust 重写一遍，先别急着感动，能跑通 4K 桌面再说；但方向值得一个 respect，至少比每年在论坛里哀嚎\"Wayland 又崩了\"有建设性。",
+      "url": "https://github.com/QuixiAI/nvdriver"
     },
     {
-      "title": "PocketRL：一张 RTX 5090 就能给 7B 模型做强化学习",
+      "title": "Anthropic 疑似攻破抗量子格密码，CIRG 已发初步评估",
+      "source": "HackerNews / Guardian",
+      "summary": "Anthropic 被曝出在格密码（lattice cryptography）上取得密码分析级突破——而这正是 NIST 后量子标准（Kyber 等）赖以生存的数学地基。配套还有一篇关于\"格上量子准多项式算法\"的论文流出，CIRG 已出面做初步评估。如果属实，整个\"抗量子加密\"产业的安全叙事要重新洗牌。",
+      "commentary": "昨天还在给客户画饼\"后量子迁移\"的安全厂商，今天可能得连夜改 PPT。最黑色幽默的是：一边是 Dario 发长文喊\"我们要放慢 AI 前沿\"，一边自家团队可能把密码学前沿给掀了——这叫\"我减速，但我顺手把全世界的锁换了\"。",
+      "url": "https://cirg.org/statements/1/?dedupe"
+    },
+    {
+      "title": "PocketRL：一张 RTX 5090 就能给 7B 模型做 RL 训练",
       "source": "ArXiv",
-      "summary": "RLVR（可验证奖励强化学习）是当下后训练大模型的主流套路，但吃显存、烧钱，把一堆研究者挡在门外。PocketRL 把内存开销压到单张消费级显卡（RTX 5090）就能跑 7B 模型的 RL 训练——科研平权，从显卡开始。",
-      "commentary": "前沿实验室烧几百万美元做的后训练，现在客厅里的游戏卡也能摸一摸了。当然，能跑通和能跑出 SOTA 是两码事，但至少\"入场券\"从 VIP 包厢降到了站票——对学术界来说，这比任何 benchmark 都值钱。",
+      "summary": "把 RLVR（可验证奖励强化学习）的内存开销压下来，让研究者用单张消费级显卡就能对 7B 模型做后训练。这直接砍掉了\"强化学习微调=烧钱大厂专属\"的护城河，论文作者、小团队、独立 hacker 终于能自己动手调 agent 了。",
+      "commentary": "过去做 RLHF 微调的门槛是\"你得先有一台能买得起小城市一套房的机器\"，现在门槛降到\"一张首发抢到的 5090\"。技术民主化从来不是靠喊口号，是靠这种把显存占用摁在地上摩擦的工程脏活。",
       "url": "https://arxiv.org/abs/2611.37942v1"
-    },
-    {
-      "title": "业余天文爱好者 + Claude，找到一个矮行星候选体",
-      "source": "HackerNews",
-      "summary": "Scientific American 报道，业余天文观测者借助 Claude 分析巡天数据，筛出一个潜在的矮行星候选体。AI 不再是\"帮你写邮件\"的玩具，而是开始参与真实的科学发现流程——数据挖掘、模式识别、候选筛选。",
-      "commentary": "以后发论文的致谢栏是不是得加一行\"感谢 Claude 老师不嫌我数据脏\"？玩笑归玩笑，这事的信号很明确：AI 的价值不在替你思考，而在替你干那些你一个人干不完的脏活累活，然后让你去干真正需要人脑的部分。",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
-    },
-    {
-      "quote": "别总等着\"工具成熟了再用\"，成熟是别人用出来的，不是等出来的——你等的那张显卡，早被人拿去训练下一个颠覆你的模型了。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50690043",
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "id": "hn:50698903",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "summary": "",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "source": "Hacker News",
-      "score": 231,
-      "comments": 111
+      "score": 795,
+      "comments": 397
     },
     {
-      "id": "hn:50693569",
-      "title": "Post-quantum encryption adoption",
+      "id": "hn:50705136",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
       "summary": "",
-      "url": "https://radar.cloudflare.com/post-quantum",
+      "url": "https://www.crowdgpt.net/",
       "source": "Hacker News",
-      "score": 211,
-      "comments": 93
+      "score": 293,
+      "comments": 116
     },
     {
-      "id": "hn:50693649",
-      "title": "Claude and I found a dwarf planet candidate",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronomers-and-ai-spot-a-potential-dwarf-planet&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.scientificamerican.com&#x2F;article&#x2F;amateur-astronome...</a>",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "id": "hn:50707834",
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "summary": "",
+      "url": "https://cirg.org/statements/1/?dedupe",
       "source": "Hacker News",
-      "score": 300,
-      "comments": 126
+      "score": 269,
+      "comments": 173
     },
     {
-      "id": "hn:50689816",
-      "title": "If you want failover to work well, use it often",
-      "summary": "",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "id": "hn:50701252",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "summary": "See also \n<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F;anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;nov&#x2F;30&#x2F",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
       "source": "Hacker News",
-      "score": 377,
-      "comments": 89
+      "score": 511,
+      "comments": 706
     },
     {
-      "id": "hn:50689903",
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "summary": "",
-      "url": "https://arxiv.org/abs/2611.27425",
+      "id": "hn:50699609",
+      "title": "We Must Pace the Frontier, Part 2",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-models-safety-concerns\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;11&#x2F;30&#x2F;tech&#x2F;anthropic-pause-ai-model...</a>",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
       "source": "Hacker News",
-      "score": 224,
-      "comments": 71
+      "score": 360,
+      "comments": 710
     },
     {
-      "id": "hn:50693315",
-      "title": "Banned from Google?",
+      "id": "hn:50699217",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
       "summary": "",
-      "url": "https://bannedfromgoogle.com/",
+      "url": "https://weights-as-code.pages.dev/",
       "source": "Hacker News",
-      "score": 465,
-      "comments": 219
+      "score": 478,
+      "comments": 157
     },
     {
-      "id": "hn:50693701",
-      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "id": "lob:bbo39t",
+      "title": "Roc version 0.1.0, eight years in the making",
       "summary": "",
-      "url": "https://health.clevelandclinic.org/ozempic-babies",
-      "source": "Hacker News",
-      "score": 135,
-      "comments": 92
-    },
-    {
-      "id": "hn:50693617",
-      "title": "Self-hosted software development factory",
-      "summary": "",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-      "source": "Hacker News",
-      "score": 130,
-      "comments": 54
-    },
-    {
-      "id": "lob:xkvuyy",
-      "title": "Knuth: Moratorium on Bug Reports",
-      "summary": "",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "url": "https://rtfeldman.com/roc-0.1.0",
       "source": "Lobste.rs",
-      "score": 93,
-      "comments": 20,
+      "score": 126,
+      "comments": 37,
       "tags": [
-        "art"
+        "release"
+      ]
+    },
+    {
+      "id": "lob:thxyni",
+      "title": "“This message has been on the screen for almost two hours now.”",
+      "summary": "",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "Lobste.rs",
+      "score": 58,
+      "comments": 13,
+      "tags": [
+        "historical"
+      ]
+    },
+    {
+      "id": "lob:foohpo",
+      "title": "Why I can't sell you a €1 email inbox",
+      "summary": "",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source": "Lobste.rs",
+      "score": 131,
+      "comments": 28,
+      "tags": [
+        "email",
+        "law"
       ]
     },
     {
@@ -120,33 +124,12 @@
       "summary": "",
       "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
       "source": "Lobste.rs",
-      "score": 85,
-      "comments": 4,
+      "score": 138,
+      "comments": 8,
       "tags": [
         "cryptography",
         "networking"
       ]
-    },
-    {
-      "id": "lob:eri4yk",
-      "title": "BugStage - Git web server and discussions board for single-maintainers",
-      "summary": "",
-      "url": "https://bugstage.dev",
-      "source": "Lobste.rs",
-      "score": 50,
-      "comments": 7,
-      "tags": [
-        "vcs"
-      ]
-    },
-    {
-      "id": "hn:50695539",
-      "title": "Sudoku's Hidden Rule",
-      "summary": "",
-      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-      "source": "Hacker News",
-      "score": 126,
-      "comments": 58
     },
     {
       "id": "lob:i4igjb",
@@ -154,13 +137,71 @@
       "summary": "",
       "url": "https://kyo.iroiro.party/en/posts/why-not-tufte-css/",
       "source": "Lobste.rs",
-      "score": 37,
-      "comments": 8,
+      "score": 51,
+      "comments": 13,
       "tags": [
         "a11y",
         "css",
         "design"
       ]
+    },
+    {
+      "id": "hn:50707904",
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "summary": "",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "source": "Hacker News",
+      "score": 142,
+      "comments": 57
+    },
+    {
+      "id": "lob:ckfcg1",
+      "title": "Advent of Code 2026",
+      "summary": "",
+      "url": "https://adventofcode.com/2026/",
+      "source": "Lobste.rs",
+      "score": 76,
+      "comments": 26,
+      "tags": [
+        "event",
+        "programming"
+      ]
+    },
+    {
+      "id": "hn:50706614",
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "summary": "",
+      "url": "https://usb2shell.com/",
+      "source": "Hacker News",
+      "score": 113,
+      "comments": 40
+    },
+    {
+      "id": "hn:50704063",
+      "title": "People must remain in control of the future",
+      "summary": "",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "source": "Hacker News",
+      "score": 132,
+      "comments": 206
+    },
+    {
+      "id": "hn:50707866",
+      "title": "Best Buy will officially sell physical media in stores again",
+      "summary": "",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "source": "Hacker News",
+      "score": 117,
+      "comments": 61
+    },
+    {
+      "id": "hn:50704595",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "summary": "",
+      "url": "https://devicedaw.github.io/",
+      "source": "Hacker News",
+      "score": 87,
+      "comments": 38
     },
     {
       "id": "arxiv:2611.37957v1",
@@ -200,48 +241,6 @@
         "quant-ph"
       ],
       "arxiv_id": "2611.37934v1"
-    },
-    {
-      "id": "hn:50635246",
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "summary": "",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "source": "Hacker News",
-      "score": 103,
-      "comments": 45
-    },
-    {
-      "id": "lob:abzfxx",
-      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
-      "summary": "<p>Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book \"Quantum Computing for Software Engineers\".</p>\n<p>I'm not a physicist;",
-      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
-      "source": "Lobste.rs",
-      "score": 25,
-      "comments": 6,
-      "tags": [
-        "compsci"
-      ]
-    },
-    {
-      "id": "arxiv:2611.37936v1",
-      "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-      "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a pub",
-      "url": "https://arxiv.org/abs/2611.37936v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2611.37936v1"
-    },
-    {
-      "id": "rss:38a6c013a9",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.\n\nThe vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9",
-      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "source": "Tech RSS",
-      "score": 0
     }
   ],
   "ai_curated": true
