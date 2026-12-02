@@ -1,202 +1,43 @@
 {
-  "date": "2026-12-02",
-  "update_time": "2026-12-02 10:20:31",
+  "date": "2026-12-03",
+  "update_time": "2026-12-02 20:53:00",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-02\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Amazon Ergo：贝索斯终于把\"开放权重\"这四个字说出口了 (来源: HackerNews)\n- **核心干货**：亚马逊发布首个开放权重模型 Ergo，主打\"快\"和\"便宜\"，官方话术是要\"保护企业数据不外泄\"。翻译成人话：AWS 客户再也不用偷偷摸摸把数据喂给 OpenAI 了，自家后院就能跑。HN 1490 分、597 条评论，热度说明一切——大家等这个\"反骨\"等太久了。\n- **毒舌/硬核点评**：开放权重是假，抢回企业 AI 钱包是真。Amazon 这步棋下得精明，但\"首个\"二字透着心酸——隔壁 Meta 的 Llama 都迭代到能写自传了，你才刚学会开门。\n- **🔗 传送门**：[点击直达原链接](https://www.aboutamazon.com/amazon-ergo)\n\n---\n\n### 2. 📌 Ty 1.0：Python 类型检查的\"降维打击\"正式上线 (来源: HackerNews)\n- **核心干货**：Astral（就是那个用 Ruff 把 flake8/isort 按在地上摩擦的团队）发布 Ty 1.0，一个用 Rust 写的极速 Python 类型检查器 + 语言服务器。Python 生态苦 mypy 慢如蜗牛久矣，Ty 直接把类型检查从\"喝杯咖啡等结果\"变成\"眨眼即完成\"。\n- **毒舌/硬核点评**：Astral 这家公司的商业模式很清晰——把 Python 工具链里所有\"又慢又难用\"的环节，用 Rust 重写一遍，然后收编。mypy 团队现在应该正在开紧急会议，议题是\"如何优雅地体面退场\"。\n- **🔗 传送门**：[点击直达原链接](https://astral.sh/blog/ty-1.0)\n\n---\n\n### 3. 📌 Cryptopocalypse：后量子时代的\"狼来了\"，这次狼真的在敲门 (来源: HackerNews)\n- **核心干货**：一篇引爆 HN（617 分、323 评论）的深度分析，讨论 Anthropic 在密码学上的突破如何意外加速了\"密码末日\"的时间线——传统公钥加密体系面临被量子计算实质性威胁的临界点正在提前。配套的还有 age 加密工具发布后量子警告、Lean 形式化验证进入实战，整个安全圈集体失眠。\n- **毒舌/硬核点评**：以前\"后量子迁移\"是安全会议上用来凑 PPT 页数的口号，现在它变成了你周一早上的待办事项第一条。所有还在用 RSA-2048 且觉得\"还能再撑十年\"的架构师，建议今晚就打开迁移文档——哦对了，别忘了先做一次全量密钥盘点，祝你好运。\n- **🔗 传送门**：[点击直达原链接](https://www.argmin.net/p/cryptopocalypse)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和密码债的区别是：技术债你可以假装看不见，密码债会在某个周二下午当着客户的面替你结账。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-03\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 NSA 建议立即向后量子密码迁移 (来源: HackerNews)\n- **核心干货**：美国国家安全局发布正式新闻稿，敦促各机构\"立即\"启动向后量子密码（PQC）的迁移，而非继续观望。这次不是学术预警，是国家级安全机构把倒计时摆到台面上——意味着\"先收割后解密\"（harvest now, decrypt later）的威胁已被视为现实风险，而非未来假设。配套的还有 Filippo Valsorda 的解读文章，值得对照着看。\n- **毒舌/硬核点评**：量子计算机还没能破解你的密码，但 NSA 已经先破解了你的拖延症——\"立即\"两个字写在官方新闻稿里，翻译成人话就是：你的 RSA 密钥保质期比你家酸奶还短。\n- **🔗 传送门**：[NSA 原文](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) ｜ [Filippo 解读](https://words.filippo.io/nsa-advisory/)\n\n---\n\n### 2. 📌 Nvidia 联手 SpaceX，把数据中心发射进太空 (来源: HackerNews)\n- **核心干货**：Nvidia 与 SpaceX 达成合作，计划将数据中心部署到轨道上。核心逻辑是绕开地面数据中心的电力、散热和土地审批瓶颈——太空有近乎无限的太阳能和天然的低温散热环境。这不是科幻 PPT，是两家各自领域最强势的公司把\"算力上天\"从段子变成工程路线图。\n- **毒舌/硬核点评**：地球上的电不够用了，散热风扇吵到邻居了，于是老黄决定把机房搬到没有物业管的地方。以后 GPU 宕机的报错信息大概是\"信号丢失，请检查卫星是否过境\"——运维工程师的噩梦从此多了个大气层。\n- **🔗 传送门**：[点击直达原链接](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)\n\n---\n\n### 3. 📌 OpenEmbed：开源全栈多模态嵌入模型家族 (来源: ArXiv)\n- **核心干货**：业界顶级多模态嵌入模型要么锁在 Google/Amazon/字节的闭源 API 里，要么只放权重不放数据、配方和代码。OpenEmbed 直接把 0.8B–9B 全系列模型连同训练数据、后训练 recipe 和代码一起开源。对做 RAG、跨模态检索和多模态搜索的团队来说，这是第一次能真正\"拆开引擎盖\"复现和微调，而不是对着黑盒 API 祈祷。\n- **毒舌/硬核点评**：别人开源叫\"给你权重自己玩\"，OpenEmbed 开源叫\"连菜谱和灶台一起搬给你\"。那些靠\"模型即服务\"收租的厂商，现在得解释一下自己的溢价到底买的是模型还是那层 API 包装纸。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.02432v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术迁移和健身一样，所有人都知道该开始，所有人都在等'下个版本'——区别是量子计算机不会等你练出腹肌。\"",
   "briefing_items": [
     {
-      "title": "Amazon Ergo：贝索斯终于把\"开放权重\"这四个字说出口了",
+      "title": "NSA 建议立即向后量子密码迁移",
       "source": "HackerNews",
-      "summary": "亚马逊发布首个开放权重模型 Ergo，主打\"快\"和\"便宜\"，官方话术是要\"保护企业数据不外泄\"。翻译成人话：AWS 客户再也不用偷偷摸摸把数据喂给 OpenAI 了，自家后院就能跑。HN 1490 分、597 条评论，热度说明一切——大家等这个\"反骨\"等太久了。",
-      "commentary": "开放权重是假，抢回企业 AI 钱包是真。Amazon 这步棋下得精明，但\"首个\"二字透着心酸——隔壁 Meta 的 Llama 都迭代到能写自传了，你才刚学会开门。",
-      "url": "https://www.aboutamazon.com/amazon-ergo"
+      "summary": "美国国家安全局发布正式新闻稿，敦促各机构\"立即\"启动向后量子密码（PQC）的迁移，而非继续观望。这次不是学术预警，是国家级安全机构把倒计时摆到台面上——意味着\"先收割后解密\"（harvest now, decrypt later）的威胁已被视为现实风险，而非未来假设。配套的还有 Filippo Valsorda 的解读文章，值得对照着看。",
+      "commentary": "量子计算机还没能破解你的密码，但 NSA 已经先破解了你的拖延症——\"立即\"两个字写在官方新闻稿里，翻译成人话就是：你的 RSA 密钥保质期比你家酸奶还短。",
+      "url": ""
     },
     {
-      "title": "Ty 1.0：Python 类型检查的\"降维打击\"正式上线",
+      "title": "Nvidia 联手 SpaceX，把数据中心发射进太空",
       "source": "HackerNews",
-      "summary": "Astral（就是那个用 Ruff 把 flake8/isort 按在地上摩擦的团队）发布 Ty 1.0，一个用 Rust 写的极速 Python 类型检查器 + 语言服务器。Python 生态苦 mypy 慢如蜗牛久矣，Ty 直接把类型检查从\"喝杯咖啡等结果\"变成\"眨眼即完成\"。",
-      "commentary": "Astral 这家公司的商业模式很清晰——把 Python 工具链里所有\"又慢又难用\"的环节，用 Rust 重写一遍，然后收编。mypy 团队现在应该正在开紧急会议，议题是\"如何优雅地体面退场\"。",
-      "url": "https://astral.sh/blog/ty-1.0"
+      "summary": "Nvidia 与 SpaceX 达成合作，计划将数据中心部署到轨道上。核心逻辑是绕开地面数据中心的电力、散热和土地审批瓶颈——太空有近乎无限的太阳能和天然的低温散热环境。这不是科幻 PPT，是两家各自领域最强势的公司把\"算力上天\"从段子变成工程路线图。",
+      "commentary": "地球上的电不够用了，散热风扇吵到邻居了，于是老黄决定把机房搬到没有物业管的地方。以后 GPU 宕机的报错信息大概是\"信号丢失，请检查卫星是否过境\"——运维工程师的噩梦从此多了个大气层。",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
     },
     {
-      "title": "Cryptopocalypse：后量子时代的\"狼来了\"，这次狼真的在敲门",
-      "source": "HackerNews",
-      "summary": "一篇引爆 HN（617 分、323 评论）的深度分析，讨论 Anthropic 在密码学上的突破如何意外加速了\"密码末日\"的时间线——传统公钥加密体系面临被量子计算实质性威胁的临界点正在提前。配套的还有 age 加密工具发布后量子警告、Lean 形式化验证进入实战，整个安全圈集体失眠。",
-      "commentary": "以前\"后量子迁移\"是安全会议上用来凑 PPT 页数的口号，现在它变成了你周一早上的待办事项第一条。所有还在用 RSA-2048 且觉得\"还能再撑十年\"的架构师，建议今晚就打开迁移文档——哦对了，别忘了先做一次全量密钥盘点，祝你好运。",
-      "url": "https://www.argmin.net/p/cryptopocalypse"
+      "title": "OpenEmbed：开源全栈多模态嵌入模型家族",
+      "source": "ArXiv",
+      "summary": "业界顶级多模态嵌入模型要么锁在 Google/Amazon/字节的闭源 API 里，要么只放权重不放数据、配方和代码。OpenEmbed 直接把 0.8B–9B 全系列模型连同训练数据、后训练 recipe 和代码一起开源。对做 RAG、跨模态检索和多模态搜索的团队来说，这是第一次能真正\"拆开引擎盖\"复现和微调，而不是对着黑盒 API 祈祷。",
+      "commentary": "别人开源叫\"给你权重自己玩\"，OpenEmbed 开源叫\"连菜谱和灶台一起搬给你\"。那些靠\"模型即服务\"收租的厂商，现在得解释一下自己的溢价到底买的是模型还是那层 API 包装纸。",
+      "url": "https://arxiv.org/abs/2612.02432v1"
     },
     {
-      "quote": "\"技术债和密码债的区别是：技术债你可以假装看不见，密码债会在某个周二下午当着客户的面替你结账。\""
+      "quote": "\"技术迁移和健身一样，所有人都知道该开始，所有人都在等'下个版本'——区别是量子计算机不会等你练出腹肌。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50718402",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "summary": "<a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...</a><p><a href=\"https:&#x2F;&#x2F",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "id": "hn:50730738",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "summary": "",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "source": "Hacker News",
-      "score": 1490,
-      "comments": 597
-    },
-    {
-      "id": "hn:50717444",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "summary": "",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "source": "Hacker News",
-      "score": 596,
-      "comments": 138
-    },
-    {
-      "id": "hn:50724017",
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "summary": "",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "source": "Hacker News",
-      "score": 225,
-      "comments": 119
-    },
-    {
-      "id": "hn:50720734",
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "summary": "<a href=\"https:&#x2F;&#x2F;2k.com&#x2F;games&#x2F;borderlands&#x2F;news&#x2F;borderlands-science&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;2k.com&#x2F;games&#x2F;borderlands&#x2F;news&#x2F;borderlands-science&#x2F;</a>",
-      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-      "source": "Hacker News",
-      "score": 271,
-      "comments": 96
-    },
-    {
-      "id": "hn:50718594",
-      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;drmichaellevin&#x2F;status&#x2F;2097681695856058801\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;drmichaellevin&#x2F;status&#x2F;2097681695856058801</a><p><a href=\"https:&#x2F;&#x2F;www.mdpi.com&#x2F;2409-9287&#x2F;11&#x2F;5&#x2F;161\" rel=\"nofollow\">https:&#x2F;",
-      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-      "source": "Hacker News",
-      "score": 201,
-      "comments": 137
-    },
-    {
-      "id": "hn:50719485",
-      "title": "ATProto's private data protocol is now in beta",
-      "summary": "",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "source": "Hacker News",
-      "score": 327,
-      "comments": 144
-    },
-    {
-      "id": "lob:bbo39t",
-      "title": "Roc version 0.1.0, eight years in the making",
-      "summary": "",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "source": "Lobste.rs",
-      "score": 184,
-      "comments": 51,
-      "tags": [
-        "release"
-      ]
-    },
-    {
-      "id": "hn:50724381",
-      "title": "OpenMono: The open-source mono font",
-      "summary": "",
-      "url": "https://openmono.com/",
-      "source": "Hacker News",
-      "score": 182,
-      "comments": 57
-    },
-    {
-      "id": "hn:50698717",
-      "title": "Advent of Code 2026",
-      "summary": "",
-      "url": "https://adventofcode.com/",
-      "source": "Hacker News",
-      "score": 539,
-      "comments": 592
-    },
-    {
-      "id": "hn:50716305",
-      "title": "Cryptopocalypse",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthropic-cryptographic-breakthrough\" rel=\"nofollow\">https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop...</a>",
-      "url": "https://www.argmin.net/p/cryptopocalypse",
-      "source": "Hacker News",
-      "score": 617,
-      "comments": 323
-    },
-    {
-      "id": "lob:bmrool",
-      "title": "“…and the proof is checked in Lean”",
-      "summary": "",
-      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
-      "source": "Lobste.rs",
-      "score": 67,
-      "comments": 22,
-      "tags": [
-        "formalmethods"
-      ]
-    },
-    {
-      "id": "lob:5kmyma",
-      "title": "The Big List of Slop",
-      "summary": "",
-      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
-      "source": "Lobste.rs",
-      "score": 122,
-      "comments": 25,
-      "tags": [
-        "practices"
-      ]
-    },
-    {
-      "id": "lob:r3jksp",
-      "title": "age and post-quantum cryptography",
-      "summary": "",
-      "url": "https://age-encryption.org/pq-warning",
-      "source": "Lobste.rs",
-      "score": 56,
-      "comments": 5,
-      "tags": [
-        "cryptography",
-        "security"
-      ]
-    },
-    {
-      "id": "hn:50724245",
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "summary": "",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "source": "Hacker News",
-      "score": 162,
-      "comments": 14
-    },
-    {
-      "id": "lob:ayjx8b",
-      "title": "Tecolot - Native terminal for macOS",
-      "summary": "",
-      "url": "https://tecolot.com/",
-      "source": "Lobste.rs",
-      "score": 38,
-      "comments": 3,
-      "tags": [
-        "mac"
-      ]
-    },
-    {
-      "id": "hn:50724771",
-      "title": "TinyGo 0.45.0",
-      "summary": "",
-      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-      "source": "Hacker News",
-      "score": 164,
-      "comments": 14
-    },
-    {
-      "id": "rss:5f6516f9bd",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on No",
-      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "source": "Tech RSS",
-      "score": 0
+      "score": 1148,
+      "comments": 704
     },
     {
       "id": "hn:50726701",
@@ -204,8 +45,141 @@
       "summary": "",
       "url": "https://deepmind.google/models/gemma/cellgemma/",
       "source": "Hacker News",
-      "score": 104,
-      "comments": 21
+      "score": 539,
+      "comments": 108
+    },
+    {
+      "id": "lob:ayjx8b",
+      "title": "Tecolot - Native terminal for macOS",
+      "summary": "",
+      "url": "https://tecolot.com/",
+      "source": "Lobste.rs",
+      "score": 50,
+      "comments": 23,
+      "tags": [
+        "mac"
+      ]
+    },
+    {
+      "id": "hn:50732864",
+      "title": "The end of freelance web development",
+      "summary": "",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "source": "Hacker News",
+      "score": 186,
+      "comments": 161
+    },
+    {
+      "id": "lob:bmrool",
+      "title": "“…and the proof is checked in Lean”",
+      "summary": "",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
+      "source": "Lobste.rs",
+      "score": 75,
+      "comments": 22,
+      "tags": [
+        "formalmethods"
+      ]
+    },
+    {
+      "id": "hn:50716606",
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "summary": "Please state the location and include REMOTE for remote work, REMOTE (US)\nor similar if the country is restricted, and ONSITE when remote work is <i>not</i> an option.<p>Please only post if you personally are part of the hiring company—no\nrecruiting firms or job boards. One post per company. If it i",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "source": "Hacker News",
+      "score": 119,
+      "comments": 175
+    },
+    {
+      "id": "lob:iwhqyc",
+      "title": "ty 1.0: an extremely fast Python type checker and language server",
+      "summary": "",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Lobste.rs",
+      "score": 65,
+      "comments": 8,
+      "tags": [
+        "python",
+        "release"
+      ]
+    },
+    {
+      "id": "hn:50730556",
+      "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+      "summary": "",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News",
+      "score": 153,
+      "comments": 466
+    },
+    {
+      "id": "hn:50732263",
+      "title": "Apple honors Warren Buffett on their homepage",
+      "summary": "",
+      "url": "https://www.apple.com",
+      "source": "Hacker News",
+      "score": 147,
+      "comments": 55
+    },
+    {
+      "id": "arxiv:2612.02432v1",
+      "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+      "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding mod",
+      "url": "https://arxiv.org/abs/2612.02432v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.IR"
+      ],
+      "arxiv_id": "2612.02432v1"
+    },
+    {
+      "id": "lob:5kmyma",
+      "title": "The Big List of Slop",
+      "summary": "",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
+      "source": "Lobste.rs",
+      "score": 156,
+      "comments": 36,
+      "tags": [
+        "practices"
+      ]
+    },
+    {
+      "id": "lob:pyhph5",
+      "title": "Take care redacting WebP images",
+      "summary": "",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "source": "Lobste.rs",
+      "score": 86,
+      "comments": 11,
+      "tags": [
+        "graphics",
+        "privacy"
+      ]
+    },
+    {
+      "id": "lob:olmjh7",
+      "title": "Introducing Laravel Rust",
+      "summary": "",
+      "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+      "source": "Lobste.rs",
+      "score": 22,
+      "comments": 15,
+      "tags": [
+        "rust",
+        "web"
+      ]
+    },
+    {
+      "id": "hn:50733552",
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "summary": "",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "source": "Hacker News",
+      "score": 95,
+      "comments": 50
     },
     {
       "id": "lob:t9cnft",
@@ -213,19 +187,65 @@
       "summary": "",
       "url": "https://entropicthoughts.com/killed-any-mutants-recently",
       "source": "Lobste.rs",
-      "score": 20,
-      "comments": 10,
+      "score": 30,
+      "comments": 14,
       "tags": [
         "testing"
       ]
     },
     {
-      "id": "rss:716dfc36cd",
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment",
-      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "hn:50716605",
+      "title": "Ask HN: Who wants to be hired? (December 2026)",
+      "summary": "Share your information if you are looking for work. Please use this format:<p><pre><code>  Location:\n  Remote:\n  Willing to relocate:\n  Technologies:\n  Résumé&#x2F;CV:\n  Email:\n</code></pre>\nPlease only post if you are personally looking for work. Agencies, recruiters, job boards,\nand so on, are off",
+      "url": "https://news.ycombinator.com/item?id=50716605",
+      "source": "Hacker News",
+      "score": 53,
+      "comments": 397
+    },
+    {
+      "id": "lob:m91a8e",
+      "title": "The Cabinet of Keyboard Curiosities",
+      "summary": "",
+      "url": "https://www.datagubbe.se/keycurcab/",
+      "source": "Lobste.rs",
+      "score": 26,
+      "comments": 7,
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "lob:ilslmt",
+      "title": "Hare 0.26.3 released",
+      "summary": "",
+      "url": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released/",
+      "source": "Lobste.rs",
+      "score": 44,
+      "comments": 1,
+      "tags": [
+        "programming",
+        "release"
+      ]
+    },
+    {
+      "id": "hn:50734452",
+      "title": "What to Make of the NSA Advisory",
+      "summary": "",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News",
+      "score": 111,
+      "comments": 26
+    },
+    {
+      "id": "arxiv:2612.02456v1",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "summary": "Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks ",
+      "url": "https://arxiv.org/abs/2612.02456v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.02456v1"
     }
   ],
   "ai_curated": true
