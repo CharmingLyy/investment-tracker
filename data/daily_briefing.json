@@ -1,52 +1,88 @@
 {
-  "date": "2026-12-01",
-  "update_time": "2026-12-01 15:10:24",
+  "date": "2026-12-02",
+  "update_time": "2026-12-02 10:20:31",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-01\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 格密码研究初步评估 (来源: Hacker News)\n- **核心干货**：密码学界的\"地震预警\"。社区对 Anthropic 在格密码（Lattice Cryptography）方向的最新发现做了初步评估，核心争议点在于其研究是否对现有格基加密方案（如 Kyber/ML-KEM 这类后量子标准）构成实质性威胁。HN 上 737 分、384 条评论的讨论热度说明——这不是学术八卦，是让整个安全圈半夜爬起来的那种东西。\n- **毒舌/硬核点评**：后量子密码的棺材板刚钉上，Anthropic 就来敲钉子了。建议所有把\"抗量子\"写进 PPT 的厂商先别急着融资，等这波评估结论落地再说——毕竟密码学界的\"初步评估\"往往等于\"我们也很慌\"。\n- **🔗 传送门**：[点击直达原链接](https://cirg.org/statements/1/)\n\n---\n\n### 2. 📌 Cloudflare 开源 Clairic 模型权重 (来源: Hacker News)\n- **核心干货**：Cloudflare 把 Clairic 系统的一套抽取/解析模型直接开源放权重了。对做数据管道、日志解析、结构化提取的团队来说，这是白捡的基建——不用再从零训一个抽取模型，直接拿工业级权重微调。Cloudflare 这步棋本质是把\"数据入口\"的护城河再挖深一层：模型免费，流量和场景归我。\n- **毒舌/硬核点评**：又一家云厂商用\"开源\"做客户获取。权重给你，推理账单归它——这套路比健身房年卡还熟。但话说回来，白嫖工业级抽取模型，这便宜不占白不占。\n- **🔗 传送门**：[点击直达原链接](https://blog.cloudflare.com/open-clairic/)\n\n---\n\n### 3. 📌 Roc 语言发布 v0.1.0：八年磨一剑 (来源: Lobste.rs)\n- **核心干货**：Richard Feldman 的 Roc 终于憋出 0.1.0，距离项目启动整整八年。Roc 主打\"快速、友好、函数式\"，试图在 Rust 的性能与 Elm 的开发体验之间找第三条路。0.1.0 意味着 API 开始趋于稳定，是时候认真评估它能不能进你的技术选型清单了——尤其是那些被 Rust 借用检查器折磨到想转行的团队。\n- **毒舌/硬核点评**：八年发一个 0.1.0，这发布节奏比某些大厂的\"即将到来\"还克制。但正经说，愿意花八年打磨一门语言的人，比花八天套壳一个\"AI 编程语言\"的靠谱一万倍。函数式原教旨主义者可以开始狂欢了，前提是你能说服老板不用 Rust。\n- **🔗 传送门**：[点击直达原链接](https://rtfeldman.com/roc-0.1.0)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"八年的 0.1.0 胜过八天的 1.0——技术这行，愿意慢的人，往往最后跑得最快。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-02\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Amazon Ergo：贝索斯终于把\"开放权重\"这四个字说出口了 (来源: HackerNews)\n- **核心干货**：亚马逊发布首个开放权重模型 Ergo，主打\"快\"和\"便宜\"，官方话术是要\"保护企业数据不外泄\"。翻译成人话：AWS 客户再也不用偷偷摸摸把数据喂给 OpenAI 了，自家后院就能跑。HN 1490 分、597 条评论，热度说明一切——大家等这个\"反骨\"等太久了。\n- **毒舌/硬核点评**：开放权重是假，抢回企业 AI 钱包是真。Amazon 这步棋下得精明，但\"首个\"二字透着心酸——隔壁 Meta 的 Llama 都迭代到能写自传了，你才刚学会开门。\n- **🔗 传送门**：[点击直达原链接](https://www.aboutamazon.com/amazon-ergo)\n\n---\n\n### 2. 📌 Ty 1.0：Python 类型检查的\"降维打击\"正式上线 (来源: HackerNews)\n- **核心干货**：Astral（就是那个用 Ruff 把 flake8/isort 按在地上摩擦的团队）发布 Ty 1.0，一个用 Rust 写的极速 Python 类型检查器 + 语言服务器。Python 生态苦 mypy 慢如蜗牛久矣，Ty 直接把类型检查从\"喝杯咖啡等结果\"变成\"眨眼即完成\"。\n- **毒舌/硬核点评**：Astral 这家公司的商业模式很清晰——把 Python 工具链里所有\"又慢又难用\"的环节，用 Rust 重写一遍，然后收编。mypy 团队现在应该正在开紧急会议，议题是\"如何优雅地体面退场\"。\n- **🔗 传送门**：[点击直达原链接](https://astral.sh/blog/ty-1.0)\n\n---\n\n### 3. 📌 Cryptopocalypse：后量子时代的\"狼来了\"，这次狼真的在敲门 (来源: HackerNews)\n- **核心干货**：一篇引爆 HN（617 分、323 评论）的深度分析，讨论 Anthropic 在密码学上的突破如何意外加速了\"密码末日\"的时间线——传统公钥加密体系面临被量子计算实质性威胁的临界点正在提前。配套的还有 age 加密工具发布后量子警告、Lean 形式化验证进入实战，整个安全圈集体失眠。\n- **毒舌/硬核点评**：以前\"后量子迁移\"是安全会议上用来凑 PPT 页数的口号，现在它变成了你周一早上的待办事项第一条。所有还在用 RSA-2048 且觉得\"还能再撑十年\"的架构师，建议今晚就打开迁移文档——哦对了，别忘了先做一次全量密钥盘点，祝你好运。\n- **🔗 传送门**：[点击直达原链接](https://www.argmin.net/p/cryptopocalypse)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和密码债的区别是：技术债你可以假装看不见，密码债会在某个周二下午当着客户的面替你结账。\"",
   "briefing_items": [
     {
-      "title": "Anthropic 格密码研究初步评估",
-      "source": "Hacker News",
-      "summary": "密码学界的\"地震预警\"。社区对 Anthropic 在格密码（Lattice Cryptography）方向的最新发现做了初步评估，核心争议点在于其研究是否对现有格基加密方案（如 Kyber/ML-KEM 这类后量子标准）构成实质性威胁。HN 上 737 分、384 条评论的讨论热度说明——这不是学术八卦，是让整个安全圈半夜爬起来的那种东西。",
-      "commentary": "后量子密码的棺材板刚钉上，Anthropic 就来敲钉子了。建议所有把\"抗量子\"写进 PPT 的厂商先别急着融资，等这波评估结论落地再说——毕竟密码学界的\"初步评估\"往往等于\"我们也很慌\"。",
-      "url": "https://cirg.org/statements/1/"
+      "title": "Amazon Ergo：贝索斯终于把\"开放权重\"这四个字说出口了",
+      "source": "HackerNews",
+      "summary": "亚马逊发布首个开放权重模型 Ergo，主打\"快\"和\"便宜\"，官方话术是要\"保护企业数据不外泄\"。翻译成人话：AWS 客户再也不用偷偷摸摸把数据喂给 OpenAI 了，自家后院就能跑。HN 1490 分、597 条评论，热度说明一切——大家等这个\"反骨\"等太久了。",
+      "commentary": "开放权重是假，抢回企业 AI 钱包是真。Amazon 这步棋下得精明，但\"首个\"二字透着心酸——隔壁 Meta 的 Llama 都迭代到能写自传了，你才刚学会开门。",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
     },
     {
-      "title": "Cloudflare 开源 Clairic 模型权重",
-      "source": "Hacker News",
-      "summary": "Cloudflare 把 Clairic 系统的一套抽取/解析模型直接开源放权重了。对做数据管道、日志解析、结构化提取的团队来说，这是白捡的基建——不用再从零训一个抽取模型，直接拿工业级权重微调。Cloudflare 这步棋本质是把\"数据入口\"的护城河再挖深一层：模型免费，流量和场景归我。",
-      "commentary": "又一家云厂商用\"开源\"做客户获取。权重给你，推理账单归它——这套路比健身房年卡还熟。但话说回来，白嫖工业级抽取模型，这便宜不占白不占。",
-      "url": "https://blog.cloudflare.com/open-clairic/"
+      "title": "Ty 1.0：Python 类型检查的\"降维打击\"正式上线",
+      "source": "HackerNews",
+      "summary": "Astral（就是那个用 Ruff 把 flake8/isort 按在地上摩擦的团队）发布 Ty 1.0，一个用 Rust 写的极速 Python 类型检查器 + 语言服务器。Python 生态苦 mypy 慢如蜗牛久矣，Ty 直接把类型检查从\"喝杯咖啡等结果\"变成\"眨眼即完成\"。",
+      "commentary": "Astral 这家公司的商业模式很清晰——把 Python 工具链里所有\"又慢又难用\"的环节，用 Rust 重写一遍，然后收编。mypy 团队现在应该正在开紧急会议，议题是\"如何优雅地体面退场\"。",
+      "url": "https://astral.sh/blog/ty-1.0"
     },
     {
-      "title": "Roc 语言发布 v0.1.0：八年磨一剑",
-      "source": "Lobste.rs",
-      "summary": "Richard Feldman 的 Roc 终于憋出 0.1.0，距离项目启动整整八年。Roc 主打\"快速、友好、函数式\"，试图在 Rust 的性能与 Elm 的开发体验之间找第三条路。0.1.0 意味着 API 开始趋于稳定，是时候认真评估它能不能进你的技术选型清单了——尤其是那些被 Rust 借用检查器折磨到想转行的团队。",
-      "commentary": "八年发一个 0.1.0，这发布节奏比某些大厂的\"即将到来\"还克制。但正经说，愿意花八年打磨一门语言的人，比花八天套壳一个\"AI 编程语言\"的靠谱一万倍。函数式原教旨主义者可以开始狂欢了，前提是你能说服老板不用 Rust。",
-      "url": "https://rtfeldman.com/roc-0.1.0"
+      "title": "Cryptopocalypse：后量子时代的\"狼来了\"，这次狼真的在敲门",
+      "source": "HackerNews",
+      "summary": "一篇引爆 HN（617 分、323 评论）的深度分析，讨论 Anthropic 在密码学上的突破如何意外加速了\"密码末日\"的时间线——传统公钥加密体系面临被量子计算实质性威胁的临界点正在提前。配套的还有 age 加密工具发布后量子警告、Lean 形式化验证进入实战，整个安全圈集体失眠。",
+      "commentary": "以前\"后量子迁移\"是安全会议上用来凑 PPT 页数的口号，现在它变成了你周一早上的待办事项第一条。所有还在用 RSA-2048 且觉得\"还能再撑十年\"的架构师，建议今晚就打开迁移文档——哦对了，别忘了先做一次全量密钥盘点，祝你好运。",
+      "url": "https://www.argmin.net/p/cryptopocalypse"
     },
     {
-      "quote": "\"八年的 0.1.0 胜过八天的 1.0——技术这行，愿意慢的人，往往最后跑得最快。\""
+      "quote": "\"技术债和密码债的区别是：技术债你可以假装看不见，密码债会在某个周二下午当着客户的面替你结账。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50707834",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "summary": "",
-      "url": "https://cirg.org/statements/1/",
+      "id": "hn:50718402",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "<a href=\"https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;12&#x2F;01&#x2F;amazon-releases-its-first-...</a><p><a href=\"https:&#x2F;&#x2F",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
       "source": "Hacker News",
-      "score": 737,
-      "comments": 384
+      "score": 1490,
+      "comments": 597
     },
     {
-      "id": "hn:50707866",
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "id": "hn:50717444",
+      "title": "Ty 1.0: Fast Python type checker and language server",
       "summary": "",
-      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "url": "https://astral.sh/blog/ty-1.0",
       "source": "Hacker News",
-      "score": 558,
-      "comments": 400
+      "score": 596,
+      "comments": 138
+    },
+    {
+      "id": "hn:50724017",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Hacker News",
+      "score": 225,
+      "comments": 119
+    },
+    {
+      "id": "hn:50720734",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "summary": "<a href=\"https:&#x2F;&#x2F;2k.com&#x2F;games&#x2F;borderlands&#x2F;news&#x2F;borderlands-science&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;2k.com&#x2F;games&#x2F;borderlands&#x2F;news&#x2F;borderlands-science&#x2F;</a>",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "source": "Hacker News",
+      "score": 271,
+      "comments": 96
+    },
+    {
+      "id": "hn:50718594",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;drmichaellevin&#x2F;status&#x2F;2097681695856058801\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;drmichaellevin&#x2F;status&#x2F;2097681695856058801</a><p><a href=\"https:&#x2F;&#x2F;www.mdpi.com&#x2F;2409-9287&#x2F;11&#x2F;5&#x2F;161\" rel=\"nofollow\">https:&#x2F;",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "source": "Hacker News",
+      "score": 201,
+      "comments": 137
+    },
+    {
+      "id": "hn:50719485",
+      "title": "ATProto's private data protocol is now in beta",
+      "summary": "",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "source": "Hacker News",
+      "score": 327,
+      "comments": 144
     },
     {
       "id": "lob:bbo39t",
@@ -54,163 +90,105 @@
       "summary": "",
       "url": "https://rtfeldman.com/roc-0.1.0",
       "source": "Lobste.rs",
-      "score": 164,
-      "comments": 50,
+      "score": 184,
+      "comments": 51,
       "tags": [
         "release"
       ]
     },
     {
-      "id": "hn:50710269",
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "id": "hn:50724381",
+      "title": "OpenMono: The open-source mono font",
       "summary": "",
-      "url": "https://blog.cloudflare.com/open-clairic/",
+      "url": "https://openmono.com/",
       "source": "Hacker News",
-      "score": 233,
-      "comments": 47
+      "score": 182,
+      "comments": 57
     },
     {
-      "id": "hn:50714945",
+      "id": "hn:50698717",
       "title": "Advent of Code 2026",
       "summary": "",
-      "url": "https://adventofcode.com/2026",
+      "url": "https://adventofcode.com/",
       "source": "Hacker News",
-      "score": 234,
-      "comments": 101
+      "score": 539,
+      "comments": 592
     },
     {
-      "id": "hn:50712373",
-      "title": "Bob's Company",
-      "summary": "",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "id": "hn:50716305",
+      "title": "Cryptopocalypse",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthropic-cryptographic-breakthrough\" rel=\"nofollow\">https:&#x2F;&#x2F;www.fastcompany.com&#x2F;91650570&#x2F;chaotic-rollout-anthrop...</a>",
+      "url": "https://www.argmin.net/p/cryptopocalypse",
       "source": "Hacker News",
-      "score": 331,
-      "comments": 173
+      "score": 617,
+      "comments": 323
     },
     {
-      "id": "hn:50713966",
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "id": "lob:bmrool",
+      "title": "“…and the proof is checked in Lean”",
       "summary": "",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "source": "Hacker News",
-      "score": 163,
-      "comments": 110
-    },
-    {
-      "id": "lob:foohpo",
-      "title": "Why I can't sell you a €1 email inbox",
-      "summary": "",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/",
       "source": "Lobste.rs",
-      "score": 142,
-      "comments": 30,
+      "score": 67,
+      "comments": 22,
       "tags": [
-        "email",
-        "law"
+        "formalmethods"
       ]
     },
     {
-      "id": "lob:jm6vtf",
-      "title": "Now It Can Be Told",
+      "id": "lob:5kmyma",
+      "title": "The Big List of Slop",
       "summary": "",
-      "url": "https://scottaaronson.blog/?p=10405",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop/",
       "source": "Lobste.rs",
-      "score": 49,
+      "score": 122,
       "comments": 25,
       "tags": [
-        "cryptography"
+        "practices"
       ]
     },
     {
-      "id": "hn:50713342",
-      "title": "Goals don't work. Rely on your values",
+      "id": "lob:r3jksp",
+      "title": "age and post-quantum cryptography",
       "summary": "",
-      "url": "https://adam.ci/train/goals-do-not-work/",
-      "source": "Hacker News",
-      "score": 137,
-      "comments": 58
-    },
-    {
-      "id": "hn:50714812",
-      "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-      "summary": "",
-      "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
-      "source": "Hacker News",
-      "score": 133,
-      "comments": 52
-    },
-    {
-      "id": "lob:5tvkbt",
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "summary": "",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "url": "https://age-encryption.org/pq-warning",
       "source": "Lobste.rs",
-      "score": 34,
-      "comments": 2,
+      "score": 56,
+      "comments": 5,
       "tags": [
-        "linux",
-        "networking"
+        "cryptography",
+        "security"
       ]
     },
     {
-      "id": "hn:50713581",
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "id": "hn:50724245",
+      "title": "Repository Is Maintained by the New Official Heretic Community",
       "summary": "",
-      "url": "https://draftmux.raine.dev/",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
       "source": "Hacker News",
-      "score": 103,
-      "comments": 34
+      "score": 162,
+      "comments": 14
     },
     {
-      "id": "arxiv:2611.41888v1",
-      "title": "The Emergence of Action Spaces in Reinforcement Learning",
-      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent ",
-      "url": "https://arxiv.org/abs/2611.41888v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "arxiv_id": "2611.41888v1"
-    },
-    {
-      "id": "arxiv:2611.41862v1",
-      "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-      "summary": "Train-inference mismatch is a well-known problem that degrades reinforcement learning with verifiable rewards (RLVR) performance. This problem is currently framed as training the trainer with samples coming from an imperfect version of itself: a sampler optimized to meet some efficiency criteria. Th",
-      "url": "https://arxiv.org/abs/2611.41862v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2611.41862v1"
-    },
-    {
-      "id": "lob:nahfmq",
-      "title": "Carnegie Mellon's School of Computer Science is putting full classroom lectures from its faculty on YouTube for free",
+      "id": "lob:ayjx8b",
+      "title": "Tecolot - Native terminal for macOS",
       "summary": "",
-      "url": "https://www.cs.cmu.edu/learn/index",
+      "url": "https://tecolot.com/",
       "source": "Lobste.rs",
-      "score": 53,
+      "score": 38,
       "comments": 3,
       "tags": [
-        "compsci",
-        "education"
+        "mac"
       ]
     },
     {
-      "id": "lob:8tyiy7",
-      "title": "The Math Behind Counter-Strike Surfing",
+      "id": "hn:50724771",
+      "title": "TinyGo 0.45.0",
       "summary": "",
-      "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
-      "source": "Lobste.rs",
-      "score": 40,
-      "comments": 2,
-      "tags": [
-        "games",
-        "math"
-      ]
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "source": "Hacker News",
+      "score": 164,
+      "comments": 14
     },
     {
       "id": "rss:5f6516f9bd",
@@ -221,25 +199,33 @@
       "score": 0
     },
     {
-      "id": "rss:348ae7a8c5",
-      "title": "Ollama v1 OpenAI Compat Drops Think Toggle",
-      "summary": "This week, the AI world buzzed with Decrypt’s deep dive into Alibaba’s Qwen model family, sparking renewed interest in how large language models are being deployed across different ecosystems. While the article highlights the versatility of Qwen, it didn’t mention a subtle but critical issue we rece",
-      "url": "https://dev.to/apexgridtech/ollama-v1-openai-compat-drops-think-toggle-3om0",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "hn:50726701",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "source": "Hacker News",
+      "score": 104,
+      "comments": 21
     },
     {
-      "id": "lob:mcodii",
-      "title": "A Better UTF-8 Automaton",
+      "id": "lob:t9cnft",
+      "title": "Killed any mutants lately?",
       "summary": "",
-      "url": "https://orlp.net/blog/utf8-dfa/",
+      "url": "https://entropicthoughts.com/killed-any-mutants-recently",
       "source": "Lobste.rs",
-      "score": 59,
-      "comments": 3,
+      "score": 20,
+      "comments": 10,
       "tags": [
-        "c",
-        "performance"
+        "testing"
       ]
+    },
+    {
+      "id": "rss:716dfc36cd",
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment",
+      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "source": "Tech RSS",
+      "score": 0
     }
   ],
   "ai_curated": true
