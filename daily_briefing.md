@@ -4,26 +4,26 @@
 
 ---
 
-### 1. 📌 NSA 建议立即向后量子密码迁移 (来源: HackerNews)
-- **核心干货**：美国国家安全局发布正式新闻稿，敦促各机构"立即"启动向后量子密码（PQC）的迁移，而非继续观望。这次不是学术预警，是国家级安全机构把倒计时摆到台面上——意味着"先收割后解密"（harvest now, decrypt later）的威胁已被视为现实风险，而非未来假设。配套的还有 Filippo Valsorda 的解读文章，值得对照着看。
-- **毒舌/硬核点评**：量子计算机还没能破解你的密码，但 NSA 已经先破解了你的拖延症——"立即"两个字写在官方新闻稿里，翻译成人话就是：你的 RSA 密钥保质期比你家酸奶还短。
-- **🔗 传送门**：[NSA 原文](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) ｜ [Filippo 解读](https://words.filippo.io/nsa-advisory/)
+### 1. 📌 NSA 摊牌：后量子加密，别等了，现在就换 (来源: HackerNews)
+- **核心干货**：NSA 罕见发布紧急指令，要求政府与国防承包商立即启动后量子密码（PQC）迁移，而非按部就班等到 2030 年代。配合 Cloudflare 宣布 2027 年全线后量子化、WireGuard 作者 Jason Donenfeld 同步推进 PQ-WireGuard v2，整个加密栈正在被"量子恐惧"集体加速。
+- **毒舌/硬核点评**：翻译一下 NSA 的潜台词——"我们可能已经知道点什么了，你们最好别赌量子计算机造不出来。" 当年嫌 PQC 算法又慢又占带宽的架构师们，现在得连夜改配置了。
+- **🔗 传送门**：[点击直达原链接](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 
 ---
 
-### 2. 📌 Nvidia 联手 SpaceX，把数据中心发射进太空 (来源: HackerNews)
-- **核心干货**：Nvidia 与 SpaceX 达成合作，计划将数据中心部署到轨道上。核心逻辑是绕开地面数据中心的电力、散热和土地审批瓶颈——太空有近乎无限的太阳能和天然的低温散热环境。这不是科幻 PPT，是两家各自领域最强势的公司把"算力上天"从段子变成工程路线图。
-- **毒舌/硬核点评**：地球上的电不够用了，散热风扇吵到邻居了，于是老黄决定把机房搬到没有物业管的地方。以后 GPU 宕机的报错信息大概是"信号丢失，请检查卫星是否过境"——运维工程师的噩梦从此多了个大气层。
-- **🔗 传送门**：[点击直达原链接](https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880)
+### 2. 📌 misa77：号称比 zstd 快 3 倍、压缩率还更好？(来源: GitHub / Show HN)
+- **核心干货**：一个全新的压缩库 misa77 宣称解压速度最高达 zstd 的 3 倍，同时压缩比更优。若数据属实，这直接冲击 zstd 在存储、日志、传输管道中的默认地位——毕竟 zstd 已经是无数系统的底层基石。
+- **毒舌/硬核点评**：压缩界的"我全都要"宣言。但先别急着迁移生产环境——历史上每一个"全面吊打 zstd"的项目，最后都在真实语料上被教做人。让子弹飞一会儿，benchmark 代码先读三遍。
+- **🔗 传送门**：[点击直达原链接](https://github.com/welcome-to-the-sunny-side/misa77/tree/main)
 
 ---
 
-### 3. 📌 OpenEmbed：开源全栈多模态嵌入模型家族 (来源: ArXiv)
-- **核心干货**：业界顶级多模态嵌入模型要么锁在 Google/Amazon/字节的闭源 API 里，要么只放权重不放数据、配方和代码。OpenEmbed 直接把 0.8B–9B 全系列模型连同训练数据、后训练 recipe 和代码一起开源。对做 RAG、跨模态检索和多模态搜索的团队来说，这是第一次能真正"拆开引擎盖"复现和微调，而不是对着黑盒 API 祈祷。
-- **毒舌/硬核点评**：别人开源叫"给你权重自己玩"，OpenEmbed 开源叫"连菜谱和灶台一起搬给你"。那些靠"模型即服务"收租的厂商，现在得解释一下自己的溢价到底买的是模型还是那层 API 包装纸。
-- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.02432v1)
+### 3. 📌 计算机操作智能体的"幻觉手"：Grounded Policy Learning (来源: ArXiv)
+- **核心干货**：针对 computer use agent（CUA）的经典病症——模型做出的操作"看起来合理"却和当前屏幕内容对不上——论文提出 grounded policy learning，强制智能体的每一步动作锚定在真实截图的视觉证据上。这是让 AI 真正"会用电脑"而非"表演会用电脑"的关键一步。
+- **毒舌/硬核点评**：现在的 CUA 就像个自信满满的实习生，点起按钮来行云流水，可惜点的是隔壁窗口。这篇论文治的就是这种"操作幻觉"，毕竟能落地的 Agent 才配谈生产力，否则只是昂贵的屏幕保护程序。
+- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.04357v1)
 
 ---
 
 ### 🗣️ 今日顶男金句
-> "技术迁移和健身一样，所有人都知道该开始，所有人都在等'下个版本'——区别是量子计算机不会等你练出腹肌。"
+> 后量子加密的迁移窗口，就像减肥的最佳时机——永远是"现在"，而你总在等"明天"。
