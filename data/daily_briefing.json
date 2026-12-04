@@ -1,168 +1,138 @@
 {
-  "date": "2026-12-04",
-  "update_time": "2026-12-04 00:31:58",
+  "date": "2026-12-05",
+  "update_time": "2026-12-04 20:27:34",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-04\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Cloudflare 宣布 2027 年全面迈入后量子时代 (来源: Hacker News)\n- **核心干货**：Cloudflare 正式启动 \"Quantum Leap\" 项目，计划在 2027 年实现全网络的后量子密码学（PQC）迁移。这意味着从 TLS 握手到内部服务通信，全线切换到抗量子算法，而不是象征性地在边缘开个开关。配合 NSA 同日放话\"立即迁移\"，以及 Tailscale、WireGuard 相继跟进 PQC 密钥交换，整个基础设施圈已经进入集体倒计时。\n- **毒舌/硬核点评**：量子计算机还没造出来能破解 RSA 的那一天，但\"量子恐慌\"已经先把整个行业逼着加了一轮班。不过话说回来，等真出事再迁移，那叫考古，不叫运维。\n- **🔗 传送门**：[点击直达原链接](https://blog.cloudflare.com/project-quantum-leap/)\n\n---\n\n### 2. 📌 MiniMax-M4：原生多模态 MoE 开源权重模型 (来源: GitHub Trending)\n- **核心干货**：MiniMax 放出 M4，一个开源权重的原生多模态混合专家模型——注意\"原生多模态\"不是后期拼接视觉编码器那种缝合怪，而是从训练阶段就吃多模态数据。在开源权重模型与闭源旗舰差距究竟还有多远的争论（同日 Sebastian Raschka 那篇 408 条评论的爆款文章正在吵这个）背景下，M4 是又一个把\"差距\"往下压的实证。\n- **毒舌/硬核点评**：开源模型的军备竞赛已经卷到\"发布即 SOTA、三天后被追平\"的节奏。对开发者是天大的好事，对模型公司则是\"我们花几千万训的东西，GitHub 上免费下\"的持续心梗。\n- **🔗 传送门**：[点击直达原链接](https://github.com/MiniMax-AI/MiniMax-M4)\n\n---\n\n### 3. 📌 21 年高龄 Linux 内核漏洞：一个 IPv6 包就能翻墙 (来源: Tech RSS)\n- **核心干货**：Linux Netfilter 连接跟踪模块爆出 CVE-2026-139281，CVSS 9.1，无需任何凭证即可用特制 IPv6 包绕过有状态防火墙规则，访问本应被拦截的服务。这个洞在代码里躺了 21 年——也就是说，你过去二十年对\"防火墙挡住了\"的所有信任，都建立在一个可能漏风的假设上。\n- **毒舌/硬核点评**：安全圈的老笑话又应验了——\"有状态防火墙\"的\"状态\"可能指的是\"我们以为它在工作\"的状态。赶紧打补丁，别让你的 IPv6 成为别人家的后门。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> 后量子迁移的真正难点从来不是算法，而是让那批\"等出问题再说\"的人相信，出问题的那一刻，已经没有\"再说\"了。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-05\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 AI 是否\"重新发现\"了 NSA 自 2015 年就掌握的椭圆曲线密码攻击？ (来源: HackerNews)\n- **核心干货**：一篇技术分析文章抛出重磅质疑——某 AI 系统独立推导出的 ECC（椭圆曲线密码）攻击手法，可能早在 2015 年就被 NSA 内部掌握却秘而不宣。文章深挖了算法细节与时间线，直指\"AI 原创发现\"的叙事背后可能只是一次昂贵的情报翻新。\n- **毒舌/硬核点评**：AI 又一次证明了它的\"创造力\"——把人类藏了十年的黑料重新发明一遍，然后全网惊呼\"AI 太强了\"。真正的问题不是 AI 能不能攻破密码学，而是 NSA 的抽屉里还锁着多少个 2015 年的\"未来\"。\n- **🔗 传送门**：[点击直达原链接](https://an.dywa.ng/ecc.html)\n\n---\n\n### 2. 📌 Weavon：9.3MB 的 Rust 重写版 Pandoc，快 15-50 倍且无需 TeX 生成 PDF (来源: GitHub)\n- **核心干货**：开发者用安全 Rust 重写了 Pandoc 3.13，单文件 9.3MB 对比原版 195MB 的臃肿体量，还彻底甩掉了动辄数 GB 的 TeX Live 依赖——PDF 输出原生搞定。支持度号称 99.93%，性能提升 15-50 倍，零运行时依赖。\n- **毒舌/硬核点评**：Pandoc 的 195MB 里大概有 190MB 是历史包袱和 Haskell 的浪漫。Rust 青年再一次用\"我重写了一遍\"羞辱了整个生态——只不过这次，人家是真的快，不是靠嘴快。\n- **🔗 传送门**：[点击直达原链接](https://github.com/weavon/weavon)\n\n---\n\n### 3. 📌 沉睡 21 年的 Linux 内核高危漏洞：精心构造的 IPv6 包可绕过防火墙 (来源: 新闻)\n- **核心干货**：Linux 内核 Netfilter 连接跟踪模块爆出 CVE-2026-139281，CVSS 评分 9.1。远程攻击者无需任何凭据，发送特制 IPv6 流量即可穿透状态防火墙，访问本应被拦截的内部服务。该缺陷潜伏长达 21 年——比你大多数同事的工龄还长。\n- **毒舌/硬核点评**：一个漏洞熬过了 21 年，比很多开源项目活得都久，还顺手把\"状态防火墙\"这块招牌砸了个稀碎。下次谁再吹 IPv6 \"更安全\"，就把这条 CVE 甩他脸上——协议再新，也救不了代码里的祖传逻辑。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术债和安全隐患的区别只有一个：技术债你知道它在那儿，安全隐患你以为它不在。",
   "briefing_items": [
     {
-      "title": "Cloudflare 宣布 2027 年全面迈入后量子时代",
-      "source": "Hacker News",
-      "summary": "Cloudflare 正式启动 \"Quantum Leap\" 项目，计划在 2027 年实现全网络的后量子密码学（PQC）迁移。这意味着从 TLS 握手到内部服务通信，全线切换到抗量子算法，而不是象征性地在边缘开个开关。配合 NSA 同日放话\"立即迁移\"，以及 Tailscale、WireGuard 相继跟进 PQC 密钥交换，整个基础设施圈已经进入集体倒计时。",
-      "commentary": "量子计算机还没造出来能破解 RSA 的那一天，但\"量子恐慌\"已经先把整个行业逼着加了一轮班。不过话说回来，等真出事再迁移，那叫考古，不叫运维。",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+      "title": "AI 是否\"重新发现\"了 NSA 自 2015 年就掌握的椭圆曲线密码攻击？",
+      "source": "HackerNews",
+      "summary": "一篇技术分析文章抛出重磅质疑——某 AI 系统独立推导出的 ECC（椭圆曲线密码）攻击手法，可能早在 2015 年就被 NSA 内部掌握却秘而不宣。文章深挖了算法细节与时间线，直指\"AI 原创发现\"的叙事背后可能只是一次昂贵的情报翻新。",
+      "commentary": "AI 又一次证明了它的\"创造力\"——把人类藏了十年的黑料重新发明一遍，然后全网惊呼\"AI 太强了\"。真正的问题不是 AI 能不能攻破密码学，而是 NSA 的抽屉里还锁着多少个 2015 年的\"未来\"。",
+      "url": "https://an.dywa.ng/ecc.html"
     },
     {
-      "title": "MiniMax-M4：原生多模态 MoE 开源权重模型",
-      "source": "GitHub Trending",
-      "summary": "MiniMax 放出 M4，一个开源权重的原生多模态混合专家模型——注意\"原生多模态\"不是后期拼接视觉编码器那种缝合怪，而是从训练阶段就吃多模态数据。在开源权重模型与闭源旗舰差距究竟还有多远的争论（同日 Sebastian Raschka 那篇 408 条评论的爆款文章正在吵这个）背景下，M4 是又一个把\"差距\"往下压的实证。",
-      "commentary": "开源模型的军备竞赛已经卷到\"发布即 SOTA、三天后被追平\"的节奏。对开发者是天大的好事，对模型公司则是\"我们花几千万训的东西，GitHub 上免费下\"的持续心梗。",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+      "title": "Weavon：9.3MB 的 Rust 重写版 Pandoc，快 15-50 倍且无需 TeX 生成 PDF",
+      "source": "GitHub",
+      "summary": "开发者用安全 Rust 重写了 Pandoc 3.13，单文件 9.3MB 对比原版 195MB 的臃肿体量，还彻底甩掉了动辄数 GB 的 TeX Live 依赖——PDF 输出原生搞定。支持度号称 99.93%，性能提升 15-50 倍，零运行时依赖。",
+      "commentary": "Pandoc 的 195MB 里大概有 190MB 是历史包袱和 Haskell 的浪漫。Rust 青年再一次用\"我重写了一遍\"羞辱了整个生态——只不过这次，人家是真的快，不是靠嘴快。",
+      "url": "https://github.com/weavon/weavon"
     },
     {
-      "title": "21 年高龄 Linux 内核漏洞：一个 IPv6 包就能翻墙",
-      "source": "Tech RSS",
-      "summary": "Linux Netfilter 连接跟踪模块爆出 CVE-2026-139281，CVSS 9.1，无需任何凭证即可用特制 IPv6 包绕过有状态防火墙规则，访问本应被拦截的服务。这个洞在代码里躺了 21 年——也就是说，你过去二十年对\"防火墙挡住了\"的所有信任，都建立在一个可能漏风的假设上。",
-      "commentary": "安全圈的老笑话又应验了——\"有状态防火墙\"的\"状态\"可能指的是\"我们以为它在工作\"的状态。赶紧打补丁，别让你的 IPv6 成为别人家的后门。",
+      "title": "沉睡 21 年的 Linux 内核高危漏洞：精心构造的 IPv6 包可绕过防火墙",
+      "source": "新闻",
+      "summary": "Linux 内核 Netfilter 连接跟踪模块爆出 CVE-2026-139281，CVSS 评分 9.1。远程攻击者无需任何凭据，发送特制 IPv6 流量即可穿透状态防火墙，访问本应被拦截的内部服务。该缺陷潜伏长达 21 年——比你大多数同事的工龄还长。",
+      "commentary": "一个漏洞熬过了 21 年，比很多开源项目活得都久，还顺手把\"状态防火墙\"这块招牌砸了个稀碎。下次谁再吹 IPv6 \"更安全\"，就把这条 CVE 甩他脸上——协议再新，也救不了代码里的祖传逻辑。",
       "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
     },
     {
-      "quote": "后量子迁移的真正难点从来不是算法，而是让那批\"等出问题再说\"的人相信，出问题的那一刻，已经没有\"再说\"了。"
+      "quote": "技术债和安全隐患的区别只有一个：技术债你知道它在那儿，安全隐患你以为它不在。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50744609",
-      "title": "Cloudflare will be fully post-quantum in 2027",
+      "id": "hn:50762585",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "summary": "",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
-      "score": 733,
-      "comments": 403
+      "score": 510,
+      "comments": 341
     },
     {
-      "id": "hn:50747624",
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "summary": "",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "id": "hn:50762625",
+      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports ",
+      "url": "https://github.com/weavon/weavon",
       "source": "Hacker News",
-      "score": 388,
-      "comments": 140
+      "score": 141,
+      "comments": 62
     },
     {
-      "id": "hn:50750276",
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "summary": "",
-      "url": "https://tailscale.com/blog/pqc-key-exchange",
-      "source": "Hacker News",
-      "score": 264,
-      "comments": 45
-    },
-    {
-      "id": "hn:50751083",
-      "title": "NixOS 26.11",
+      "id": "lob:pqbxd3",
+      "title": "NixOS 26.11 released",
       "summary": "",
       "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "source": "Hacker News",
-      "score": 335,
-      "comments": 144
+      "source": "Lobste.rs",
+      "score": 92,
+      "comments": 13,
+      "tags": [
+        "nix",
+        "release"
+      ]
     },
     {
-      "id": "hn:50752861",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
+      "id": "hn:50762368",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
       "summary": "",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "url": "https://cleanyour.tv",
       "source": "Hacker News",
-      "score": 173,
-      "comments": 104
+      "score": 238,
+      "comments": 99
     },
     {
-      "id": "hn:50749376",
-      "title": "Prelude 9B open European model",
+      "id": "hn:50764475",
+      "title": "Claude still falls for old jailbreak exploits",
       "summary": "",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News",
-      "score": 780,
-      "comments": 188
+      "score": 151,
+      "comments": 67
     },
     {
-      "id": "hn:50749139",
+      "id": "hn:50759568",
+      "title": "Got PQC?",
+      "summary": "",
+      "url": "https://www.gotpqc.com",
+      "source": "Hacker News",
+      "score": 264,
+      "comments": 133
+    },
+    {
+      "id": "lob:hfgpx2",
       "title": "Rex is now available to everyone",
       "summary": "",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Hacker News",
-      "score": 594,
-      "comments": 221
-    },
-    {
-      "id": "hn:50748168",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "summary": "",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "source": "Hacker News",
-      "score": 477,
-      "comments": 408
-    },
-    {
-      "id": "lob:ysw16u",
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security",
-      "summary": "",
-      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
       "source": "Lobste.rs",
-      "score": 170,
-      "comments": 106,
+      "score": 78,
+      "comments": 95,
       "tags": [
-        "cryptography",
-        "security"
+        "release"
       ]
     },
     {
-      "id": "hn:50736151",
-      "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+      "id": "lob:o2hrj6",
+      "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
       "summary": "",
-      "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-      "source": "Hacker News",
-      "score": 148,
-      "comments": 90
-    },
-    {
-      "id": "hn:50748433",
-      "title": "Laravel for COBOL",
-      "summary": "",
-      "url": "https://github.com/pihedy/laravel-cobol",
-      "source": "Hacker News",
-      "score": 360,
-      "comments": 117
-    },
-    {
-      "id": "hn:50751970",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "summary": "",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "source": "Hacker News",
-      "score": 148,
-      "comments": 31
-    },
-    {
-      "id": "lob:mvjmqo",
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "summary": "",
-      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
       "source": "Lobste.rs",
-      "score": 83,
-      "comments": 6,
+      "score": 60,
+      "comments": 14,
       "tags": [
-        "cryptography",
-        "security"
+        "a11y",
+        "culture"
       ]
     },
     {
-      "id": "hn:50751763",
-      "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+      "id": "hn:50764235",
+      "title": "Into which trinitarian heresy hath ye fallen?",
       "summary": "",
-      "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+      "url": "https://blesswrong.com",
       "source": "Hacker News",
-      "score": 116,
-      "comments": 37
+      "score": 148,
+      "comments": 91
+    },
+    {
+      "id": "lob:rwi43l",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "summary": "",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "Lobste.rs",
+      "score": 50,
+      "comments": 7,
+      "tags": [
+        "cryptography"
+      ]
     },
     {
       "id": "lob:fyhs2z",
@@ -170,8 +140,8 @@
       "summary": "",
       "url": "https://cachebag.sh/journal/palindrome/",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 12,
+      "score": 65,
+      "comments": 18,
       "tags": [
         "linux",
         "networking",
@@ -179,24 +149,84 @@
       ]
     },
     {
-      "id": "rss:7b4ea77fd4",
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If expl",
-      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "lob:9evvol",
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "summary": "",
+      "url": "https://lr0.org/blog/p/winxp/",
+      "source": "Lobste.rs",
+      "score": 44,
+      "comments": 9,
+      "tags": [
+        "historical",
+        "windows"
+      ]
     },
     {
-      "id": "lob:cytisv",
-      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "id": "hn:50763626",
+      "title": "Icewind Dale",
       "summary": "",
-      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+      "url": "https://www.filfre.net/2026/12/icewind-dale/",
+      "source": "Hacker News",
+      "score": 119,
+      "comments": 71
+    },
+    {
+      "id": "hn:50761885",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "summary": "",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "source": "Hacker News",
+      "score": 130,
+      "comments": 31
+    },
+    {
+      "id": "hn:50763308",
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "summary": "",
+      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+      "source": "Hacker News",
+      "score": 114,
+      "comments": 36
+    },
+    {
+      "id": "lob:kr9sku",
+      "title": "An OS with no threads - The Actor Model",
+      "summary": "",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 2,
+      "score": 23,
+      "comments": 8,
       "tags": [
-        "networking"
+        "compsci",
+        "osdev",
+        "rust"
       ]
+    },
+    {
+      "id": "arxiv:2612.06318v1",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level",
+      "url": "https://arxiv.org/abs/2612.06318v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.06318v1"
+    },
+    {
+      "id": "arxiv:2612.06302v1",
+      "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+      "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a di",
+      "url": "https://arxiv.org/abs/2612.06302v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.06302v1"
     },
     {
       "id": "rss:e25daee809",
@@ -207,24 +237,16 @@
       "score": 0
     },
     {
-      "id": "lob:e17sb3",
-      "title": "I realized that Mitos looks like an appealing successor to Helix",
+      "id": "lob:ikt7eo",
+      "title": "The Demise of Deno",
       "summary": "",
-      "url": "https://ergaster.org/thoughts/mitos-helix-successor/",
+      "url": "https://kitsonkelly.com/posts/demise-of-deno",
       "source": "Lobste.rs",
-      "score": 18,
-      "comments": 6,
+      "score": 26,
+      "comments": 11,
       "tags": [
-        "editors"
+        "javascript"
       ]
-    },
-    {
-      "id": "rss:5864d04d41",
-      "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-      "summary": "ibrary author here!since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time.arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompila",
-      "url": "https://arktype.io/docs/blog/3.0",
-      "source": "Tech RSS",
-      "score": 0
     }
   ],
   "ai_curated": true
