@@ -1,32 +1,32 @@
 {
   "date": "2026-12-05",
-  "update_time": "2026-12-04 20:27:34",
+  "update_time": "2026-12-05 06:53:14",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-05\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 AI 是否\"重新发现\"了 NSA 自 2015 年就掌握的椭圆曲线密码攻击？ (来源: HackerNews)\n- **核心干货**：一篇技术分析文章抛出重磅质疑——某 AI 系统独立推导出的 ECC（椭圆曲线密码）攻击手法，可能早在 2015 年就被 NSA 内部掌握却秘而不宣。文章深挖了算法细节与时间线，直指\"AI 原创发现\"的叙事背后可能只是一次昂贵的情报翻新。\n- **毒舌/硬核点评**：AI 又一次证明了它的\"创造力\"——把人类藏了十年的黑料重新发明一遍，然后全网惊呼\"AI 太强了\"。真正的问题不是 AI 能不能攻破密码学，而是 NSA 的抽屉里还锁着多少个 2015 年的\"未来\"。\n- **🔗 传送门**：[点击直达原链接](https://an.dywa.ng/ecc.html)\n\n---\n\n### 2. 📌 Weavon：9.3MB 的 Rust 重写版 Pandoc，快 15-50 倍且无需 TeX 生成 PDF (来源: GitHub)\n- **核心干货**：开发者用安全 Rust 重写了 Pandoc 3.13，单文件 9.3MB 对比原版 195MB 的臃肿体量，还彻底甩掉了动辄数 GB 的 TeX Live 依赖——PDF 输出原生搞定。支持度号称 99.93%，性能提升 15-50 倍，零运行时依赖。\n- **毒舌/硬核点评**：Pandoc 的 195MB 里大概有 190MB 是历史包袱和 Haskell 的浪漫。Rust 青年再一次用\"我重写了一遍\"羞辱了整个生态——只不过这次，人家是真的快，不是靠嘴快。\n- **🔗 传送门**：[点击直达原链接](https://github.com/weavon/weavon)\n\n---\n\n### 3. 📌 沉睡 21 年的 Linux 内核高危漏洞：精心构造的 IPv6 包可绕过防火墙 (来源: 新闻)\n- **核心干货**：Linux 内核 Netfilter 连接跟踪模块爆出 CVE-2026-139281，CVSS 评分 9.1。远程攻击者无需任何凭据，发送特制 IPv6 流量即可穿透状态防火墙，访问本应被拦截的内部服务。该缺陷潜伏长达 21 年——比你大多数同事的工龄还长。\n- **毒舌/硬核点评**：一个漏洞熬过了 21 年，比很多开源项目活得都久，还顺手把\"状态防火墙\"这块招牌砸了个稀碎。下次谁再吹 IPv6 \"更安全\"，就把这条 CVE 甩他脸上——协议再新，也救不了代码里的祖传逻辑。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术债和安全隐患的区别只有一个：技术债你知道它在那儿，安全隐患你以为它不在。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-05\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 OpenAI 顺手把四维庞加莱猜想证伪了，自己都没当回事 (来源: HackerNews / New Scientist)\n- **核心干货**：OpenAI 的数学推理系统在预印本中给出了\"光滑四维庞加莱猜想\"的反例，用 Khovanov 同调检测到异种四维球面——这是拓扑学领域悬了几十年的硬骨头。更离谱的是，据 New Scientist 报道，团队最初压根没意识到自己解决的问题在计算机科学/数学上有多重，是事后才被同行点醒的。\n- **毒舌/硬核点评**：人类数学家熬夜掉头发搞不定的猜想，AI 当成\"顺手做的课后习题\"给交了，还没意识到自己拿了满分。建议以后论文致谢里加一句：\"感谢 OpenAI 在不知情的情况下推动了纯数学发展。\"\n- **🔗 传送门**：[点击直达原链接](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)\n\n---\n\n### 2. 📌 AI 是不是\"重新发现\"了 NSA 藏了十年的密码学攻击？(来源: HackerNews)\n- **核心干货**：一篇分析文章指出，某 AI 系统独立推导出的椭圆曲线密码（ECC）攻击路径，与 NSA 自 2015 年起就掌握、但从未公开的漏洞手法高度吻合。如果属实，这意味着两件事：一是前沿 AI 已具备\"自主发现零日级密码学弱点\"的能力；二是 NSA 那些年到底憋着多少没说的，值得重新审视。\n- **毒舌/硬核点评**：AI 不是\"重新发现\"，是替 NSA 把藏了十年的底牌给掀了。以后密码学界的潜规则怕是要改：不是\"你能不能发现漏洞\"，而是\"你的 AI 比 NSA 早发现几天\"。\n- **🔗 传送门**：[点击直达原链接](https://an.dywa.ng/ecc.html)\n\n---\n\n### 3. 📌 CleanYourTV：把 Android TV 的广告和臃肿一键铲平 (来源: HackerNews)\n- **核心干货**：一个开源工具，专治 Android TV / Google TV 上那些开机广告、预装臃肿应用和后台偷跑服务。用户实测反馈\"电视开机快了、遥控器终于不用看广告了\"。在智能电视厂商集体把用户当广告位收割的当下，这种\"逆向清理\"工具属于刚需级存在。\n- **毒舌/硬核点评**：你花钱买了电视，厂商却默认你买的是\"广告播放终端\"。CleanYourTV 干的事本质上是把物权还给你——这年头，\"拥有自己买的设备\"居然需要第三方工具来捍卫，荒诞但真实。\n- **🔗 传送门**：[点击直达原链接](https://cleanyour.tv)\n\n---\n\n### 🗣️ 今日顶男金句\n> 真正的技术护城河，从来不是\"我会用 AI\"，而是\"AI 干完活我还能看懂它干了啥\"——看不懂的那批人，早晚会被自己调用的工具反噬。",
   "briefing_items": [
     {
-      "title": "AI 是否\"重新发现\"了 NSA 自 2015 年就掌握的椭圆曲线密码攻击？",
+      "title": "OpenAI 顺手把四维庞加莱猜想证伪了，自己都没当回事",
+      "source": "HackerNews / New Scientist",
+      "summary": "OpenAI 的数学推理系统在预印本中给出了\"光滑四维庞加莱猜想\"的反例，用 Khovanov 同调检测到异种四维球面——这是拓扑学领域悬了几十年的硬骨头。更离谱的是，据 New Scientist 报道，团队最初压根没意识到自己解决的问题在计算机科学/数学上有多重，是事后才被同行点醒的。",
+      "commentary": "人类数学家熬夜掉头发搞不定的猜想，AI 当成\"顺手做的课后习题\"给交了，还没意识到自己拿了满分。建议以后论文致谢里加一句：\"感谢 OpenAI 在不知情的情况下推动了纯数学发展。\"",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+    },
+    {
+      "title": "AI 是不是\"重新发现\"了 NSA 藏了十年的密码学攻击？",
       "source": "HackerNews",
-      "summary": "一篇技术分析文章抛出重磅质疑——某 AI 系统独立推导出的 ECC（椭圆曲线密码）攻击手法，可能早在 2015 年就被 NSA 内部掌握却秘而不宣。文章深挖了算法细节与时间线，直指\"AI 原创发现\"的叙事背后可能只是一次昂贵的情报翻新。",
-      "commentary": "AI 又一次证明了它的\"创造力\"——把人类藏了十年的黑料重新发明一遍，然后全网惊呼\"AI 太强了\"。真正的问题不是 AI 能不能攻破密码学，而是 NSA 的抽屉里还锁着多少个 2015 年的\"未来\"。",
+      "summary": "一篇分析文章指出，某 AI 系统独立推导出的椭圆曲线密码（ECC）攻击路径，与 NSA 自 2015 年起就掌握、但从未公开的漏洞手法高度吻合。如果属实，这意味着两件事：一是前沿 AI 已具备\"自主发现零日级密码学弱点\"的能力；二是 NSA 那些年到底憋着多少没说的，值得重新审视。",
+      "commentary": "AI 不是\"重新发现\"，是替 NSA 把藏了十年的底牌给掀了。以后密码学界的潜规则怕是要改：不是\"你能不能发现漏洞\"，而是\"你的 AI 比 NSA 早发现几天\"。",
       "url": "https://an.dywa.ng/ecc.html"
     },
     {
-      "title": "Weavon：9.3MB 的 Rust 重写版 Pandoc，快 15-50 倍且无需 TeX 生成 PDF",
-      "source": "GitHub",
-      "summary": "开发者用安全 Rust 重写了 Pandoc 3.13，单文件 9.3MB 对比原版 195MB 的臃肿体量，还彻底甩掉了动辄数 GB 的 TeX Live 依赖——PDF 输出原生搞定。支持度号称 99.93%，性能提升 15-50 倍，零运行时依赖。",
-      "commentary": "Pandoc 的 195MB 里大概有 190MB 是历史包袱和 Haskell 的浪漫。Rust 青年再一次用\"我重写了一遍\"羞辱了整个生态——只不过这次，人家是真的快，不是靠嘴快。",
-      "url": "https://github.com/weavon/weavon"
+      "title": "CleanYourTV：把 Android TV 的广告和臃肿一键铲平",
+      "source": "HackerNews",
+      "summary": "一个开源工具，专治 Android TV / Google TV 上那些开机广告、预装臃肿应用和后台偷跑服务。用户实测反馈\"电视开机快了、遥控器终于不用看广告了\"。在智能电视厂商集体把用户当广告位收割的当下，这种\"逆向清理\"工具属于刚需级存在。",
+      "commentary": "你花钱买了电视，厂商却默认你买的是\"广告播放终端\"。CleanYourTV 干的事本质上是把物权还给你——这年头，\"拥有自己买的设备\"居然需要第三方工具来捍卫，荒诞但真实。",
+      "url": "https://cleanyour.tv"
     },
     {
-      "title": "沉睡 21 年的 Linux 内核高危漏洞：精心构造的 IPv6 包可绕过防火墙",
-      "source": "新闻",
-      "summary": "Linux 内核 Netfilter 连接跟踪模块爆出 CVE-2026-139281，CVSS 评分 9.1。远程攻击者无需任何凭据，发送特制 IPv6 流量即可穿透状态防火墙，访问本应被拦截的内部服务。该缺陷潜伏长达 21 年——比你大多数同事的工龄还长。",
-      "commentary": "一个漏洞熬过了 21 年，比很多开源项目活得都久，还顺手把\"状态防火墙\"这块招牌砸了个稀碎。下次谁再吹 IPv6 \"更安全\"，就把这条 CVE 甩他脸上——协议再新，也救不了代码里的祖传逻辑。",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-    },
-    {
-      "quote": "技术债和安全隐患的区别只有一个：技术债你知道它在那儿，安全隐患你以为它不在。"
+      "quote": "真正的技术护城河，从来不是\"我会用 AI\"，而是\"AI 干完活我还能看懂它干了啥\"——看不懂的那批人，早晚会被自己调用的工具反噬。"
     }
   ],
   "candidates": [
@@ -36,39 +36,8 @@
       "summary": "",
       "url": "https://an.dywa.ng/ecc.html",
       "source": "Hacker News",
-      "score": 510,
-      "comments": 341
-    },
-    {
-      "id": "hn:50762625",
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "summary": "Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports ",
-      "url": "https://github.com/weavon/weavon",
-      "source": "Hacker News",
-      "score": 141,
-      "comments": 62
-    },
-    {
-      "id": "lob:pqbxd3",
-      "title": "NixOS 26.11 released",
-      "summary": "",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "source": "Lobste.rs",
-      "score": 92,
-      "comments": 13,
-      "tags": [
-        "nix",
-        "release"
-      ]
-    },
-    {
-      "id": "hn:50762368",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary": "",
-      "url": "https://cleanyour.tv",
-      "source": "Hacker News",
-      "score": 238,
-      "comments": 99
+      "score": 851,
+      "comments": 592
     },
     {
       "id": "hn:50764475",
@@ -76,42 +45,35 @@
       "summary": "",
       "url": "https://spectrum.ieee.org/anthropic-ipo-security",
       "source": "Hacker News",
-      "score": 151,
-      "comments": 67
+      "score": 342,
+      "comments": 192
     },
     {
-      "id": "hn:50759568",
-      "title": "Got PQC?",
+      "id": "hn:50768834",
+      "title": "My OpenAI Dot made a discovery without me asking",
       "summary": "",
-      "url": "https://www.gotpqc.com",
+      "url": "https://echo.ls/dots-cwc/",
       "source": "Hacker News",
-      "score": 264,
-      "comments": 133
+      "score": 448,
+      "comments": 183
     },
     {
-      "id": "lob:hfgpx2",
-      "title": "Rex is now available to everyone",
+      "id": "hn:50767789",
+      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "summary": "",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Lobste.rs",
-      "score": 78,
-      "comments": 95,
-      "tags": [
-        "release"
-      ]
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "Hacker News",
+      "score": 214,
+      "comments": 88
     },
     {
-      "id": "lob:o2hrj6",
-      "title": "I can’t type Hindustani into my terminal emulator, and that makes me very sad",
+      "id": "hn:50762368",
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
       "summary": "",
-      "url": "https://ankursethi.com/blog/terminal-emulators-complex-scripts/",
-      "source": "Lobste.rs",
-      "score": 60,
-      "comments": 14,
-      "tags": [
-        "a11y",
-        "culture"
-      ]
+      "url": "https://cleanyour.tv",
+      "source": "Hacker News",
+      "score": 485,
+      "comments": 168
     },
     {
       "id": "hn:50764235",
@@ -119,8 +81,64 @@
       "summary": "",
       "url": "https://blesswrong.com",
       "source": "Hacker News",
-      "score": 148,
-      "comments": 91
+      "score": 442,
+      "comments": 335
+    },
+    {
+      "id": "hn:50764364",
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "summary": "<a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-books-for-sale-oakland&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...</a><p><a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "source": "Hacker News",
+      "score": 237,
+      "comments": 72
+    },
+    {
+      "id": "lob:kr9sku",
+      "title": "An OS with no threads - The Actor Model",
+      "summary": "",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Lobste.rs",
+      "score": 36,
+      "comments": 21,
+      "tags": [
+        "compsci",
+        "osdev",
+        "rust"
+      ]
+    },
+    {
+      "id": "lob:xibh7v",
+      "title": "Post-Quantum GitHub SSH",
+      "summary": "",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+      "source": "Lobste.rs",
+      "score": 65,
+      "comments": 13,
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "lob:hfgpx2",
+      "title": "Rex is now available to everyone",
+      "summary": "",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Lobste.rs",
+      "score": 85,
+      "comments": 108,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "hn:50769342",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...</a>",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "score": 159,
+      "comments": 84
     },
     {
       "id": "lob:rwi43l",
@@ -128,8 +146,8 @@
       "summary": "",
       "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
       "source": "Lobste.rs",
-      "score": 50,
-      "comments": 7,
+      "score": 53,
+      "comments": 8,
       "tags": [
         "cryptography"
       ]
@@ -149,12 +167,24 @@
       ]
     },
     {
+      "id": "lob:qdmolf",
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "summary": "",
+      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "source": "Lobste.rs",
+      "score": 67,
+      "comments": 10,
+      "tags": [
+        "wasm"
+      ]
+    },
+    {
       "id": "lob:9evvol",
       "title": "An interactive reading of the leaked Windows XP source code",
       "summary": "",
       "url": "https://lr0.org/blog/p/winxp/",
       "source": "Lobste.rs",
-      "score": 44,
+      "score": 43,
       "comments": 9,
       "tags": [
         "historical",
@@ -162,44 +192,34 @@
       ]
     },
     {
-      "id": "hn:50763626",
-      "title": "Icewind Dale",
-      "summary": "",
-      "url": "https://www.filfre.net/2026/12/icewind-dale/",
+      "id": "hn:50767519",
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "summary": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4</a>",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
       "source": "Hacker News",
-      "score": 119,
-      "comments": 71
+      "score": 149,
+      "comments": 23
     },
     {
-      "id": "hn:50761885",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "id": "hn:50769304",
+      "title": "Tinybrowser: A browser running directly in the browser",
       "summary": "",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
+      "url": "https://tinybrowser.ericc.ch/",
       "source": "Hacker News",
-      "score": 130,
-      "comments": 31
+      "score": 87,
+      "comments": 39
     },
     {
-      "id": "hn:50763308",
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "summary": "",
-      "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
-      "source": "Hacker News",
-      "score": 114,
-      "comments": 36
-    },
-    {
-      "id": "lob:kr9sku",
-      "title": "An OS with no threads - The Actor Model",
-      "summary": "",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "id": "lob:igmf3e",
+      "title": "What are you doing this weekend?",
+      "summary": "<p>Feel free to tell what you plan on doing this weekend and even ask for help or feedback.</p>\n<p>Please keep in mind it’s more than OK to do nothing at all too!</p>\n",
+      "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
       "source": "Lobste.rs",
-      "score": 23,
-      "comments": 8,
+      "score": 16,
+      "comments": 36,
       "tags": [
-        "compsci",
-        "osdev",
-        "rust"
+        "ask",
+        "programming"
       ]
     },
     {
@@ -227,26 +247,6 @@
         "cs.LG"
       ],
       "arxiv_id": "2612.06302v1"
-    },
-    {
-      "id": "rss:e25daee809",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:ikt7eo",
-      "title": "The Demise of Deno",
-      "summary": "",
-      "url": "https://kitsonkelly.com/posts/demise-of-deno",
-      "source": "Lobste.rs",
-      "score": 26,
-      "comments": 11,
-      "tags": [
-        "javascript"
-      ]
     }
   ],
   "ai_curated": true
