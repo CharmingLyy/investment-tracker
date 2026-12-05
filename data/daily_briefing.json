@@ -1,97 +1,76 @@
 {
-  "date": "2026-12-05",
-  "update_time": "2026-12-05 06:53:14",
+  "date": "2026-12-06",
+  "update_time": "2026-12-05 20:00:22",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-05\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 OpenAI 顺手把四维庞加莱猜想证伪了，自己都没当回事 (来源: HackerNews / New Scientist)\n- **核心干货**：OpenAI 的数学推理系统在预印本中给出了\"光滑四维庞加莱猜想\"的反例，用 Khovanov 同调检测到异种四维球面——这是拓扑学领域悬了几十年的硬骨头。更离谱的是，据 New Scientist 报道，团队最初压根没意识到自己解决的问题在计算机科学/数学上有多重，是事后才被同行点醒的。\n- **毒舌/硬核点评**：人类数学家熬夜掉头发搞不定的猜想，AI 当成\"顺手做的课后习题\"给交了，还没意识到自己拿了满分。建议以后论文致谢里加一句：\"感谢 OpenAI 在不知情的情况下推动了纯数学发展。\"\n- **🔗 传送门**：[点击直达原链接](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)\n\n---\n\n### 2. 📌 AI 是不是\"重新发现\"了 NSA 藏了十年的密码学攻击？(来源: HackerNews)\n- **核心干货**：一篇分析文章指出，某 AI 系统独立推导出的椭圆曲线密码（ECC）攻击路径，与 NSA 自 2015 年起就掌握、但从未公开的漏洞手法高度吻合。如果属实，这意味着两件事：一是前沿 AI 已具备\"自主发现零日级密码学弱点\"的能力；二是 NSA 那些年到底憋着多少没说的，值得重新审视。\n- **毒舌/硬核点评**：AI 不是\"重新发现\"，是替 NSA 把藏了十年的底牌给掀了。以后密码学界的潜规则怕是要改：不是\"你能不能发现漏洞\"，而是\"你的 AI 比 NSA 早发现几天\"。\n- **🔗 传送门**：[点击直达原链接](https://an.dywa.ng/ecc.html)\n\n---\n\n### 3. 📌 CleanYourTV：把 Android TV 的广告和臃肿一键铲平 (来源: HackerNews)\n- **核心干货**：一个开源工具，专治 Android TV / Google TV 上那些开机广告、预装臃肿应用和后台偷跑服务。用户实测反馈\"电视开机快了、遥控器终于不用看广告了\"。在智能电视厂商集体把用户当广告位收割的当下，这种\"逆向清理\"工具属于刚需级存在。\n- **毒舌/硬核点评**：你花钱买了电视，厂商却默认你买的是\"广告播放终端\"。CleanYourTV 干的事本质上是把物权还给你——这年头，\"拥有自己买的设备\"居然需要第三方工具来捍卫，荒诞但真实。\n- **🔗 传送门**：[点击直达原链接](https://cleanyour.tv)\n\n---\n\n### 🗣️ 今日顶男金句\n> 真正的技术护城河，从来不是\"我会用 AI\"，而是\"AI 干完活我还能看懂它干了啥\"——看不懂的那批人，早晚会被自己调用的工具反噬。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-06\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 21 年高龄 Linux 内核漏洞：一个 IPv6 包就能绕过你的防火墙 (来源: The Hacker News)\n- **核心干货**：Linux 内核 Netfilter 连接跟踪模块爆出 CVSS 9.1 的远程无凭证漏洞（CVE-2026-139281），攻击者发送精心构造的 IPv6 流量即可穿透有状态防火墙，访问本该被拦截的服务。该缺陷潜伏了整整 21 年，意味着几乎每一台暴露在公网的 Linux 主机都曾处于风险之中。\n- **毒舌/硬核点评**：写了 21 年没人发现，这哪是\"漏洞\"，这是祖传代码的活化石。建议所有运维今天别摸鱼了——补丁不打，防火墙就只是个装饰性屏风。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)\n\n---\n\n### 2. 📌 Google Play Integrity 封杀替代操作系统，安卓\"开放\"人设崩塌 (来源: Hacker News，681 分/313 评论)\n- **核心干货**：Google Play Integrity 认证机制开始系统性拒绝 GrapheneOS、LineageOS 等第三方安卓系统，导致这些设备无法使用银行、支付等依赖完整性校验的应用。本质上是 Google 把\"安全认证\"变成了\"生态锁定\"的合法外衣。\n- **毒舌/硬核点评**：安卓的\"开放\"从来都是营销话术，这次只是把锁链从 AOSP 换成了 Play Integrity 的镀金版。你买的手机，Google 说了算——刷机自由？那是上个时代的浪漫。\n- **🔗 传送门**：[点击直达原链接](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)\n\n---\n\n### 3. 📌 Anthropic × OpenAI 罕见联合声明：密码学迎来\"后量子\"拐点 (来源: Hacker News，432 分/372 评论)\n- **核心干货**：两家平时互掐的 AI 巨头破天荒联合发声，称近期密码学领域出现重大进展。结合同期 OpenSSH 默认密钥切换 ECDSA NISTP384、社区热推 Post-Quantum GitHub SSH，信号很明确：后量子密码迁移不再是\"未来议题\"，而是正在发生的工程现实。\n- **毒舌/硬核点评**：俩死对头能坐到一张桌上，说明这事真的大了。要么是量子计算提前兑现，要么是 RSA 的棺材板快盖不住了——无论哪种，你仓库里那堆老密钥该换了。\n- **🔗 传送门**：[点击直达原链接](https://www.anthropic.com/news/joint-statement-cryptography)\n\n---\n\n### 🗣️ 今日顶男金句\n**\"技术债和房贷一样——你以为还得起利息，其实本金早把你压垮了。今天不打补丁，明天就补人生。\"**",
   "briefing_items": [
     {
-      "title": "OpenAI 顺手把四维庞加莱猜想证伪了，自己都没当回事",
-      "source": "HackerNews / New Scientist",
-      "summary": "OpenAI 的数学推理系统在预印本中给出了\"光滑四维庞加莱猜想\"的反例，用 Khovanov 同调检测到异种四维球面——这是拓扑学领域悬了几十年的硬骨头。更离谱的是，据 New Scientist 报道，团队最初压根没意识到自己解决的问题在计算机科学/数学上有多重，是事后才被同行点醒的。",
-      "commentary": "人类数学家熬夜掉头发搞不定的猜想，AI 当成\"顺手做的课后习题\"给交了，还没意识到自己拿了满分。建议以后论文致谢里加一句：\"感谢 OpenAI 在不知情的情况下推动了纯数学发展。\"",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+      "title": "21 年高龄 Linux 内核漏洞：一个 IPv6 包就能绕过你的防火墙",
+      "source": "The Hacker News",
+      "summary": "Linux 内核 Netfilter 连接跟踪模块爆出 CVSS 9.1 的远程无凭证漏洞（CVE-2026-139281），攻击者发送精心构造的 IPv6 流量即可穿透有状态防火墙，访问本该被拦截的服务。该缺陷潜伏了整整 21 年，意味着几乎每一台暴露在公网的 Linux 主机都曾处于风险之中。",
+      "commentary": "写了 21 年没人发现，这哪是\"漏洞\"，这是祖传代码的活化石。建议所有运维今天别摸鱼了——补丁不打，防火墙就只是个装饰性屏风。",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
     },
     {
-      "title": "AI 是不是\"重新发现\"了 NSA 藏了十年的密码学攻击？",
-      "source": "HackerNews",
-      "summary": "一篇分析文章指出，某 AI 系统独立推导出的椭圆曲线密码（ECC）攻击路径，与 NSA 自 2015 年起就掌握、但从未公开的漏洞手法高度吻合。如果属实，这意味着两件事：一是前沿 AI 已具备\"自主发现零日级密码学弱点\"的能力；二是 NSA 那些年到底憋着多少没说的，值得重新审视。",
-      "commentary": "AI 不是\"重新发现\"，是替 NSA 把藏了十年的底牌给掀了。以后密码学界的潜规则怕是要改：不是\"你能不能发现漏洞\"，而是\"你的 AI 比 NSA 早发现几天\"。",
-      "url": "https://an.dywa.ng/ecc.html"
+      "title": "Google Play Integrity 封杀替代操作系统，安卓\"开放\"人设崩塌",
+      "source": "Hacker News，681 分/313 评论",
+      "summary": "Google Play Integrity 认证机制开始系统性拒绝 GrapheneOS、LineageOS 等第三方安卓系统，导致这些设备无法使用银行、支付等依赖完整性校验的应用。本质上是 Google 把\"安全认证\"变成了\"生态锁定\"的合法外衣。",
+      "commentary": "安卓的\"开放\"从来都是营销话术，这次只是把锁链从 AOSP 换成了 Play Integrity 的镀金版。你买的手机，Google 说了算——刷机自由？那是上个时代的浪漫。",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
     },
     {
-      "title": "CleanYourTV：把 Android TV 的广告和臃肿一键铲平",
-      "source": "HackerNews",
-      "summary": "一个开源工具，专治 Android TV / Google TV 上那些开机广告、预装臃肿应用和后台偷跑服务。用户实测反馈\"电视开机快了、遥控器终于不用看广告了\"。在智能电视厂商集体把用户当广告位收割的当下，这种\"逆向清理\"工具属于刚需级存在。",
-      "commentary": "你花钱买了电视，厂商却默认你买的是\"广告播放终端\"。CleanYourTV 干的事本质上是把物权还给你——这年头，\"拥有自己买的设备\"居然需要第三方工具来捍卫，荒诞但真实。",
-      "url": "https://cleanyour.tv"
-    },
-    {
-      "quote": "真正的技术护城河，从来不是\"我会用 AI\"，而是\"AI 干完活我还能看懂它干了啥\"——看不懂的那批人，早晚会被自己调用的工具反噬。"
+      "title": "Anthropic × OpenAI 罕见联合声明：密码学迎来\"后量子\"拐点",
+      "source": "Hacker News，432 分/372 评论",
+      "summary": "两家平时互掐的 AI 巨头破天荒联合发声，称近期密码学领域出现重大进展。结合同期 OpenSSH 默认密钥切换 ECDSA NISTP384、社区热推 Post-Quantum GitHub SSH，信号很明确：后量子密码迁移不再是\"未来议题\"，而是正在发生的工程现实。",
+      "commentary": "俩死对头能坐到一张桌上，说明这事真的大了。要么是量子计算提前兑现，要么是 RSA 的棺材板快盖不住了——无论哪种，你仓库里那堆老密钥该换了。",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50762585",
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "id": "hn:50773224",
+      "title": "Why not rewrite ESLint in Rust?",
       "summary": "",
-      "url": "https://an.dywa.ng/ecc.html",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
       "source": "Hacker News",
-      "score": 851,
-      "comments": 592
-    },
-    {
-      "id": "hn:50764475",
-      "title": "Claude still falls for old jailbreak exploits",
-      "summary": "",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "Hacker News",
-      "score": 342,
-      "comments": 192
-    },
-    {
-      "id": "hn:50768834",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "summary": "",
-      "url": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "score": 448,
-      "comments": 183
-    },
-    {
-      "id": "hn:50767789",
-      "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-      "summary": "",
-      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
-      "source": "Hacker News",
-      "score": 214,
-      "comments": 88
-    },
-    {
-      "id": "hn:50762368",
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "summary": "",
-      "url": "https://cleanyour.tv",
-      "source": "Hacker News",
-      "score": 485,
+      "score": 167,
       "comments": 168
     },
     {
-      "id": "hn:50764235",
-      "title": "Into which trinitarian heresy hath ye fallen?",
+      "id": "hn:50774578",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
       "summary": "",
-      "url": "https://blesswrong.com",
+      "url": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
-      "score": 442,
-      "comments": 335
+      "score": 183,
+      "comments": 63
     },
     {
-      "id": "hn:50764364",
-      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-      "summary": "<a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-books-for-sale-oakland&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;06&#x2F;15&#x2F;pratum-eviction-occult-bo...</a><p><a href=\"https:&#x2F;&#x2F;oaklandside.org&#x2F;2026&#x2F;",
-      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "id": "hn:50775641",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
-      "score": 237,
-      "comments": 72
+      "score": 432,
+      "comments": 372
+    },
+    {
+      "id": "hn:50772977",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...</a><p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undeadly.org&",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "score": 430,
+      "comments": 215
+    },
+    {
+      "id": "hn:50770970",
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "summary": "",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "score": 681,
+      "comments": 313
     },
     {
       "id": "lob:kr9sku",
@@ -99,8 +78,8 @@
       "summary": "",
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Lobste.rs",
-      "score": 36,
-      "comments": 21,
+      "score": 47,
+      "comments": 26,
       "tags": [
         "compsci",
         "osdev",
@@ -113,8 +92,8 @@
       "summary": "",
       "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
       "source": "Lobste.rs",
-      "score": 65,
-      "comments": 13,
+      "score": 103,
+      "comments": 21,
       "tags": [
         "security"
       ]
@@ -125,102 +104,65 @@
       "summary": "",
       "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Lobste.rs",
-      "score": 85,
-      "comments": 108,
+      "score": 93,
+      "comments": 110,
       "tags": [
         "release"
       ]
     },
     {
-      "id": "hn:50769342",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;main&#x2F;preprints&#x2F;Exotic-fo...</a>",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "source": "Hacker News",
-      "score": 159,
-      "comments": 84
-    },
-    {
-      "id": "lob:rwi43l",
-      "title": "How I almost found the eMudhra d=4 Private Key",
+      "id": "lob:zr7ndo",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
       "summary": "",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
       "source": "Lobste.rs",
-      "score": 53,
-      "comments": 8,
-      "tags": [
-        "cryptography"
-      ]
-    },
-    {
-      "id": "lob:fyhs2z",
-      "title": "1.1.1.1 is a palindrome",
-      "summary": "",
-      "url": "https://cachebag.sh/journal/palindrome/",
-      "source": "Lobste.rs",
-      "score": 65,
-      "comments": 18,
-      "tags": [
-        "linux",
-        "networking",
-        "rust"
-      ]
-    },
-    {
-      "id": "lob:qdmolf",
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "summary": "",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "source": "Lobste.rs",
-      "score": 67,
+      "score": 46,
       "comments": 10,
       "tags": [
-        "wasm"
+        "security"
       ]
     },
     {
-      "id": "lob:9evvol",
-      "title": "An interactive reading of the leaked Windows XP source code",
+      "id": "lob:9brqxl",
+      "title": "Software purpose built for Nix",
       "summary": "",
-      "url": "https://lr0.org/blog/p/winxp/",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
       "source": "Lobste.rs",
-      "score": 43,
-      "comments": 9,
+      "score": 29,
+      "comments": 6,
       "tags": [
-        "historical",
-        "windows"
+        "nix"
       ]
     },
     {
-      "id": "hn:50767519",
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "summary": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;vNsW4</a>",
-      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
-      "source": "Hacker News",
-      "score": 149,
-      "comments": 23
-    },
-    {
-      "id": "hn:50769304",
-      "title": "Tinybrowser: A browser running directly in the browser",
+      "id": "lob:3uef4o",
+      "title": "Easy Anti-Cheat for Linux v2 Brings Fortnite to Linux in Beta",
       "summary": "",
-      "url": "https://tinybrowser.ericc.ch/",
-      "source": "Hacker News",
-      "score": 87,
-      "comments": 39
+      "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
+      "source": "Lobste.rs",
+      "score": 11,
+      "comments": 15,
+      "tags": [
+        "security"
+      ]
     },
     {
-      "id": "lob:igmf3e",
-      "title": "What are you doing this weekend?",
-      "summary": "<p>Feel free to tell what you plan on doing this weekend and even ask for help or feedback.</p>\n<p>Please keep in mind it’s more than OK to do nothing at all too!</p>\n",
-      "url": "https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend",
-      "source": "Lobste.rs",
-      "score": 16,
-      "comments": 36,
-      "tags": [
-        "ask",
-        "programming"
-      ]
+      "id": "hn:50773105",
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "summary": "",
+      "url": "https://github.com/openai/mcpfs",
+      "source": "Hacker News",
+      "score": 88,
+      "comments": 46
+    },
+    {
+      "id": "hn:50772881",
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "summary": "",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "Hacker News",
+      "score": 99,
+      "comments": 32
     },
     {
       "id": "arxiv:2612.06318v1",
@@ -247,6 +189,53 @@
         "cs.LG"
       ],
       "arxiv_id": "2612.06302v1"
+    },
+    {
+      "id": "rss:e25daee809",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "hn:50773867",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "summary": "",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "source": "Hacker News",
+      "score": 69,
+      "comments": 23
+    },
+    {
+      "id": "hn:50772972",
+      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+      "summary": "",
+      "url": "https://github.com/microtun/microtun-boot",
+      "source": "Hacker News",
+      "score": 68,
+      "comments": 21
+    },
+    {
+      "id": "lob:1xfdnt",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "summary": "",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "source": "Lobste.rs",
+      "score": 16,
+      "comments": 12,
+      "tags": [
+        "performance"
+      ]
+    },
+    {
+      "id": "hn:50775540",
+      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "summary": "",
+      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "source": "Hacker News",
+      "score": 99,
+      "comments": 18
     }
   ],
   "ai_curated": true
