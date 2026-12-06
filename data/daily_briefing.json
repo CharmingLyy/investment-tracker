@@ -1,49 +1,52 @@
 {
   "date": "2026-12-06",
-  "update_time": "2026-12-05 20:00:22",
+  "update_time": "2026-12-06 06:41:49",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-06\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 21 年高龄 Linux 内核漏洞：一个 IPv6 包就能绕过你的防火墙 (来源: The Hacker News)\n- **核心干货**：Linux 内核 Netfilter 连接跟踪模块爆出 CVSS 9.1 的远程无凭证漏洞（CVE-2026-139281），攻击者发送精心构造的 IPv6 流量即可穿透有状态防火墙，访问本该被拦截的服务。该缺陷潜伏了整整 21 年，意味着几乎每一台暴露在公网的 Linux 主机都曾处于风险之中。\n- **毒舌/硬核点评**：写了 21 年没人发现，这哪是\"漏洞\"，这是祖传代码的活化石。建议所有运维今天别摸鱼了——补丁不打，防火墙就只是个装饰性屏风。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)\n\n---\n\n### 2. 📌 Google Play Integrity 封杀替代操作系统，安卓\"开放\"人设崩塌 (来源: Hacker News，681 分/313 评论)\n- **核心干货**：Google Play Integrity 认证机制开始系统性拒绝 GrapheneOS、LineageOS 等第三方安卓系统，导致这些设备无法使用银行、支付等依赖完整性校验的应用。本质上是 Google 把\"安全认证\"变成了\"生态锁定\"的合法外衣。\n- **毒舌/硬核点评**：安卓的\"开放\"从来都是营销话术，这次只是把锁链从 AOSP 换成了 Play Integrity 的镀金版。你买的手机，Google 说了算——刷机自由？那是上个时代的浪漫。\n- **🔗 传送门**：[点击直达原链接](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)\n\n---\n\n### 3. 📌 Anthropic × OpenAI 罕见联合声明：密码学迎来\"后量子\"拐点 (来源: Hacker News，432 分/372 评论)\n- **核心干货**：两家平时互掐的 AI 巨头破天荒联合发声，称近期密码学领域出现重大进展。结合同期 OpenSSH 默认密钥切换 ECDSA NISTP384、社区热推 Post-Quantum GitHub SSH，信号很明确：后量子密码迁移不再是\"未来议题\"，而是正在发生的工程现实。\n- **毒舌/硬核点评**：俩死对头能坐到一张桌上，说明这事真的大了。要么是量子计算提前兑现，要么是 RSA 的棺材板快盖不住了——无论哪种，你仓库里那堆老密钥该换了。\n- **🔗 传送门**：[点击直达原链接](https://www.anthropic.com/news/joint-statement-cryptography)\n\n---\n\n### 🗣️ 今日顶男金句\n**\"技术债和房贷一样——你以为还得起利息，其实本金早把你压垮了。今天不打补丁，明天就补人生。\"**",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-06\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 与 OpenAI 就密码学新进展发布联合声明 (来源: HackerNews)\n- **核心干货**：两家平时恨不得在发布会现场互扔椅子的死对头，罕见地联名发布了一份关于\"密码学近期进展\"的声明。结合上下文（AI 驱动的密码分析、后量子迁移窗口收紧），这基本等于行业头部在向全世界喊话：现有加密体系的保质期，可能比你的房贷还短。HN 分数破千、评论 716 条，说明恐慌情绪已经蔓延到普通开发者群体。\n- **毒舌/硬核点评**：当两个卖铲子的公司开始联合警告\"山要塌了\"，你要做的不是点赞转发，而是去检查自己的密钥轮换策略。顺便说一句，声明措辞越温和，事情越不温和。\n- **🔗 传送门**：[点击直达原链接](https://www.anthropic.com/news/joint-statement-cryptography)\n\n---\n\n### 2. 📌 Linux 内核 21 年陈年漏洞：构造 IPv6 包即可绕过防火墙 (来源: Tech RSS)\n- **核心干货**：CVE-2026-139281，CVSS 9.1，Netfilter conntrack 里的一个老古董级缺陷——远程攻击者无需任何凭证，构造特制 IPv6 流量就能穿透有状态防火墙规则，直捣本该被封锁的服务。21 年没被发现，意味着大量生产环境的\"防火墙安全感\"本质上是心理安慰。任何跑 Linux + IPv6 的运维同学，今天别摸鱼了，去补丁。\n- **毒舌/硬核点评**：代码不会腐烂，但会假装自己很安全。21 年，够一个婴儿长成能黑你服务器的成年人，而这个洞一直躺在内核里安静地当\"特性\"。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)\n\n---\n\n### 3. 📌 LiteCa：面向 Diffusion Transformer 的内存高效特征缓存加速 (来源: ArXiv cs.CV)\n- **核心干货**：Diffusion 模型出图慢、显存吃紧是老大难。基于预测的特征缓存方法能跨时间步复用中间特征来加速 DiT，但模块级特征的存储开销本身就劝退普通显卡。LiteCa 针对这个存储瓶颈做文章，核心思路是把\"缓存复用\"从奢侈品变成消费级硬件也能享受的加速手段——直接关系到你本地跑图能不能少等几分钟、少爆一次显存。\n- **毒舌/硬核点评**：AI 绘画圈卷完模型卷采样器，现在终于有人认真卷\"缓存该存在哪\"了。这活儿不性感，但省下来的显存和电费很性感——毕竟显卡价格不会因为你追新模型而心软。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.06318v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> 安全漏洞的平均潜伏期，比大多数创业公司的寿命还长——所以别问\"我的系统安全吗\"，问\"我多久没打补丁了\"。",
   "briefing_items": [
     {
-      "title": "21 年高龄 Linux 内核漏洞：一个 IPv6 包就能绕过你的防火墙",
-      "source": "The Hacker News",
-      "summary": "Linux 内核 Netfilter 连接跟踪模块爆出 CVSS 9.1 的远程无凭证漏洞（CVE-2026-139281），攻击者发送精心构造的 IPv6 流量即可穿透有状态防火墙，访问本该被拦截的服务。该缺陷潜伏了整整 21 年，意味着几乎每一台暴露在公网的 Linux 主机都曾处于风险之中。",
-      "commentary": "写了 21 年没人发现，这哪是\"漏洞\"，这是祖传代码的活化石。建议所有运维今天别摸鱼了——补丁不打，防火墙就只是个装饰性屏风。",
+      "title": "Anthropic 与 OpenAI 就密码学新进展发布联合声明",
+      "source": "HackerNews",
+      "summary": "两家平时恨不得在发布会现场互扔椅子的死对头，罕见地联名发布了一份关于\"密码学近期进展\"的声明。结合上下文（AI 驱动的密码分析、后量子迁移窗口收紧），这基本等于行业头部在向全世界喊话：现有加密体系的保质期，可能比你的房贷还短。HN 分数破千、评论 716 条，说明恐慌情绪已经蔓延到普通开发者群体。",
+      "commentary": "当两个卖铲子的公司开始联合警告\"山要塌了\"，你要做的不是点赞转发，而是去检查自己的密钥轮换策略。顺便说一句，声明措辞越温和，事情越不温和。",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "title": "Linux 内核 21 年陈年漏洞：构造 IPv6 包即可绕过防火墙",
+      "source": "Tech RSS",
+      "summary": "CVE-2026-139281，CVSS 9.1，Netfilter conntrack 里的一个老古董级缺陷——远程攻击者无需任何凭证，构造特制 IPv6 流量就能穿透有状态防火墙规则，直捣本该被封锁的服务。21 年没被发现，意味着大量生产环境的\"防火墙安全感\"本质上是心理安慰。任何跑 Linux + IPv6 的运维同学，今天别摸鱼了，去补丁。",
+      "commentary": "代码不会腐烂，但会假装自己很安全。21 年，够一个婴儿长成能黑你服务器的成年人，而这个洞一直躺在内核里安静地当\"特性\"。",
       "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
     },
     {
-      "title": "Google Play Integrity 封杀替代操作系统，安卓\"开放\"人设崩塌",
-      "source": "Hacker News，681 分/313 评论",
-      "summary": "Google Play Integrity 认证机制开始系统性拒绝 GrapheneOS、LineageOS 等第三方安卓系统，导致这些设备无法使用银行、支付等依赖完整性校验的应用。本质上是 Google 把\"安全认证\"变成了\"生态锁定\"的合法外衣。",
-      "commentary": "安卓的\"开放\"从来都是营销话术，这次只是把锁链从 AOSP 换成了 Play Integrity 的镀金版。你买的手机，Google 说了算——刷机自由？那是上个时代的浪漫。",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+      "title": "LiteCa：面向 Diffusion Transformer 的内存高效特征缓存加速",
+      "source": "ArXiv cs.CV",
+      "summary": "Diffusion 模型出图慢、显存吃紧是老大难。基于预测的特征缓存方法能跨时间步复用中间特征来加速 DiT，但模块级特征的存储开销本身就劝退普通显卡。LiteCa 针对这个存储瓶颈做文章，核心思路是把\"缓存复用\"从奢侈品变成消费级硬件也能享受的加速手段——直接关系到你本地跑图能不能少等几分钟、少爆一次显存。",
+      "commentary": "AI 绘画圈卷完模型卷采样器，现在终于有人认真卷\"缓存该存在哪\"了。这活儿不性感，但省下来的显存和电费很性感——毕竟显卡价格不会因为你追新模型而心软。",
+      "url": "https://arxiv.org/abs/2612.06318v1"
     },
     {
-      "title": "Anthropic × OpenAI 罕见联合声明：密码学迎来\"后量子\"拐点",
-      "source": "Hacker News，432 分/372 评论",
-      "summary": "两家平时互掐的 AI 巨头破天荒联合发声，称近期密码学领域出现重大进展。结合同期 OpenSSH 默认密钥切换 ECDSA NISTP384、社区热推 Post-Quantum GitHub SSH，信号很明确：后量子密码迁移不再是\"未来议题\"，而是正在发生的工程现实。",
-      "commentary": "俩死对头能坐到一张桌上，说明这事真的大了。要么是量子计算提前兑现，要么是 RSA 的棺材板快盖不住了——无论哪种，你仓库里那堆老密钥该换了。",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "quote": "安全漏洞的平均潜伏期，比大多数创业公司的寿命还长——所以别问\"我的系统安全吗\"，问\"我多久没打补丁了\"。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50773224",
-      "title": "Why not rewrite ESLint in Rust?",
+      "id": "hn:50779419",
+      "title": "The bitter lesson for agent memory",
       "summary": "",
-      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "source": "Hacker News",
-      "score": 167,
-      "comments": 168
+      "score": 240,
+      "comments": 76
     },
     {
-      "id": "hn:50774578",
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "id": "hn:50776982",
+      "title": "The need for at least a third mobile OS option",
       "summary": "",
-      "url": "https://mistral.ai/products/vibe/",
+      "url": "https://blog.ovalerio.net/archives/3359",
       "source": "Hacker News",
-      "score": 183,
-      "comments": 63
+      "score": 205,
+      "comments": 146
     },
     {
       "id": "hn:50775641",
@@ -51,26 +54,8 @@
       "summary": "<a href=\"https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cryptography&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;openai.com&#x2F;index&#x2F;joint-statement-recent-advances-cry...</a>",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
-      "score": 432,
-      "comments": 372
-    },
-    {
-      "id": "hn:50772977",
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https:&#x2F;&#x2F;www.undeadly.org&#x2F;cgi?action=article;sid=202612051219...</a><p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261205154533&#x2F;https:&#x2F;&#x2F;www.undeadly.org&",
-      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-      "source": "Hacker News",
-      "score": 430,
-      "comments": 215
-    },
-    {
-      "id": "hn:50770970",
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "summary": "",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "source": "Hacker News",
-      "score": 681,
-      "comments": 313
+      "score": 1043,
+      "comments": 716
     },
     {
       "id": "lob:kr9sku",
@@ -78,8 +63,8 @@
       "summary": "",
       "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
       "source": "Lobste.rs",
-      "score": 47,
-      "comments": 26,
+      "score": 51,
+      "comments": 30,
       "tags": [
         "compsci",
         "osdev",
@@ -87,28 +72,13 @@
       ]
     },
     {
-      "id": "lob:xibh7v",
-      "title": "Post-Quantum GitHub SSH",
+      "id": "hn:50778049",
+      "title": "OpenBridge, a modern standard for industrial UIs",
       "summary": "",
-      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-      "source": "Lobste.rs",
-      "score": 103,
-      "comments": 21,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "lob:hfgpx2",
-      "title": "Rex is now available to everyone",
-      "summary": "",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "source": "Lobste.rs",
-      "score": 93,
-      "comments": 110,
-      "tags": [
-        "release"
-      ]
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "score": 262,
+      "comments": 49
     },
     {
       "id": "lob:zr7ndo",
@@ -116,11 +86,20 @@
       "summary": "",
       "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
       "source": "Lobste.rs",
-      "score": 46,
-      "comments": 10,
+      "score": 76,
+      "comments": 24,
       "tags": [
         "security"
       ]
+    },
+    {
+      "id": "hn:50779630",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "summary": "",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "score": 105,
+      "comments": 30
     },
     {
       "id": "lob:9brqxl",
@@ -128,11 +107,20 @@
       "summary": "",
       "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
       "source": "Lobste.rs",
-      "score": 29,
-      "comments": 6,
+      "score": 36,
+      "comments": 8,
       "tags": [
         "nix"
       ]
+    },
+    {
+      "id": "hn:50778976",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "summary": "",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "score": 138,
+      "comments": 42
     },
     {
       "id": "lob:3uef4o",
@@ -140,29 +128,32 @@
       "summary": "",
       "url": "https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta",
       "source": "Lobste.rs",
-      "score": 11,
-      "comments": 15,
+      "score": 13,
+      "comments": 22,
       "tags": [
         "security"
       ]
     },
     {
-      "id": "hn:50773105",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "id": "hn:50780836",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "summary": "",
-      "url": "https://github.com/openai/mcpfs",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
       "source": "Hacker News",
-      "score": 88,
-      "comments": 46
+      "score": 130,
+      "comments": 26
     },
     {
-      "id": "hn:50772881",
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "id": "lob:1xfdnt",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
       "summary": "",
-      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
-      "source": "Hacker News",
-      "score": 99,
-      "comments": 32
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "source": "Lobste.rs",
+      "score": 22,
+      "comments": 12,
+      "tags": [
+        "performance"
+      ]
     },
     {
       "id": "arxiv:2612.06318v1",
@@ -199,43 +190,62 @@
       "score": 0
     },
     {
-      "id": "hn:50773867",
-      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "id": "lob:iczq80",
+      "title": "Minisign 2 is here",
       "summary": "",
-      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-      "source": "Hacker News",
-      "score": 69,
-      "comments": 23
-    },
-    {
-      "id": "hn:50772972",
-      "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-      "summary": "",
-      "url": "https://github.com/microtun/microtun-boot",
-      "source": "Hacker News",
-      "score": 68,
-      "comments": 21
-    },
-    {
-      "id": "lob:1xfdnt",
-      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
-      "summary": "",
-      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "url": "https://00f.net/2026/12/04/minisign2/",
       "source": "Lobste.rs",
-      "score": 16,
-      "comments": 12,
+      "score": 35,
+      "comments": 6,
       "tags": [
-        "performance"
+        "cryptography"
       ]
     },
     {
-      "id": "hn:50775540",
-      "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+      "id": "hn:50780204",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "summary": "",
-      "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
       "source": "Hacker News",
-      "score": 99,
-      "comments": 18
+      "score": 87,
+      "comments": 28
+    },
+    {
+      "id": "lob:z7o2fl",
+      "title": "NixOS deployment tool Colmena 0.6.0 released",
+      "summary": "",
+      "url": "https://discourse.nixos.org/t/colmena-0-6-0-released/81681",
+      "source": "Lobste.rs",
+      "score": 6,
+      "comments": 3,
+      "tags": [
+        "devops",
+        "nix"
+      ]
+    },
+    {
+      "id": "lob:m0ralg",
+      "title": "Package Conflict Management and Build System Documentation",
+      "summary": "",
+      "url": "https://ziglang.org/devlog/2026/#2026-12-04",
+      "source": "Lobste.rs",
+      "score": 27,
+      "comments": 2,
+      "tags": [
+        "zig"
+      ]
+    },
+    {
+      "id": "arxiv:2612.06319v1",
+      "title": "Learning to Learn Experiential Knowledge",
+      "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workf",
+      "url": "https://arxiv.org/abs/2612.06319v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.06319v1"
     }
   ],
   "ai_curated": true
