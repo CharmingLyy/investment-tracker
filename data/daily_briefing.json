@@ -1,32 +1,32 @@
 {
   "date": "2026-12-08",
-  "update_time": "2026-12-08 01:30:17",
+  "update_time": "2026-12-08 10:25:49",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-08\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 非特权用户可劫持 Linux 内核 TCP 端口（自 4.11 起潜伏） (来源: HackerNews)\n- **核心干货**：研究者披露 Linux 内核自 4.11 版本起存在一个端口劫持缺陷——普通非特权用户能够抢占本应属于其他进程的 TCP 监听端口。这意味着在多租户或共享主机环境下，攻击者无需 root 就能对合法服务进行流量劫持或中间人攻击，影响面覆盖近十年的内核版本。\n- **毒舌/硬核点评**：又一个\"十年老坑被考古队挖出来\"的经典案例。Linux 内核的安全信誉就像一栋看着光鲜的大厦，每隔几个月就有人从墙里抠出一块承重砖。运维们，今晚的补丁窗口又要加班了。\n- **🔗 传送门**：[点击直达原链接](https://www.openwall.com/lists/oss-security/2026/12/07/3)\n\n---\n\n### 2. 📌 TeamViewer 客户端曝出关键漏洞利用链 (来源: HackerNews)\n- **核心干货**：TeamViewer 官方发布安全公告，确认其客户端存在一条可被串联利用的关键漏洞链。作为全球装机量最大的远程控制软件之一，这类漏洞一旦被武器化，等同于给攻击者递上无数企业内网的\"后门钥匙\"。建议所有使用方立即核查版本并升级。\n- **毒舌/硬核点评**：远程控制软件本身就是\"合法后门\"，现在连后门自己都漏了，堪称安全界的俄罗斯套娃。那些把 TeamViewer 当基础设施用的公司，是时候认真评估一下\"便利\"和\"裸奔\"之间的距离了。\n- **🔗 传送门**：[点击直达原链接](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)\n\n---\n\n### 3. 📌 Cohere 发布 Transcribe 2：开源权重语音识别模型 (来源: HackerNews)\n- **核心干货**：Cohere 推出 Transcribe 2，以开放权重形式发布语音识别模型，直接对标 Whisper 生态。对需要在本地或私有环境部署 ASR 能力的团队而言，这意味着多了一个可审计、可微调、不依赖云端 API 的选项，数据主权牢牢握在自己手里。\n- **毒舌/硬核点评**：开源语音识别这条赛道，Whisper 一家独大了太久，终于有人来掀桌子了。对开发者是好事——卷起来才有便宜的算力和更好的模型，唯一受伤的大概是那些靠\"语音 API 按分钟计费\"躺赚的云厂商。\n- **🔗 传送门**：[点击直达原链接](https://cohere.com/blog/transcribe-2)\n\n---\n\n### 🗣️ 今日顶男金句\n> 漏洞会过期，补丁会迟到，但你熬夜学的那点底层原理，永远是你简历上最硬的通货。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-08\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Linux 内核 TCP 端口劫持漏洞：任何普通用户都能\"接管\"你的连接 (来源: HackerNews / Lobste.rs)\n- **核心干货**：自 4.11 内核起，Linux 的 TCP 端口绑定机制存在一个长达数年的设计缺陷（CVE-2026-143532），无特权用户可通过竞态条件劫持本应属于其他进程的监听端口，直接威胁本地服务安全。配合同时爆出的 21 年历史 IPv6 防火墙绕过漏洞，Linux 网络栈的\"老底\"被翻了个底朝天。\n- **毒舌/硬核点评**：跑了六年才发现门锁是纸糊的，开源审计的\"人多力量大\"这回算是被自己的历史债务当场打脸。补丁能修代码，修不了\"我们用得挺安心\"的集体幻觉。\n- **🔗 传送门**：[点击直达原链接](https://www.openwall.com/lists/oss-security/2026/12/07/3)\n\n---\n\n### 2. 📌 Alpöge 宣称证明 ABC 猜想及 Vojta 等数论重大猜想 (来源: HackerNews)\n- **核心干货**：数学家 Levent Alpöge 在社交平台宣称已给出 ABC 猜想、Vojta 猜想等多个数论核心难题的证明。ABC 猜想被誉为\"数论界的圣杯\"之一，若成立将重塑丢番图方程与整数结构的整个理论版图——但\"宣称证明\"和\"证明成立\"之间，隔着望月新一式的漫长验证深渊。\n- **毒舌/硬核点评**：数学界最不缺的就是\"我证出来了\"和\"审稿人已失联三年\"。推特发论文，同行评审靠转发，这波属于把学术严谨性拿去做了 vibe check。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/__alpoge__/status/2130080183470411888)\n\n---\n\n### 3. 📌 Cohere Transcribe 2：开放权重语音识别模型 (来源: HackerNews / Cohere)\n- **核心干货**：Cohere 发布 Transcribe 2，主打开放权重的语音识别模型，面向企业与开发者提供可自托管、可微调的 ASR 能力。在 Whisper 生态之外，这是少数由一线厂商背书的开源语音方案，对数据主权敏感的场景（医疗、金融、法务）意义重大。\n- **毒舌/硬核点评**：开源语音赛道沉寂太久，终于有人不想再让 Whisper 一家独大。能不能打另说，但\"开放权重\"四个字，已经比一堆只敢放 API 的闭源大佬体面多了。\n- **🔗 传送门**：[点击直达原链接](https://cohere.com/blog/transcribe-2)\n\n---\n\n### 🗣️ 今日顶男金句\n> 漏洞会过期，猜想会翻车，模型会换代——唯一稳赚不赔的，是你今天比昨天多搞懂的那一行原理。",
   "briefing_items": [
     {
-      "title": "非特权用户可劫持 Linux 内核 TCP 端口（自 4.11 起潜伏）",
-      "source": "HackerNews",
-      "summary": "研究者披露 Linux 内核自 4.11 版本起存在一个端口劫持缺陷——普通非特权用户能够抢占本应属于其他进程的 TCP 监听端口。这意味着在多租户或共享主机环境下，攻击者无需 root 就能对合法服务进行流量劫持或中间人攻击，影响面覆盖近十年的内核版本。",
-      "commentary": "又一个\"十年老坑被考古队挖出来\"的经典案例。Linux 内核的安全信誉就像一栋看着光鲜的大厦，每隔几个月就有人从墙里抠出一块承重砖。运维们，今晚的补丁窗口又要加班了。",
+      "title": "Linux 内核 TCP 端口劫持漏洞：任何普通用户都能\"接管\"你的连接",
+      "source": "HackerNews / Lobste.rs",
+      "summary": "自 4.11 内核起，Linux 的 TCP 端口绑定机制存在一个长达数年的设计缺陷（CVE-2026-143532），无特权用户可通过竞态条件劫持本应属于其他进程的监听端口，直接威胁本地服务安全。配合同时爆出的 21 年历史 IPv6 防火墙绕过漏洞，Linux 网络栈的\"老底\"被翻了个底朝天。",
+      "commentary": "跑了六年才发现门锁是纸糊的，开源审计的\"人多力量大\"这回算是被自己的历史债务当场打脸。补丁能修代码，修不了\"我们用得挺安心\"的集体幻觉。",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
     },
     {
-      "title": "TeamViewer 客户端曝出关键漏洞利用链",
+      "title": "Alpöge 宣称证明 ABC 猜想及 Vojta 等数论重大猜想",
       "source": "HackerNews",
-      "summary": "TeamViewer 官方发布安全公告，确认其客户端存在一条可被串联利用的关键漏洞链。作为全球装机量最大的远程控制软件之一，这类漏洞一旦被武器化，等同于给攻击者递上无数企业内网的\"后门钥匙\"。建议所有使用方立即核查版本并升级。",
-      "commentary": "远程控制软件本身就是\"合法后门\"，现在连后门自己都漏了，堪称安全界的俄罗斯套娃。那些把 TeamViewer 当基础设施用的公司，是时候认真评估一下\"便利\"和\"裸奔\"之间的距离了。",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+      "summary": "数学家 Levent Alpöge 在社交平台宣称已给出 ABC 猜想、Vojta 猜想等多个数论核心难题的证明。ABC 猜想被誉为\"数论界的圣杯\"之一，若成立将重塑丢番图方程与整数结构的整个理论版图——但\"宣称证明\"和\"证明成立\"之间，隔着望月新一式的漫长验证深渊。",
+      "commentary": "数学界最不缺的就是\"我证出来了\"和\"审稿人已失联三年\"。推特发论文，同行评审靠转发，这波属于把学术严谨性拿去做了 vibe check。",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888"
     },
     {
-      "title": "Cohere 发布 Transcribe 2：开源权重语音识别模型",
-      "source": "HackerNews",
-      "summary": "Cohere 推出 Transcribe 2，以开放权重形式发布语音识别模型，直接对标 Whisper 生态。对需要在本地或私有环境部署 ASR 能力的团队而言，这意味着多了一个可审计、可微调、不依赖云端 API 的选项，数据主权牢牢握在自己手里。",
-      "commentary": "开源语音识别这条赛道，Whisper 一家独大了太久，终于有人来掀桌子了。对开发者是好事——卷起来才有便宜的算力和更好的模型，唯一受伤的大概是那些靠\"语音 API 按分钟计费\"躺赚的云厂商。",
+      "title": "Cohere Transcribe 2：开放权重语音识别模型",
+      "source": "HackerNews / Cohere",
+      "summary": "Cohere 发布 Transcribe 2，主打开放权重的语音识别模型，面向企业与开发者提供可自托管、可微调的 ASR 能力。在 Whisper 生态之外，这是少数由一线厂商背书的开源语音方案，对数据主权敏感的场景（医疗、金融、法务）意义重大。",
+      "commentary": "开源语音赛道沉寂太久，终于有人不想再让 Whisper 一家独大。能不能打另说，但\"开放权重\"四个字，已经比一堆只敢放 API 的闭源大佬体面多了。",
       "url": "https://cohere.com/blog/transcribe-2"
     },
     {
-      "quote": "漏洞会过期，补丁会迟到，但你熬夜学的那点底层原理，永远是你简历上最硬的通货。"
+      "quote": "漏洞会过期，猜想会翻车，模型会换代——唯一稳赚不赔的，是你今天比昨天多搞懂的那一行原理。"
     }
   ],
   "candidates": [
@@ -36,62 +36,26 @@
       "summary": "<a href=\"https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</a>",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "Hacker News",
-      "score": 364,
-      "comments": 76
+      "score": 628,
+      "comments": 145
     },
     {
-      "id": "hn:50793983",
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "id": "hn:50800830",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
       "summary": "",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
       "source": "Hacker News",
-      "score": 521,
-      "comments": 143
+      "score": 280,
+      "comments": 89
     },
     {
-      "id": "hn:50798828",
-      "title": "Thank You HN: Six Years of Mathematics",
-      "summary": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had ",
-      "url": "https://news.ycombinator.com/item?id=50798828",
-      "source": "Hacker News",
-      "score": 643,
-      "comments": 78
-    },
-    {
-      "id": "hn:50799662",
-      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "id": "hn:50802204",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
       "summary": "",
-      "url": "https://cohere.com/blog/transcribe-2",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
       "source": "Hacker News",
-      "score": 242,
-      "comments": 82
-    },
-    {
-      "id": "hn:50797510",
-      "title": "They are vibecoding in the field",
-      "summary": "",
-      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-      "source": "Hacker News",
-      "score": 439,
-      "comments": 260
-    },
-    {
-      "id": "hn:50797973",
-      "title": "Ask HN: Is Learning a Waste of Time?",
-      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "source": "Hacker News",
-      "score": 310,
-      "comments": 309
-    },
-    {
-      "id": "hn:50797321",
-      "title": "Small acts of kindness matter more than you think (2023)",
-      "summary": "",
-      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-      "source": "Hacker News",
-      "score": 279,
-      "comments": 176
+      "score": 296,
+      "comments": 208
     },
     {
       "id": "hn:50796504",
@@ -99,17 +63,71 @@
       "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn&#x27;t really even exist.<p>I think the user&#x27;s domain knowledge and the model&#x27;s ability almost ful",
       "url": "https://news.ycombinator.com/item?id=50796504",
       "source": "Hacker News",
-      "score": 159,
-      "comments": 151
+      "score": 366,
+      "comments": 332
     },
     {
-      "id": "hn:50800830",
-      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "id": "hn:50803168",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "summary": "",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "url": "https://mrbruh.com/zoom/",
       "source": "Hacker News",
-      "score": 144,
-      "comments": 33
+      "score": 211,
+      "comments": 35
+    },
+    {
+      "id": "hn:50798828",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "summary": "Six years ago, the HN comment <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=22407624</a> inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom.  I had a full-time job and had ",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "source": "Hacker News",
+      "score": 1053,
+      "comments": 122
+    },
+    {
+      "id": "hn:50803268",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "summary": "",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "source": "Hacker News",
+      "score": 259,
+      "comments": 135
+    },
+    {
+      "id": "hn:50797973",
+      "title": "Ask HN: Is learning a waste of time?",
+      "summary": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed.<p>I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "Hacker News",
+      "score": 723,
+      "comments": 614
+    },
+    {
+      "id": "hn:50797510",
+      "title": "They are vibecoding in the field",
+      "summary": "",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "source": "Hacker News",
+      "score": 571,
+      "comments": 314
+    },
+    {
+      "id": "hn:50799662",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "source": "Hacker News",
+      "score": 366,
+      "comments": 106
+    },
+    {
+      "id": "hn:50805617",
+      "title": "Ten years ago I asked HN for help",
+      "summary": "2016: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183<p>2018: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688<p>10 years ago today, I posted on here because I didn&#x27;t know what else to do. I graduated with a software engineering degree 3 months earlier and was back livi",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "score": 235,
+      "comments": 23
     },
     {
       "id": "lob:zvdlk0",
@@ -117,40 +135,34 @@
       "summary": "",
       "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
       "source": "Lobste.rs",
-      "score": 47,
-      "comments": 17,
+      "score": 50,
+      "comments": 26,
       "tags": [
         "a11y"
       ]
     },
     {
-      "id": "hn:50744488",
-      "title": "Xbox CLI",
+      "id": "lob:kffzv8",
+      "title": "The Tech Stack for My First Book",
       "summary": "",
-      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
-      "source": "Hacker News",
-      "score": 167,
-      "comments": 76
-    },
-    {
-      "id": "hn:50779738",
-      "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-      "summary": "",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
-      "source": "Hacker News",
-      "score": 94,
-      "comments": 43
-    },
-    {
-      "id": "lob:s0vewy",
-      "title": "What are the filter / map / reduce of error handling?",
-      "summary": "",
-      "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
       "source": "Lobste.rs",
-      "score": 27,
-      "comments": 27,
+      "score": 30,
+      "comments": 22,
       "tags": [
-        "plt"
+        "programming"
+      ]
+    },
+    {
+      "id": "lob:vjmkx5",
+      "title": "Yes, P-256 is probably cooked",
+      "summary": "",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source": "Lobste.rs",
+      "score": 32,
+      "comments": 84,
+      "tags": [
+        "security"
       ]
     },
     {
@@ -162,52 +174,24 @@
       "score": 0
     },
     {
-      "id": "lob:vjmkx5",
-      "title": "Yes, P-256 is probably cooked",
-      "summary": "",
-      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-      "source": "Lobste.rs",
-      "score": 29,
-      "comments": 78,
-      "tags": [
-        "security"
-      ]
-    },
-    {
       "id": "lob:umppdv",
       "title": "Economics be damned",
       "summary": "",
       "url": "https://blog.happyfellow.dev/economics-be-damned/",
       "source": "Lobste.rs",
       "score": 25,
-      "comments": 34,
+      "comments": 35,
       "tags": [
         "practices"
       ]
     },
     {
-      "id": "lob:kffzv8",
-      "title": "The Tech Stack for My First Book",
-      "summary": "",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
-      "source": "Lobste.rs",
-      "score": 17,
-      "comments": 18,
-      "tags": [
-        "programming"
-      ]
-    },
-    {
-      "id": "arxiv:2612.07894v1",
-      "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
-      "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When ",
-      "url": "https://arxiv.org/abs/2612.07894v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.07894v1"
+      "id": "rss:577705d0f9",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has b",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "Tech RSS",
+      "score": 0
     },
     {
       "id": "rss:ca51d9f311",
@@ -218,16 +202,28 @@
       "score": 0
     },
     {
-      "id": "lob:31am7r",
-      "title": "What are you doing this week?",
-      "summary": "<p>What are you doing this week? Feel free to share!</p>\n<p>Keep in mind it’s OK to do nothing at all, too.</p>\n",
-      "url": "https://lobste.rs/s/31am7r/what_are_you_doing_this_week",
+      "id": "lob:cwtdvk",
+      "title": "Unprivileged Linux TCP port hijack (CVE-2026-143532)",
+      "summary": "",
+      "url": "https://agus.red/writeups/tcp-port-hijack/",
       "source": "Lobste.rs",
-      "score": 16,
-      "comments": 21,
+      "score": 15,
+      "comments": 3,
       "tags": [
-        "ask",
-        "programming"
+        "linux",
+        "security"
+      ]
+    },
+    {
+      "id": "lob:y9vqdq",
+      "title": "Document Everything",
+      "summary": "",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "source": "Lobste.rs",
+      "score": 28,
+      "comments": 10,
+      "tags": [
+        "practices"
       ]
     }
   ],
