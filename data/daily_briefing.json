@@ -1,43 +1,52 @@
 {
   "date": "2026-12-09",
-  "update_time": "2026-12-08 23:16:12",
+  "update_time": "2026-12-09 10:31:43",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-09\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Nano Banana 3 (来源: HackerNews)\n- **核心干货**：谷歌放出 Nano Banana 3，Gemini 家族又添新成员。在图像生成/多模态赛道上继续加码，Hacker News 上 744 分、367 条评论的热度说明这不是一次边角料更新，而是直接冲着\"生成式视觉\"这块蛋糕来的正经武器。\n- **毒舌/硬核点评**：名字起得像水果摊促销，但谷歌显然是想让对手的模型在跑分榜上\"香蕉皮一滑\"。真正的问题只有一个：这次是能打的模型，还是又一场发布会行为艺术？评论区已经替你验货了。\n- **🔗 传送门**：[点击直达原链接](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)\n\n---\n\n### 2. 📌 在 Zoom 自定义视频编解码器里挖出一个零日 RCE (来源: Lobste.rs)\n- **核心干货**：安全研究员在 Zoom 自研的视频编解码器里找到零日远程代码执行漏洞。视频会议软件为了省带宽、秀技术自造 codec，结果把攻击面亲手送到了全世界面前——这类底层 C/C++ 解析器历来是漏洞重灾区。\n- **毒舌/硬核点评**：又一次证明\"自研\"是工程师的浪漫、安全团队的噩梦。开会开出一个 RCE，这大概是史上最贵的\"你听得到我吗\"。所有迷信自造轮子的团队，建议把这篇当睡前读物。\n- **🔗 传送门**：[点击直达原链接](https://mrbruh.com/zoom/)\n\n---\n\n### 3. 📌 模仿会继承老师的错误，筛选只会固化学生自己的偏见 (来源: ArXiv)\n- **核心干货**：论文用\"老师的自然错误\"作为可追踪的标记，追踪知识在三种后训练路线中如何从教师模型传到学生模型。核心结论很扎心：模仿学习会把老师的毛病一起搬过来，而筛选式训练则会把学生自己原有的偏差越练越深。这对当下疯狂做蒸馏、做对齐的团队是一记清醒剂。\n- **毒舌/硬核点评**：AI 圈的\"师徒制\"终于被扒了底裤——你以为在传道授业，其实在传锅。模型蒸馏不背调老师，等于花算力批量复制缺陷；这哪是知识迁移，分明是 bug 外包。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.11691v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> 工具越聪明，越考验人有没有脑子——模型能替你写代码，替不了你判断哪行代码不该写。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-09\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anneal – 用 Lean 4 给 Rust 程序上形式化验证 (来源: GitHub/HackerNews)\n- **核心干货**：Google 搞了个叫 Anneal 的项目，用 Lean 4 对 Rust 程序做形式化验证。说白了就是试图在\"内存安全还不够、我要数学证明\"这条路上再往前拧一圈——把 Rust 的所有权机制和 Lean 的定理证明能力焊在一起，让编译器不只是\"不让你犯错\"，而是\"证明你没错\"。\n- **毒舌/硬核点评**：Rust 社区吵了十年\"借用检查器已经够安全了\"，Google 默默回了一句\"够吗？\"然后掏出了定理证明器。门槛高到能劝退 99% 的 CRUD 工程师，但内核/加密/航天团队今晚怕是要失眠了。\n- **🔗 传送门**：[点击直达原链接](https://github.com/google/anneal)\n\n---\n\n### 2. 📌 唐纳德·克努特讲\"Claude 与编程的艺术\" (来源: HackerNews, 888 分)\n- **核心干货**：Knuth 老爷子亲自下场谈 LLM 与《计算机程序设计艺术》的关系，LessWrong 上的记录引发近 900 分、577 条评论的核爆级讨论。核心争议点在于：当 AI 能写代码、能推导算法，\"编程的艺术\"到底还剩下什么——是工具变了，还是这门手艺的内核被动了？\n- **毒舌/硬核点评**：一位写了半个世纪 TAOCP 的老爷子对着一屋子 AI 信徒开讲，这画面本身就是 2026 年最魔幻的科技景观。评论区吵成一锅粥，但没人敢说 Knuth 不懂编程——这大概就是\"祖师爷开口，全行业立正\"。\n- **🔗 传送门**：[点击直达原链接](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)\n\n---\n\n### 3. 📌 Chrome 配置签名从 P-256 切到混合后量子 MLDSA+P-256 (来源: HackerNews)\n- **核心干货**：Chrome 把配置签名算法从纯 P-256 换成了 MLDSA（后量子）与 P-256 的混合方案。这不是实验室 PPT，是全球最大浏览器在分发管道里实打实地\"抗量子化\"——意味着后量子密码学正式从论文走进生产环境的信任链底层。\n- **毒舌/硬核点评**：你还在纠结 HTTPS 证书到期没，Chrome 已经在防\"未来量子计算机穿越回来伪造配置\"了。PQC 落地喊了好几年，这次终于是浏览器巨头动手，其他厂商的\"路线图\"该从抽屉里拿出来了吧。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/paulmillr/status/2129049156719427881)\n\n---\n\n### 🗣️ 今日顶男金句\n> 别人用 AI 替你写代码，你用 AI 替你思考——前者省时间，后者省脑子，而脑子这东西，省着省着就没了。",
   "briefing_items": [
     {
-      "title": "Nano Banana 3",
+      "title": "Anneal – 用 Lean 4 给 Rust 程序上形式化验证",
+      "source": "GitHub/HackerNews",
+      "summary": "Google 搞了个叫 Anneal 的项目，用 Lean 4 对 Rust 程序做形式化验证。说白了就是试图在\"内存安全还不够、我要数学证明\"这条路上再往前拧一圈——把 Rust 的所有权机制和 Lean 的定理证明能力焊在一起，让编译器不只是\"不让你犯错\"，而是\"证明你没错\"。",
+      "commentary": "Rust 社区吵了十年\"借用检查器已经够安全了\"，Google 默默回了一句\"够吗？\"然后掏出了定理证明器。门槛高到能劝退 99% 的 CRUD 工程师，但内核/加密/航天团队今晚怕是要失眠了。",
+      "url": "https://github.com/google/anneal"
+    },
+    {
+      "title": "唐纳德·克努特讲\"Claude 与编程的艺术\"",
+      "source": "HackerNews, 888 分",
+      "summary": "Knuth 老爷子亲自下场谈 LLM 与《计算机程序设计艺术》的关系，LessWrong 上的记录引发近 900 分、577 条评论的核爆级讨论。核心争议点在于：当 AI 能写代码、能推导算法，\"编程的艺术\"到底还剩下什么——是工具变了，还是这门手艺的内核被动了？",
+      "commentary": "一位写了半个世纪 TAOCP 的老爷子对着一屋子 AI 信徒开讲，这画面本身就是 2026 年最魔幻的科技景观。评论区吵成一锅粥，但没人敢说 Knuth 不懂编程——这大概就是\"祖师爷开口，全行业立正\"。",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+      "title": "Chrome 配置签名从 P-256 切到混合后量子 MLDSA+P-256",
       "source": "HackerNews",
-      "summary": "谷歌放出 Nano Banana 3，Gemini 家族又添新成员。在图像生成/多模态赛道上继续加码，Hacker News 上 744 分、367 条评论的热度说明这不是一次边角料更新，而是直接冲着\"生成式视觉\"这块蛋糕来的正经武器。",
-      "commentary": "名字起得像水果摊促销，但谷歌显然是想让对手的模型在跑分榜上\"香蕉皮一滑\"。真正的问题只有一个：这次是能打的模型，还是又一场发布会行为艺术？评论区已经替你验货了。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      "summary": "Chrome 把配置签名算法从纯 P-256 换成了 MLDSA（后量子）与 P-256 的混合方案。这不是实验室 PPT，是全球最大浏览器在分发管道里实打实地\"抗量子化\"——意味着后量子密码学正式从论文走进生产环境的信任链底层。",
+      "commentary": "你还在纠结 HTTPS 证书到期没，Chrome 已经在防\"未来量子计算机穿越回来伪造配置\"了。PQC 落地喊了好几年，这次终于是浏览器巨头动手，其他厂商的\"路线图\"该从抽屉里拿出来了吧。",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881"
     },
     {
-      "title": "在 Zoom 自定义视频编解码器里挖出一个零日 RCE",
-      "source": "Lobste.rs",
-      "summary": "安全研究员在 Zoom 自研的视频编解码器里找到零日远程代码执行漏洞。视频会议软件为了省带宽、秀技术自造 codec，结果把攻击面亲手送到了全世界面前——这类底层 C/C++ 解析器历来是漏洞重灾区。",
-      "commentary": "又一次证明\"自研\"是工程师的浪漫、安全团队的噩梦。开会开出一个 RCE，这大概是史上最贵的\"你听得到我吗\"。所有迷信自造轮子的团队，建议把这篇当睡前读物。",
-      "url": "https://mrbruh.com/zoom/"
-    },
-    {
-      "title": "模仿会继承老师的错误，筛选只会固化学生自己的偏见",
-      "source": "ArXiv",
-      "summary": "论文用\"老师的自然错误\"作为可追踪的标记，追踪知识在三种后训练路线中如何从教师模型传到学生模型。核心结论很扎心：模仿学习会把老师的毛病一起搬过来，而筛选式训练则会把学生自己原有的偏差越练越深。这对当下疯狂做蒸馏、做对齐的团队是一记清醒剂。",
-      "commentary": "AI 圈的\"师徒制\"终于被扒了底裤——你以为在传道授业，其实在传锅。模型蒸馏不背调老师，等于花算力批量复制缺陷；这哪是知识迁移，分明是 bug 外包。",
-      "url": "https://arxiv.org/abs/2612.11691v1"
-    },
-    {
-      "quote": "工具越聪明，越考验人有没有脑子——模型能替你写代码，替不了你判断哪行代码不该写。"
+      "quote": "别人用 AI 替你写代码，你用 AI 替你思考——前者省时间，后者省脑子，而脑子这东西，省着省着就没了。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50808749",
-      "title": "Ask HN: I'm burned out",
-      "summary": "I don&#x27;t think I&#x27;m alone, or at least I don&#x27;t want to think that I am, when I say that I&#x27;m equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don&#x27;t think I&#x27;ve been this burnt out in my entire c",
-      "url": "https://news.ycombinator.com/item?id=50808749",
+      "id": "hn:50818064",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "summary": "",
+      "url": "https://github.com/google/anneal",
       "source": "Hacker News",
-      "score": 542,
-      "comments": 291
+      "score": 341,
+      "comments": 109
+    },
+    {
+      "id": "hn:50814250",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "summary": "",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "source": "Hacker News",
+      "score": 191,
+      "comments": 55
     },
     {
       "id": "hn:50809071",
@@ -45,26 +54,17 @@
       "summary": "",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
-      "score": 577,
-      "comments": 439
+      "score": 888,
+      "comments": 577
     },
     {
-      "id": "hn:50805617",
-      "title": "Tell HN: Ten years ago I asked HN for help",
-      "summary": "2016: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=13134183</a><p>2018: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=17745688</a><p>10 years ago",
-      "url": "https://news.ycombinator.com/item?id=50805617",
-      "source": "Hacker News",
-      "score": 1387,
-      "comments": 234
-    },
-    {
-      "id": "hn:50810882",
-      "title": "The EU is sneaking Chat Control through the backdoor",
+      "id": "hn:50813672",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
       "summary": "",
-      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
       "source": "Hacker News",
-      "score": 562,
-      "comments": 246
+      "score": 355,
+      "comments": 142
     },
     {
       "id": "hn:50806994",
@@ -72,17 +72,8 @@
       "summary": "",
       "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
       "source": "Hacker News",
-      "score": 199,
-      "comments": 228
-    },
-    {
-      "id": "hn:50814491",
-      "title": "After the Lead Detonation in Iowa",
-      "summary": "",
-      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-      "source": "Hacker News",
-      "score": 197,
-      "comments": 86
+      "score": 376,
+      "comments": 335
     },
     {
       "id": "lob:7v6byd",
@@ -90,95 +81,11 @@
       "summary": "<p>“Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to\nchoose the natural number n so large that when the mac",
       "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 18,
+      "score": 42,
+      "comments": 21,
       "tags": [
         "math",
         "pdf"
-      ]
-    },
-    {
-      "id": "hn:50810966",
-      "title": "Nano Banana 3",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Hacker News",
-      "score": 744,
-      "comments": 367
-    },
-    {
-      "id": "hn:50810899",
-      "title": "State of AI, 2026",
-      "summary": "",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "Hacker News",
-      "score": 253,
-      "comments": 93
-    },
-    {
-      "id": "hn:50811152",
-      "title": "Frank Miller has died",
-      "summary": "",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-      "source": "Hacker News",
-      "score": 204,
-      "comments": 84
-    },
-    {
-      "id": "lob:kffzv8",
-      "title": "The Tech Stack for My First Book",
-      "summary": "",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
-      "source": "Lobste.rs",
-      "score": 55,
-      "comments": 25,
-      "tags": [
-        "programming"
-      ]
-    },
-    {
-      "id": "lob:zvdlk0",
-      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
-      "summary": "",
-      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
-      "source": "Lobste.rs",
-      "score": 58,
-      "comments": 29,
-      "tags": [
-        "a11y"
-      ]
-    },
-    {
-      "id": "hn:50810573",
-      "title": "Life has seven secrets but I can only remember one at a time",
-      "summary": "",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "source": "Hacker News",
-      "score": 160,
-      "comments": 48
-    },
-    {
-      "id": "lob:y9vqdq",
-      "title": "Document Everything",
-      "summary": "",
-      "url": "https://gracefulliberty.com/articles/document-everything/",
-      "source": "Lobste.rs",
-      "score": 44,
-      "comments": 17,
-      "tags": [
-        "practices"
-      ]
-    },
-    {
-      "id": "lob:umppdv",
-      "title": "Economics be damned",
-      "summary": "",
-      "url": "https://blog.happyfellow.dev/economics-be-damned/",
-      "source": "Lobste.rs",
-      "score": 30,
-      "comments": 43,
-      "tags": [
-        "practices"
       ]
     },
     {
@@ -187,8 +94,8 @@
       "summary": "",
       "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
       "source": "Lobste.rs",
-      "score": 21,
-      "comments": 11,
+      "score": 37,
+      "comments": 21,
       "tags": [
         "c",
         "go",
@@ -197,47 +104,147 @@
       ]
     },
     {
+      "id": "hn:50810966",
+      "title": "Nano Banana 3",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "score": 1080,
+      "comments": 512
+    },
+    {
+      "id": "hn:50810899",
+      "title": "State of AI, 2026",
+      "summary": "",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "score": 473,
+      "comments": 161
+    },
+    {
+      "id": "hn:50773150",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "summary": "",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "source": "Hacker News",
+      "score": 179,
+      "comments": 159
+    },
+    {
+      "id": "lob:kffzv8",
+      "title": "The Tech Stack for My First Book",
+      "summary": "",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "source": "Lobste.rs",
+      "score": 57,
+      "comments": 29,
+      "tags": [
+        "programming"
+      ]
+    },
+    {
+      "id": "lob:y9vqdq",
+      "title": "Document Everything",
+      "summary": "",
+      "url": "https://gracefulliberty.com/articles/document-everything/",
+      "source": "Lobste.rs",
+      "score": 48,
+      "comments": 18,
+      "tags": [
+        "practices"
+      ]
+    },
+    {
+      "id": "hn:50771154",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "summary": "",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "source": "Hacker News",
+      "score": 144,
+      "comments": 26
+    },
+    {
+      "id": "hn:50818663",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "summary": "",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "source": "Hacker News",
+      "score": 129,
+      "comments": 64
+    },
+    {
+      "id": "lob:xtgdzi",
+      "title": "Making rustc faster with TPDE",
+      "summary": "",
+      "url": "https://technop.org/blog/tpde/",
+      "source": "Lobste.rs",
+      "score": 31,
+      "comments": 11,
+      "tags": [
+        "performance",
+        "rust"
+      ]
+    },
+    {
       "id": "lob:8fy0mt",
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
       "summary": "",
       "url": "https://mrbruh.com/zoom/",
       "source": "Lobste.rs",
-      "score": 31,
-      "comments": 3,
+      "score": 35,
+      "comments": 4,
       "tags": [
         "security"
       ]
     },
     {
-      "id": "hn:50811208",
-      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-      "summary": "",
-      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-      "source": "Hacker News",
-      "score": 85,
-      "comments": 45
-    },
-    {
-      "id": "hn:50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "summary": "",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "source": "Hacker News",
-      "score": 115,
-      "comments": 29
-    },
-    {
-      "id": "arxiv:2612.11691v1",
-      "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
-      "summary": "When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (di",
-      "url": "https://arxiv.org/abs/2612.11691v1",
+      "id": "arxiv:2612.13673v1",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge",
+      "url": "https://arxiv.org/abs/2612.13673v1",
       "source": "ArXiv",
       "categories": [
         "cs.LG",
         "cs.AI",
         "cs.CL"
       ],
-      "arxiv_id": "2612.11691v1"
+      "arxiv_id": "2612.13673v1"
+    },
+    {
+      "id": "lob:kyccuk",
+      "title": "Anneal : Formal verification for Rust programs in Lean 4",
+      "summary": "",
+      "url": "https://anneal.rs/",
+      "source": "Lobste.rs",
+      "score": 15,
+      "comments": 13,
+      "tags": [
+        "formalmethods"
+      ]
+    },
+    {
+      "id": "lob:nx1gyj",
+      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
+      "summary": "",
+      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
+      "source": "Lobste.rs",
+      "score": 29,
+      "comments": 1,
+      "tags": [
+        "ml",
+        "plt"
+      ]
+    },
+    {
+      "id": "arxiv:2612.13675v1",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.13675v1"
     }
   ],
   "ai_curated": true
