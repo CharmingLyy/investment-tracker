@@ -1,92 +1,97 @@
 {
-  "date": "2026-12-09",
-  "update_time": "2026-12-09 10:31:43",
+  "date": "2026-12-10",
+  "update_time": "2026-12-10 02:34:53",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-09\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anneal – 用 Lean 4 给 Rust 程序上形式化验证 (来源: GitHub/HackerNews)\n- **核心干货**：Google 搞了个叫 Anneal 的项目，用 Lean 4 对 Rust 程序做形式化验证。说白了就是试图在\"内存安全还不够、我要数学证明\"这条路上再往前拧一圈——把 Rust 的所有权机制和 Lean 的定理证明能力焊在一起，让编译器不只是\"不让你犯错\"，而是\"证明你没错\"。\n- **毒舌/硬核点评**：Rust 社区吵了十年\"借用检查器已经够安全了\"，Google 默默回了一句\"够吗？\"然后掏出了定理证明器。门槛高到能劝退 99% 的 CRUD 工程师，但内核/加密/航天团队今晚怕是要失眠了。\n- **🔗 传送门**：[点击直达原链接](https://github.com/google/anneal)\n\n---\n\n### 2. 📌 唐纳德·克努特讲\"Claude 与编程的艺术\" (来源: HackerNews, 888 分)\n- **核心干货**：Knuth 老爷子亲自下场谈 LLM 与《计算机程序设计艺术》的关系，LessWrong 上的记录引发近 900 分、577 条评论的核爆级讨论。核心争议点在于：当 AI 能写代码、能推导算法，\"编程的艺术\"到底还剩下什么——是工具变了，还是这门手艺的内核被动了？\n- **毒舌/硬核点评**：一位写了半个世纪 TAOCP 的老爷子对着一屋子 AI 信徒开讲，这画面本身就是 2026 年最魔幻的科技景观。评论区吵成一锅粥，但没人敢说 Knuth 不懂编程——这大概就是\"祖师爷开口，全行业立正\"。\n- **🔗 传送门**：[点击直达原链接](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end)\n\n---\n\n### 3. 📌 Chrome 配置签名从 P-256 切到混合后量子 MLDSA+P-256 (来源: HackerNews)\n- **核心干货**：Chrome 把配置签名算法从纯 P-256 换成了 MLDSA（后量子）与 P-256 的混合方案。这不是实验室 PPT，是全球最大浏览器在分发管道里实打实地\"抗量子化\"——意味着后量子密码学正式从论文走进生产环境的信任链底层。\n- **毒舌/硬核点评**：你还在纠结 HTTPS 证书到期没，Chrome 已经在防\"未来量子计算机穿越回来伪造配置\"了。PQC 落地喊了好几年，这次终于是浏览器巨头动手，其他厂商的\"路线图\"该从抽屉里拿出来了吧。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/paulmillr/status/2129049156719427881)\n\n---\n\n### 🗣️ 今日顶男金句\n> 别人用 AI 替你写代码，你用 AI 替你思考——前者省时间，后者省脑子，而脑子这东西，省着省着就没了。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-10\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Theta – 直接在神经网络权重上训练的基础模型 (来源: HackerNews)\n- **核心干货**：WeightSpace Labs 搞了个叫 Theta 的基础模型，不走\"喂数据\"的老路，而是直接在神经网络的**权重空间**里训练。简单说，别人教模型认猫，它教模型\"长成一只会认猫的脑子\"，试图从参数层面理解学习本质，如果成立，这可能是继 Transformer 之后架构层的又一次范式试探。\n- **毒舌/硬核点评**：听起来像炼金术士终于决定不研究配方，改研究坩埚本身了——方向迷人，但请先证明它不是\"参数版玄学\"，别最后训出个只会背诵权重分布的哲学家。\n- **🔗 传送门**：[点击直达原链接](https://weightspacelabs.ai/theta/)\n\n---\n\n### 2. 📌 NemesIIS：微软 IIS 的 RCE 之路，披露不到 24 小时就被野外利用 (来源: HackerNews / Tech RSS)\n- **核心干货**：经典 ASP.NET 爆出 CVSS 9.8 的未授权远程代码执行漏洞（CVE-2026-142748），攻击者无需任何凭证即可在服务器上执行代码，补丁放出不到一天野外已出现活跃利用尝试。同时 Cisco Secure Email Gateway 也在被未授权 root RCE 实打实地薅，企业网关和 IIS 老部署集体中招。\n- **毒舌/硬核点评**：那些把 2008 年的 ASP.NET 应用当传家宝供着的公司，今天终于收到迟到十八年的账单——\"我们内网很安全\"这句话，从来只是没被打之前的自我安慰。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)\n\n---\n\n### 3. 📌 LibreOffice 下载量与捐款激增，欧洲开始警惕美国科技 (来源: HackerNews)\n- **核心干货**：随着欧洲对\"美国技术主权\"的焦虑升温，LibreOffice 的下载量和捐款双双暴涨。这不是一次单纯的开源胜利，而是地缘政治直接改写软件采购决策的活样本——\"数字主权\"从口号变成了真金白银的迁移预算。\n- **毒舌/硬核点评**：欧洲人民终于发现，把办公文档的命运交给一家美国公司，和把粮仓钥匙交给邻居差不多——开源软件的黄金时代，往往由别人的地缘焦虑买单。\n- **🔗 传送门**：[点击直达原链接](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)\n\n---\n\n### 🗣️ 今日顶男金句\n> 架构的尽头是权重，安全的尽头是补丁，而搞钱的尽头——是别人开始害怕的时候，你手里正好有替代品。",
   "briefing_items": [
     {
-      "title": "Anneal – 用 Lean 4 给 Rust 程序上形式化验证",
-      "source": "GitHub/HackerNews",
-      "summary": "Google 搞了个叫 Anneal 的项目，用 Lean 4 对 Rust 程序做形式化验证。说白了就是试图在\"内存安全还不够、我要数学证明\"这条路上再往前拧一圈——把 Rust 的所有权机制和 Lean 的定理证明能力焊在一起，让编译器不只是\"不让你犯错\"，而是\"证明你没错\"。",
-      "commentary": "Rust 社区吵了十年\"借用检查器已经够安全了\"，Google 默默回了一句\"够吗？\"然后掏出了定理证明器。门槛高到能劝退 99% 的 CRUD 工程师，但内核/加密/航天团队今晚怕是要失眠了。",
-      "url": "https://github.com/google/anneal"
-    },
-    {
-      "title": "唐纳德·克努特讲\"Claude 与编程的艺术\"",
-      "source": "HackerNews, 888 分",
-      "summary": "Knuth 老爷子亲自下场谈 LLM 与《计算机程序设计艺术》的关系，LessWrong 上的记录引发近 900 分、577 条评论的核爆级讨论。核心争议点在于：当 AI 能写代码、能推导算法，\"编程的艺术\"到底还剩下什么——是工具变了，还是这门手艺的内核被动了？",
-      "commentary": "一位写了半个世纪 TAOCP 的老爷子对着一屋子 AI 信徒开讲，这画面本身就是 2026 年最魔幻的科技景观。评论区吵成一锅粥，但没人敢说 Knuth 不懂编程——这大概就是\"祖师爷开口，全行业立正\"。",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-    },
-    {
-      "title": "Chrome 配置签名从 P-256 切到混合后量子 MLDSA+P-256",
+      "title": "Theta – 直接在神经网络权重上训练的基础模型",
       "source": "HackerNews",
-      "summary": "Chrome 把配置签名算法从纯 P-256 换成了 MLDSA（后量子）与 P-256 的混合方案。这不是实验室 PPT，是全球最大浏览器在分发管道里实打实地\"抗量子化\"——意味着后量子密码学正式从论文走进生产环境的信任链底层。",
-      "commentary": "你还在纠结 HTTPS 证书到期没，Chrome 已经在防\"未来量子计算机穿越回来伪造配置\"了。PQC 落地喊了好几年，这次终于是浏览器巨头动手，其他厂商的\"路线图\"该从抽屉里拿出来了吧。",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881"
+      "summary": "WeightSpace Labs 搞了个叫 Theta 的基础模型，不走\"喂数据\"的老路，而是直接在神经网络的**权重空间**里训练。简单说，别人教模型认猫，它教模型\"长成一只会认猫的脑子\"，试图从参数层面理解学习本质，如果成立，这可能是继 Transformer 之后架构层的又一次范式试探。",
+      "commentary": "听起来像炼金术士终于决定不研究配方，改研究坩埚本身了——方向迷人，但请先证明它不是\"参数版玄学\"，别最后训出个只会背诵权重分布的哲学家。",
+      "url": "https://weightspacelabs.ai/theta/"
     },
     {
-      "quote": "别人用 AI 替你写代码，你用 AI 替你思考——前者省时间，后者省脑子，而脑子这东西，省着省着就没了。"
+      "title": "NemesIIS：微软 IIS 的 RCE 之路，披露不到 24 小时就被野外利用",
+      "source": "HackerNews / Tech RSS",
+      "summary": "经典 ASP.NET 爆出 CVSS 9.8 的未授权远程代码执行漏洞（CVE-2026-142748），攻击者无需任何凭证即可在服务器上执行代码，补丁放出不到一天野外已出现活跃利用尝试。同时 Cisco Secure Email Gateway 也在被未授权 root RCE 实打实地薅，企业网关和 IIS 老部署集体中招。",
+      "commentary": "那些把 2008 年的 ASP.NET 应用当传家宝供着的公司，今天终于收到迟到十八年的账单——\"我们内网很安全\"这句话，从来只是没被打之前的自我安慰。",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+    },
+    {
+      "title": "LibreOffice 下载量与捐款激增，欧洲开始警惕美国科技",
+      "source": "HackerNews",
+      "summary": "随着欧洲对\"美国技术主权\"的焦虑升温，LibreOffice 的下载量和捐款双双暴涨。这不是一次单纯的开源胜利，而是地缘政治直接改写软件采购决策的活样本——\"数字主权\"从口号变成了真金白银的迁移预算。",
+      "commentary": "欧洲人民终于发现，把办公文档的命运交给一家美国公司，和把粮仓钥匙交给邻居差不多——开源软件的黄金时代，往往由别人的地缘焦虑买单。",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+    },
+    {
+      "quote": "架构的尽头是权重，安全的尽头是补丁，而搞钱的尽头——是别人开始害怕的时候，你手里正好有替代品。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50818064",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "id": "hn:50829167",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
       "summary": "",
-      "url": "https://github.com/google/anneal",
+      "url": "https://olo-desktop.com/",
       "source": "Hacker News",
-      "score": 341,
-      "comments": 109
+      "score": 234,
+      "comments": 137
     },
     {
-      "id": "hn:50814250",
-      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "id": "hn:50826306",
+      "title": "The internet needs new locks. Don't let NSA pick them",
       "summary": "",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News",
-      "score": 191,
-      "comments": 55
+      "score": 772,
+      "comments": 284
     },
     {
-      "id": "hn:50809071",
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "id": "hn:50828982",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
       "summary": "",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
       "source": "Hacker News",
-      "score": 888,
-      "comments": 577
+      "score": 385,
+      "comments": 203
     },
     {
-      "id": "hn:50813672",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "id": "hn:50823377",
+      "title": "Theta – A foundation model trained on neural network weights directly",
       "summary": "",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "url": "https://weightspacelabs.ai/theta/",
       "source": "Hacker News",
-      "score": 355,
-      "comments": 142
+      "score": 488,
+      "comments": 165
     },
     {
-      "id": "hn:50806994",
-      "title": "Local LLM development is here?",
+      "id": "hn:50826766",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
       "summary": "",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
       "source": "Hacker News",
-      "score": 376,
-      "comments": 335
+      "score": 681,
+      "comments": 368
     },
     {
-      "id": "lob:7v6byd",
-      "title": "Gödel’s letter to von Neumann (1956)",
-      "summary": "<p>“Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a machine. After all, one would simply have to\nchoose the natural number n so large that when the mac",
-      "url": "https://www.cs.cmu.edu/~cdm/resources/GoedelvonNeumann.pdf",
-      "source": "Lobste.rs",
-      "score": 42,
-      "comments": 21,
-      "tags": [
-        "math",
-        "pdf"
-      ]
+      "id": "hn:50827884",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "summary": "",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "Hacker News",
+      "score": 416,
+      "comments": 148
+    },
+    {
+      "id": "hn:50820868",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<p>Search is no longer useful, assuming it hasn&#x27;t been replaced with AI",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News",
+      "score": 269,
+      "comments": 188
     },
     {
       "id": "lob:3z3qdb",
@@ -94,8 +99,8 @@
       "summary": "",
       "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
       "source": "Lobste.rs",
-      "score": 37,
-      "comments": 21,
+      "score": 52,
+      "comments": 29,
       "tags": [
         "c",
         "go",
@@ -104,73 +109,17 @@
       ]
     },
     {
-      "id": "hn:50810966",
-      "title": "Nano Banana 3",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Hacker News",
-      "score": 1080,
-      "comments": 512
-    },
-    {
-      "id": "hn:50810899",
-      "title": "State of AI, 2026",
-      "summary": "",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "source": "Hacker News",
-      "score": 473,
-      "comments": 161
-    },
-    {
-      "id": "hn:50773150",
-      "title": "Why did big pharmaceutical companies abandon antibiotics?",
-      "summary": "",
-      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
-      "source": "Hacker News",
-      "score": 179,
-      "comments": 159
-    },
-    {
-      "id": "lob:kffzv8",
-      "title": "The Tech Stack for My First Book",
-      "summary": "",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+      "id": "lob:l9iu1f",
+      "title": "What is your personal infosec setup?",
+      "summary": "<p>With all the recent breaches and lots more to come, what are you all doing for your personal security?</p>\n",
+      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
       "source": "Lobste.rs",
-      "score": 57,
-      "comments": 29,
+      "score": 35,
+      "comments": 50,
       "tags": [
-        "programming"
+        "ask",
+        "security"
       ]
-    },
-    {
-      "id": "lob:y9vqdq",
-      "title": "Document Everything",
-      "summary": "",
-      "url": "https://gracefulliberty.com/articles/document-everything/",
-      "source": "Lobste.rs",
-      "score": 48,
-      "comments": 18,
-      "tags": [
-        "practices"
-      ]
-    },
-    {
-      "id": "hn:50771154",
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "summary": "",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "source": "Hacker News",
-      "score": 144,
-      "comments": 26
-    },
-    {
-      "id": "hn:50818663",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "summary": "",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "source": "Hacker News",
-      "score": 129,
-      "comments": 64
     },
     {
       "id": "lob:xtgdzi",
@@ -178,73 +127,110 @@
       "summary": "",
       "url": "https://technop.org/blog/tpde/",
       "source": "Lobste.rs",
-      "score": 31,
-      "comments": 11,
+      "score": 58,
+      "comments": 28,
       "tags": [
         "performance",
         "rust"
       ]
     },
     {
-      "id": "lob:8fy0mt",
-      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "id": "hn:50826406",
+      "title": "Proofs for Free",
       "summary": "",
-      "url": "https://mrbruh.com/zoom/",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "Hacker News",
+      "score": 175,
+      "comments": 49
+    },
+    {
+      "id": "hn:50827147",
+      "title": "GPUI Has Its Own Repository",
+      "summary": "",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source": "Hacker News",
+      "score": 155,
+      "comments": 37
+    },
+    {
+      "id": "hn:50831338",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "summary": "",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source": "Hacker News",
+      "score": 69,
+      "comments": 36
+    },
+    {
+      "id": "hn:50828804",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "summary": "",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source": "Hacker News",
+      "score": 103,
+      "comments": 39
+    },
+    {
+      "id": "rss:9028dd29e3",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micr",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:caqnj4",
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "summary": "",
+      "url": "https://neovim.io/news/release-0.13/",
       "source": "Lobste.rs",
       "score": 35,
-      "comments": 4,
+      "comments": 3,
+      "tags": [
+        "editors"
+      ]
+    },
+    {
+      "id": "lob:vsm96n",
+      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+      "summary": "",
+      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+      "source": "Lobste.rs",
+      "score": 22,
+      "comments": 10,
+      "tags": [
+        "netbsd",
+        "retrocomputing"
+      ]
+    },
+    {
+      "id": "lob:dqqbh4",
+      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+      "summary": "",
+      "url": "https://www.slcyber.io/research/nemesiis-writeup",
+      "source": "Lobste.rs",
+      "score": 16,
+      "comments": 6,
       "tags": [
         "security"
       ]
     },
     {
-      "id": "arxiv:2612.13673v1",
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge",
-      "url": "https://arxiv.org/abs/2612.13673v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.13673v1"
-    },
-    {
-      "id": "lob:kyccuk",
-      "title": "Anneal : Formal verification for Rust programs in Lean 4",
+      "id": "hn:50829443",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
       "summary": "",
-      "url": "https://anneal.rs/",
-      "source": "Lobste.rs",
-      "score": 15,
-      "comments": 13,
-      "tags": [
-        "formalmethods"
-      ]
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Hacker News",
+      "score": 53,
+      "comments": 34
     },
     {
-      "id": "lob:nx1gyj",
-      "title": "Who compiled the compiler? Verifying the OCaml bootstrap",
-      "summary": "",
-      "url": "https://www.lexifi.com/blog/ocaml/ocaml-bootstrap-check/",
-      "source": "Lobste.rs",
-      "score": 29,
-      "comments": 1,
-      "tags": [
-        "ml",
-        "plt"
-      ]
-    },
-    {
-      "id": "arxiv:2612.13675v1",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the ",
-      "url": "https://arxiv.org/abs/2612.13675v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.13675v1"
+      "id": "rss:5cdebca9a5",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Deb",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "Tech RSS",
+      "score": 0
     }
   ],
   "ai_curated": true
