@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>📊 投资观察面板 | 2026-12-09 22:53 UTC+8 (北京时间)</title>
+    <title>📊 投资观察面板 | 2026-12-10 02:46 UTC+8 (北京时间)</title>
     <style>
         /* ===== 全局样式 ===== */
         :root {
@@ -529,7 +529,7 @@
                     <span>港股 <span class="status-dot open"></span></span>
                     <span>美股 <span class="status-dot open"></span></span>
                 </div>
-                <span class="update-badge">🕐 更新: 2026-12-09 22:53 UTC+8 (北京时间)</span>
+                <span class="update-badge">🕐 更新: 2026-12-10 02:46 UTC+8 (北京时间)</span>
             </div>
         </div>
     </header>
@@ -588,7 +588,7 @@
         <section class="market-section">
             <div class="section-header">
                 <h2>🗞️ 每日硬核情报简报</h2>
-                <span class="section-badge" style="background: rgba(139,92,246,0.15); color: var(--accent-purple);">2026-12-09</span>
+                <span class="section-badge" style="background: rgba(139,92,246,0.15); color: var(--accent-purple);">2026-12-10</span>
                 
                 <span style="font-size:0.7rem;color:var(--accent-green);margin-left:4px;">🤖 AI策展</span>
                 
@@ -599,18 +599,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#1</span>
-                        <span class="briefing-source-tag">GitHub/HackerNews</span>
+                        <span class="briefing-source-tag">HackerNews</span>
                     </div>
-                    <a href="https://github.com/google/anneal" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 Anneal – 用 Lean 4 给 Rust 程序上形式化验证</div>
+                    <a href="https://weightspacelabs.ai/theta/" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 Theta – 直接在神经网络权重上训练的基础模型</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">Google 搞了个叫 Anneal 的项目，用 Lean 4 对 Rust 程序做形式化验证。说白了就是试图在&#34;内存安全还不够、我要数学证明&#34;这条路上再往前拧一圈——把 Rust 的所有权机制和 Lean 的定理证明能力焊在一起，让编译器不只是&#34;不让你犯错&#34;，而是&#34;证明你没错&#34;。</div>
+                        <div class="briefing-text">WeightSpace Labs 搞了个叫 Theta 的基础模型，不走&#34;喂数据&#34;的老路，而是直接在神经网络的**权重空间**里训练。简单说，别人教模型认猫，它教模型&#34;长成一只会认猫的脑子&#34;，试图从参数层面理解学习本质，如果成立，这可能是继 Transformer 之后架构层的又一次范式试探。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">Rust 社区吵了十年&#34;借用检查器已经够安全了&#34;，Google 默默回了一句&#34;够吗？&#34;然后掏出了定理证明器。门槛高到能劝退 99% 的 CRUD 工程师，但内核/加密/航天团队今晚怕是要失眠了。</div>
+                        <div class="briefing-text briefing-commentary">听起来像炼金术士终于决定不研究配方，改研究坩埚本身了——方向迷人，但请先证明它不是&#34;参数版玄学&#34;，别最后训出个只会背诵权重分布的哲学家。</div>
                     </div>
                 </div>
                 
@@ -619,18 +619,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#2</span>
-                        <span class="briefing-source-tag">HackerNews, 888 分</span>
+                        <span class="briefing-source-tag">HackerNews / Tech RSS</span>
                     </div>
-                    <a href="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 唐纳德·克努特讲&#34;Claude 与编程的艺术&#34;</div>
+                    <a href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 NemesIIS：微软 IIS 的 RCE 之路，披露不到 24 小时就被野外利用</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">Knuth 老爷子亲自下场谈 LLM 与《计算机程序设计艺术》的关系，LessWrong 上的记录引发近 900 分、577 条评论的核爆级讨论。核心争议点在于：当 AI 能写代码、能推导算法，&#34;编程的艺术&#34;到底还剩下什么——是工具变了，还是这门手艺的内核被动了？</div>
+                        <div class="briefing-text">经典 ASP.NET 爆出 CVSS 9.8 的未授权远程代码执行漏洞（CVE-2026-142748），攻击者无需任何凭证即可在服务器上执行代码，补丁放出不到一天野外已出现活跃利用尝试。同时 Cisco Secure Email Gateway 也在被未授权 root RCE 实打实地薅，企业网关和 IIS 老部署集体中招。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">一位写了半个世纪 TAOCP 的老爷子对着一屋子 AI 信徒开讲，这画面本身就是 2026 年最魔幻的科技景观。评论区吵成一锅粥，但没人敢说 Knuth 不懂编程——这大概就是&#34;祖师爷开口，全行业立正&#34;。</div>
+                        <div class="briefing-text briefing-commentary">那些把 2008 年的 ASP.NET 应用当传家宝供着的公司，今天终于收到迟到十八年的账单——&#34;我们内网很安全&#34;这句话，从来只是没被打之前的自我安慰。</div>
                     </div>
                 </div>
                 
@@ -641,16 +641,16 @@
                         <span class="briefing-num">#3</span>
                         <span class="briefing-source-tag">HackerNews</span>
                     </div>
-                    <a href="https://twitter.com/paulmillr/status/2129049156719427881" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 Chrome 配置签名从 P-256 切到混合后量子 MLDSA+P-256</div>
+                    <a href="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 LibreOffice 下载量与捐款激增，欧洲开始警惕美国科技</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">Chrome 把配置签名算法从纯 P-256 换成了 MLDSA（后量子）与 P-256 的混合方案。这不是实验室 PPT，是全球最大浏览器在分发管道里实打实地&#34;抗量子化&#34;——意味着后量子密码学正式从论文走进生产环境的信任链底层。</div>
+                        <div class="briefing-text">随着欧洲对&#34;美国技术主权&#34;的焦虑升温，LibreOffice 的下载量和捐款双双暴涨。这不是一次单纯的开源胜利，而是地缘政治直接改写软件采购决策的活样本——&#34;数字主权&#34;从口号变成了真金白银的迁移预算。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">你还在纠结 HTTPS 证书到期没，Chrome 已经在防&#34;未来量子计算机穿越回来伪造配置&#34;了。PQC 落地喊了好几年，这次终于是浏览器巨头动手，其他厂商的&#34;路线图&#34;该从抽屉里拿出来了吧。</div>
+                        <div class="briefing-text briefing-commentary">欧洲人民终于发现，把办公文档的命运交给一家美国公司，和把粮仓钥匙交给邻居差不多——开源软件的黄金时代，往往由别人的地缘焦虑买单。</div>
                     </div>
                 </div>
                 
@@ -658,7 +658,7 @@
                 
                 <div class="briefing-quote-card">
                     <div class="briefing-quote-label">🗣️ 今日顶男金句</div>
-                    <div class="briefing-quote-text">"别人用 AI 替你写代码，你用 AI 替你思考——前者省时间，后者省脑子，而脑子这东西，省着省着就没了。"</div>
+                    <div class="briefing-quote-text">"架构的尽头是权重，安全的尽头是补丁，而搞钱的尽头——是别人开始害怕的时候，你手里正好有替代品。"</div>
                 </div>
                 
                 
@@ -798,25 +798,25 @@
                             </td>
                             <td><span class="stock-industry">Consumer Electronics</span></td>
                             <td><span class="stock-business" title="Xiaomi Corporation, an investment holding company, engages in the development an...">Xiaomi Corporation, an investment holding company, engages in the development an...</span></td>
-                            <td class="price">HK$24.66</td>
+                            <td class="price">HK$24.62</td>
                             <td>
                                 <span class="change-badge negative">
-                                    -1.2%
+                                    -0.16%
                                 </span>
                             </td>
-                            <td>6342.84</td>
-                            <td>18.13</td>
+                            <td>6332.56</td>
+                            <td>18.1</td>
                             <td class="up">
                                 360.82
                             </td>
                             <td class="indicator bearish">
-                                -0.9117
+                                -0.9207
                             </td>
                             <td class="indicator bearish">
-                                38.21
+                                38.02
                             </td>
-                            <td>24.46</td>
-                            <td>26.9</td>
+                            <td>24.49</td>
+                            <td>26.63</td>
                         </tr>
                         
                     </tbody>
@@ -1088,13 +1088,13 @@
                                 <span class="stock-code">BTC</span>
                             </td>
                             <td><span class="stock-industry">Smart Contract Platform</span></td>
-                            <td class="price">$50316</td>
+                            <td class="price">$48958</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +5.96%
+                                    +3.89%
                                 </span>
                             </td>
-                            <td>10125.85</td>
+                            <td>9851.79</td>
                             <td>#1</td>
                             <td class="">
                                 -
@@ -1103,19 +1103,19 @@
                                 -
                             </td>
                             <td class="indicator bearish">
-                                -5666.045
+                                -5459.9106
                             </td>
                             <td class="indicator bearish">
-                                34.36
+                                32.57
                             </td>
                             <td class="down">
-                                -14.9%
+                                -17.7%
                             </td>
                             <td class="down">
-                                -32.9%
+                                -34.8%
                             </td>
                             <td class="down">
-                                -60.1%
+                                -61.2%
                             </td>
                         </tr>
                         
@@ -1125,13 +1125,13 @@
                                 <span class="stock-code">ETH</span>
                             </td>
                             <td><span class="stock-industry">Smart Contract Platform</span></td>
-                            <td class="price">$1510.67</td>
+                            <td class="price">$1481.17</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +5.32%
+                                    +4.54%
                                 </span>
                             </td>
-                            <td>1847.47</td>
+                            <td>1811.28</td>
                             <td>#2</td>
                             <td class="">
                                 -
@@ -1140,19 +1140,19 @@
                                 -
                             </td>
                             <td class="indicator bearish">
-                                -137.9563
+                                -131.494
                             </td>
                             <td class="indicator bearish">
-                                37.05
+                                35.3
                             </td>
                             <td class="down">
-                                -8.8%
+                                -11.1%
                             </td>
                             <td class="down">
-                                -29.0%
+                                -30.3%
                             </td>
                             <td class="down">
-                                -69.5%
+                                -70.0%
                             </td>
                         </tr>
                         
@@ -1239,12 +1239,78 @@
                 </div>
                 
                 <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?</div>
+                        <div class="news-summary">“This is a luxury problem, I know, but I don’t want to blow this opportunity.”</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 10 Dec 2026 02:00:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?</div>
+                        <div class="news-summary">“I haven’t converted my traditional IRA to a Roth IRA, even though I had savings that could have helped pay the tax.”</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 10 Dec 2026 01:45:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q</div>
+                        <div class="news-summary">Nvidia was able to get the much-anticipated filing out by its extended deadline.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 10 Dec 2026 01:05:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Broadcom’s stock rises as the chip maker expects revenue to double</div>
+                        <div class="news-summary">Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 10 Dec 2026 01:04:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Adobe’s stock falls as weak outlook adds to the software sector’s gloom</div>
+                        <div class="news-summary">Software maker’s revenue projections, growth rate are red flags for investors.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 10 Dec 2026 01:03:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’</div>
+                        <div class="news-summary">Bitcoin’s selloff has been driven by news headlines more than real problems, Coinbase CFO Alesia Haas said.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Wed, 09 Dec 2026 23:24:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
                     <a href="https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories" target="_blank" rel="noopener">
                         <div class="news-title">Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on</div>
                         <div class="news-summary">The Nvidia chief took a massive pay cut when he returned to the company after last month’s upheaval.</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 22:47:00 GMT</span>
+                            <span>Wed, 09 Dec 2026 22:52:00 GMT</span>
                         </div>
                     </a>
                 </div>
@@ -1283,177 +1349,111 @@
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Your boss is buying lunch. Is it rude to order a $54 lobster salad?</div>
-                        <div class="news-summary">Nicky Hilton Rothschild went viral for complaining that her nanny picked an expensive dish. How should you handle lunch with your boss?</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 22:27:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Why 23/5 trading won’t kill the stock market’s most profitable day-trading strategy</div>
-                        <div class="news-summary">Historically, more than 100% of the S&amp;amp;P 500’s return has been produced overnight</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 22:27:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q</div>
-                        <div class="news-summary">Nvidia was able to get the much-anticipated filing out by its extended deadline.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 22:24:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Why stocks staged a late comeback, even after the Fed warned of more rate hikes</div>
-                        <div class="news-summary">The S&amp;amp;P 500 mounted a late comeback Wednesday to close with a slight gain, even after the Federal Reserve said it could raise interest rates several more times in the coming months.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 22:10:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Adobe’s stock falls as weak outlook adds to the software sector’s gloom</div>
-                        <div class="news-summary">Software maker’s revenue projections, growth rate are red flags for investors.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 21:55:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Broadcom’s stock rises as the chip maker expects revenue to double</div>
-                        <div class="news-summary">Broadcom issues an upbeat forecast that comes on the heels of 245% growth in AI chip revenue for the latest quarter.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 09 Dec 2026 21:48:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660" target="_blank" rel="noopener">
-                        <div class="news-title">Chinese brands take aim at Australia’s beloved ’ute’ trucks</div>
+                    <a href="https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169" target="_blank" rel="noopener">
+                        <div class="news-title">Rivian starts limited rollout of Point to Point assisted-driving tech</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:48:44</span>
+                            <span>2026-12-10 02:36:38</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/transcripts/globale-at-nasdaq-london-conference-growth-stays-strong-risks-remain-93CH-5077759" target="_blank" rel="noopener">
-                        <div class="news-title">Global-e at Nasdaq London conference: growth stays strong, risks remain</div>
+                    <a href="https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025" target="_blank" rel="noopener">
+                        <div class="news-title">Oil drifts down on supply outlook, stronger dollar</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:48:42</span>
+                            <span>2026-12-10 02:36:22</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/sec-filings/authid-updates-executive-bonus-structure-following-recent-financing-93CH-5077758" target="_blank" rel="noopener">
-                        <div class="news-title">authID updates executive bonus structure following recent financing</div>
+                    <a href="https://www.investing.com/news/insider-trading-news/cohen--co-cfo-sells-90268-in-common-stock-93CH-5078024" target="_blank" rel="noopener">
+                        <div class="news-title">Cohen &amp; Co CFO sells $90,268 in common stock</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:47:30</span>
+                            <span>2026-12-10 02:35:56</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/insider-trading-news/star-equity-holdings-ceo-sells-30000-of-preferred-stock-93CH-5077757" target="_blank" rel="noopener">
-                        <div class="news-title">Star Equity Holdings CEO sells $30,000 of preferred stock</div>
+                    <a href="https://www.investing.com/news/insider-trading-news/sierra-bancorp-director-sells-15m-in-company-shares-93CH-5078023" target="_blank" rel="noopener">
+                        <div class="news-title">Sierra Bancorp director sells $1.5M in company shares</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:46:01</span>
+                            <span>2026-12-10 02:35:49</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/insider-trading-news/verisign-ceo-james-bidzos-sells-109-million-in-common-stock-93CH-5077756" target="_blank" rel="noopener">
-                        <div class="news-title">Verisign CEO James Bidzos sells $1.09 million in common stock</div>
+                    <a href="https://www.investing.com/news/insider-trading-news/rush-street-interactive-ceo-sells-199m-in-common-stock-93CH-5078017" target="_blank" rel="noopener">
+                        <div class="news-title">Rush Street Interactive CEO sells $1.99M in common stock</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:45:57</span>
+                            <span>2026-12-10 02:31:22</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/sec-filings/piermont-valley-acquisition-shareholders-approve-merger-with-tigerless-health-93CH-5077749" target="_blank" rel="noopener">
-                        <div class="news-title">Piermont Valley Acquisition shareholders approve merger with Tigerless Health</div>
+                    <a href="https://www.investing.com/news/insider-trading-news/rubrik-chief-technology-officer-sells-44m-in-common-stock-93CH-5078016" target="_blank" rel="noopener">
+                        <div class="news-title">Rubrik chief technology officer sells $4.4M in common stock</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:44:04</span>
+                            <span>2026-12-10 02:31:12</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/sec-filings/nth-cycle-holdings-completes-business-combination-and-nyse-debut-93CH-5077748" target="_blank" rel="noopener">
-                        <div class="news-title">Nth Cycle Holdings completes business combination and NYSE debut</div>
+                    <a href="https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-37939-in-company-stock-93CH-5078015" target="_blank" rel="noopener">
+                        <div class="news-title">Citi Trends director buys $37,939 in company stock</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:40:38</span>
+                            <span>2026-12-10 02:30:55</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/company-news/mag-mile-capital-posts-1375-revenue-growth-swings-to-profit-93CH-5077747" target="_blank" rel="noopener">
-                        <div class="news-title">Mag Mile Capital posts 137.5% revenue growth, swings to profit</div>
+                    <a href="https://www.investing.com/news/insider-trading-news/citi-trends-director-benjamin-faw-buys-185000-in-company-stock-93CH-5078014" target="_blank" rel="noopener">
+                        <div class="news-title">Citi Trends director Benjamin Faw buys $185,000 in company stock</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:40:32</span>
+                            <span>2026-12-10 02:30:54</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/transcripts/astera-labs-at-barclays-conference-ai-demand-stays-strong-93CH-5077746" target="_blank" rel="noopener">
-                        <div class="news-title">Astera Labs at Barclays conference: AI demand stays strong</div>
+                    <a href="https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966" target="_blank" rel="noopener">
+                        <div class="news-title">Fed poised to unveil rate hike, updated policymakers’ projections</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:39:25</span>
+                            <span>2026-12-10 02:30:25</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/transcripts/jack-henry-at-barclays-tech-conference-cyber-spend-growth-intact-93CH-5077744" target="_blank" rel="noopener">
-                        <div class="news-title">Jack Henry at Barclays tech conference: cyber spend, growth intact</div>
+                    <a href="https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-construction-of-anthropic-data-centre-5078012" target="_blank" rel="noopener">
+                        <div class="news-title">Nscale to temporarily pause construction of Anthropic data centre</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-09 22:38:46</span>
+                            <span>2026-12-10 02:30:17</span>
                         </div>
                     </a>
                 </div>
@@ -1478,7 +1478,7 @@
 
         // ===== 状态 =====
         var autoRefreshEnabled = localStorage.getItem('auto-refresh') !== 'false';
-        var pageUpdateTime = '2026-12-09 22:53 UTC+8 (北京时间)';  // 页面生成时间
+        var pageUpdateTime = '2026-12-10 02:46 UTC+8 (北京时间)';  // 页面生成时间
         var countdownSeconds = REFRESH_INTERVAL;
         var dataCheckTimer = null;
         var countdownTimer = null;
