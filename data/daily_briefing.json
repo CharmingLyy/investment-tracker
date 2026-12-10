@@ -1,43 +1,70 @@
 {
   "date": "2026-12-10",
-  "update_time": "2026-12-10 02:34:53",
+  "update_time": "2026-12-10 13:49:57",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-10\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Theta – 直接在神经网络权重上训练的基础模型 (来源: HackerNews)\n- **核心干货**：WeightSpace Labs 搞了个叫 Theta 的基础模型，不走\"喂数据\"的老路，而是直接在神经网络的**权重空间**里训练。简单说，别人教模型认猫，它教模型\"长成一只会认猫的脑子\"，试图从参数层面理解学习本质，如果成立，这可能是继 Transformer 之后架构层的又一次范式试探。\n- **毒舌/硬核点评**：听起来像炼金术士终于决定不研究配方，改研究坩埚本身了——方向迷人，但请先证明它不是\"参数版玄学\"，别最后训出个只会背诵权重分布的哲学家。\n- **🔗 传送门**：[点击直达原链接](https://weightspacelabs.ai/theta/)\n\n---\n\n### 2. 📌 NemesIIS：微软 IIS 的 RCE 之路，披露不到 24 小时就被野外利用 (来源: HackerNews / Tech RSS)\n- **核心干货**：经典 ASP.NET 爆出 CVSS 9.8 的未授权远程代码执行漏洞（CVE-2026-142748），攻击者无需任何凭证即可在服务器上执行代码，补丁放出不到一天野外已出现活跃利用尝试。同时 Cisco Secure Email Gateway 也在被未授权 root RCE 实打实地薅，企业网关和 IIS 老部署集体中招。\n- **毒舌/硬核点评**：那些把 2008 年的 ASP.NET 应用当传家宝供着的公司，今天终于收到迟到十八年的账单——\"我们内网很安全\"这句话，从来只是没被打之前的自我安慰。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html)\n\n---\n\n### 3. 📌 LibreOffice 下载量与捐款激增，欧洲开始警惕美国科技 (来源: HackerNews)\n- **核心干货**：随着欧洲对\"美国技术主权\"的焦虑升温，LibreOffice 的下载量和捐款双双暴涨。这不是一次单纯的开源胜利，而是地缘政治直接改写软件采购决策的活样本——\"数字主权\"从口号变成了真金白银的迁移预算。\n- **毒舌/硬核点评**：欧洲人民终于发现，把办公文档的命运交给一家美国公司，和把粮仓钥匙交给邻居差不多——开源软件的黄金时代，往往由别人的地缘焦虑买单。\n- **🔗 传送门**：[点击直达原链接](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394)\n\n---\n\n### 🗣️ 今日顶男金句\n> 架构的尽头是权重，安全的尽头是补丁，而搞钱的尽头——是别人开始害怕的时候，你手里正好有替代品。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-10\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 互联网需要新锁，但别让 NSA 来配钥匙 (来源: HackerNews)\n- **核心干货**：一篇关于加密标准制定权之争的檄文，直指当前互联网信任根基的脆弱性——从 TLS 到后量子密码迁移，谁掌握了\"锁\"的设计权，谁就掌握了未来十年的数据命脉。作者的核心论点是：NSA 深度参与标准制定历史劣迹斑斑（参考 Dual_EC_DRBG 后门事件），后量子时代的密码标准化不能再走老路。\n- **毒舌/硬核点评**：让 NSA 帮你设计加密锁，约等于让狐狸帮你设计鸡舍门禁——它确实懂锁，但它更懂怎么留后门。1186 分的 HN 热度说明大家都不傻，问题是：不用 NSA，你打算用谁？学术界那帮人连个像样的开源实现都维护不利索。\n- **🔗 传送门**：[点击直达原链接](https://soghoian.net/blog/internet-needs-new-locks/)\n\n---\n\n### 2. 📌 Meta 发布\"通用大脑模型\"：一个编码器通吃五类脑机设备 (来源: GitHub / facebookresearch)\n- **核心干货**：Meta 开源了 Universal Brain Model，用单一编码器架构统一处理五种不同脑机接口设备的信号，训练数据高达 11.3 万小时。这意味着脑机接口领域长期存在的\"一设备一模型\"碎片化困局有了通用解法的雏形——跨设备、跨模态的信号表征对齐，是走向通用脑解码器的关键一步。\n- **毒舌/硬核点评**：Meta 在元宇宙上烧了几百亿没烧出个所以然，转头在脑机接口上倒搞出了点真东西。一个编码器通吃五类设备，听着像万能充，实际是脑信号界的\"统一场论\"雏形。不过友情提示：11.3 万小时的数据里，有多少是真正有价值的神经信号、有多少是实验室里被试打瞌睡的基线噪音，论文里可不一定告诉你。\n- **🔗 传送门**：[点击直达原链接](https://github.com/facebookresearch/universal-brain)\n\n---\n\n### 3. 📌 丹麦非营利社交网络两天完成两年用户目标 (来源: HackerNews)\n- **核心干货**：一个丹麦非营利组织做的 Facebook 替代品，原定两年完成的用户增长目标，上线两天就干完了。核心卖点很朴素：不卖数据、不搞算法推荐、非营利治理。这事的信号意义大于产品本身——用户对\"平台资本主义社交\"的忍耐正在触底，去中心化/非营利社交从理想主义小圈子开始往主流渗透。\n- **毒舌/硬核点评**：每次 Facebook 出丑闻，就有一批\"Facebook 杀手\"冒出来，然后死得比 Facebook 的隐私政策更新还快。这次的区别是：人家不融资、不上市、不卖广告，压根没打算靠你发财——反而可能是它活得最久的原因。不过两天达标别急着吹，留存率三个月后再看，社交网络的坟场上插满了\"上线即巅峰\"的墓碑。\n- **🔗 传送门**：[点击直达原链接](https://maccus.fr/en/theta-danish-social-network/)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术圈最大的幻觉，就是以为\"开源\"等于\"安全\"、\"非营利\"等于\"可信\"、\"去中心化\"等于\"不会被干掉\"——这三件事都需要有人持续干活，而干活的人是要吃饭的。",
   "briefing_items": [
     {
-      "title": "Theta – 直接在神经网络权重上训练的基础模型",
+      "title": "互联网需要新锁，但别让 NSA 来配钥匙",
       "source": "HackerNews",
-      "summary": "WeightSpace Labs 搞了个叫 Theta 的基础模型，不走\"喂数据\"的老路，而是直接在神经网络的**权重空间**里训练。简单说，别人教模型认猫，它教模型\"长成一只会认猫的脑子\"，试图从参数层面理解学习本质，如果成立，这可能是继 Transformer 之后架构层的又一次范式试探。",
-      "commentary": "听起来像炼金术士终于决定不研究配方，改研究坩埚本身了——方向迷人，但请先证明它不是\"参数版玄学\"，别最后训出个只会背诵权重分布的哲学家。",
-      "url": "https://weightspacelabs.ai/theta/"
+      "summary": "一篇关于加密标准制定权之争的檄文，直指当前互联网信任根基的脆弱性——从 TLS 到后量子密码迁移，谁掌握了\"锁\"的设计权，谁就掌握了未来十年的数据命脉。作者的核心论点是：NSA 深度参与标准制定历史劣迹斑斑（参考 Dual_EC_DRBG 后门事件），后量子时代的密码标准化不能再走老路。",
+      "commentary": "让 NSA 帮你设计加密锁，约等于让狐狸帮你设计鸡舍门禁——它确实懂锁，但它更懂怎么留后门。1186 分的 HN 热度说明大家都不傻，问题是：不用 NSA，你打算用谁？学术界那帮人连个像样的开源实现都维护不利索。",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
     },
     {
-      "title": "NemesIIS：微软 IIS 的 RCE 之路，披露不到 24 小时就被野外利用",
-      "source": "HackerNews / Tech RSS",
-      "summary": "经典 ASP.NET 爆出 CVSS 9.8 的未授权远程代码执行漏洞（CVE-2026-142748），攻击者无需任何凭证即可在服务器上执行代码，补丁放出不到一天野外已出现活跃利用尝试。同时 Cisco Secure Email Gateway 也在被未授权 root RCE 实打实地薅，企业网关和 IIS 老部署集体中招。",
-      "commentary": "那些把 2008 年的 ASP.NET 应用当传家宝供着的公司，今天终于收到迟到十八年的账单——\"我们内网很安全\"这句话，从来只是没被打之前的自我安慰。",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+      "title": "Meta 发布\"通用大脑模型\"：一个编码器通吃五类脑机设备",
+      "source": "GitHub / facebookresearch",
+      "summary": "Meta 开源了 Universal Brain Model，用单一编码器架构统一处理五种不同脑机接口设备的信号，训练数据高达 11.3 万小时。这意味着脑机接口领域长期存在的\"一设备一模型\"碎片化困局有了通用解法的雏形——跨设备、跨模态的信号表征对齐，是走向通用脑解码器的关键一步。",
+      "commentary": "Meta 在元宇宙上烧了几百亿没烧出个所以然，转头在脑机接口上倒搞出了点真东西。一个编码器通吃五类设备，听着像万能充，实际是脑信号界的\"统一场论\"雏形。不过友情提示：11.3 万小时的数据里，有多少是真正有价值的神经信号、有多少是实验室里被试打瞌睡的基线噪音，论文里可不一定告诉你。",
+      "url": "https://github.com/facebookresearch/universal-brain"
     },
     {
-      "title": "LibreOffice 下载量与捐款激增，欧洲开始警惕美国科技",
+      "title": "丹麦非营利社交网络两天完成两年用户目标",
       "source": "HackerNews",
-      "summary": "随着欧洲对\"美国技术主权\"的焦虑升温，LibreOffice 的下载量和捐款双双暴涨。这不是一次单纯的开源胜利，而是地缘政治直接改写软件采购决策的活样本——\"数字主权\"从口号变成了真金白银的迁移预算。",
-      "commentary": "欧洲人民终于发现，把办公文档的命运交给一家美国公司，和把粮仓钥匙交给邻居差不多——开源软件的黄金时代，往往由别人的地缘焦虑买单。",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+      "summary": "一个丹麦非营利组织做的 Facebook 替代品，原定两年完成的用户增长目标，上线两天就干完了。核心卖点很朴素：不卖数据、不搞算法推荐、非营利治理。这事的信号意义大于产品本身——用户对\"平台资本主义社交\"的忍耐正在触底，去中心化/非营利社交从理想主义小圈子开始往主流渗透。",
+      "commentary": "每次 Facebook 出丑闻，就有一批\"Facebook 杀手\"冒出来，然后死得比 Facebook 的隐私政策更新还快。这次的区别是：人家不融资、不上市、不卖广告，压根没打算靠你发财——反而可能是它活得最久的原因。不过两天达标别急着吹，留存率三个月后再看，社交网络的坟场上插满了\"上线即巅峰\"的墓碑。",
+      "url": "https://maccus.fr/en/theta-danish-social-network/"
     },
     {
-      "quote": "架构的尽头是权重，安全的尽头是补丁，而搞钱的尽头——是别人开始害怕的时候，你手里正好有替代品。"
+      "quote": "技术圈最大的幻觉，就是以为\"开源\"等于\"安全\"、\"非营利\"等于\"可信\"、\"去中心化\"等于\"不会被干掉\"——这三件事都需要有人持续干活，而干活的人是要吃饭的。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50829167",
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "id": "hn:50833569",
+      "title": "Run iOS 27 as an App on Android",
       "summary": "",
-      "url": "https://olo-desktop.com/",
+      "url": "https://github.com/tiann/iDroid",
       "source": "Hacker News",
-      "score": 234,
-      "comments": 137
+      "score": 372,
+      "comments": 133
+    },
+    {
+      "id": "hn:50807851",
+      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "summary": "",
+      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "source": "Hacker News",
+      "score": 226,
+      "comments": 76
+    },
+    {
+      "id": "hn:50836606",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "summary": "",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "source": "Hacker News",
+      "score": 311,
+      "comments": 151
+    },
+    {
+      "id": "hn:50836021",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "summary": "",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Hacker News",
+      "score": 493,
+      "comments": 298
     },
     {
       "id": "hn:50826306",
@@ -45,68 +72,17 @@
       "summary": "",
       "url": "https://soghoian.net/blog/internet-needs-new-locks/",
       "source": "Hacker News",
-      "score": 772,
-      "comments": 284
+      "score": 1186,
+      "comments": 467
     },
     {
-      "id": "hn:50828982",
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "id": "hn:50832741",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
       "summary": "",
-      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "url": "https://github.com/facebookresearch/universal-brain",
       "source": "Hacker News",
-      "score": 385,
-      "comments": 203
-    },
-    {
-      "id": "hn:50823377",
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "summary": "",
-      "url": "https://weightspacelabs.ai/theta/",
-      "source": "Hacker News",
-      "score": 488,
-      "comments": 165
-    },
-    {
-      "id": "hn:50826766",
-      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
-      "summary": "",
-      "url": "https://twitter.com/i/trending/2130681329087906197",
-      "source": "Hacker News",
-      "score": 681,
-      "comments": 368
-    },
-    {
-      "id": "hn:50827884",
-      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
-      "summary": "",
-      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
-      "source": "Hacker News",
-      "score": 416,
-      "comments": 148
-    },
-    {
-      "id": "hn:50820868",
-      "title": "Ask HN: What are the best resources/examples for writing well?",
-      "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers.<p>Search is no longer useful, assuming it hasn&#x27;t been replaced with AI",
-      "url": "https://news.ycombinator.com/item?id=50820868",
-      "source": "Hacker News",
-      "score": 269,
-      "comments": 188
-    },
-    {
-      "id": "lob:3z3qdb",
-      "title": "Zig, C, Rust and Go: Which One for Which Job",
-      "summary": "",
-      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job/",
-      "source": "Lobste.rs",
-      "score": 52,
-      "comments": 29,
-      "tags": [
-        "c",
-        "go",
-        "rust",
-        "zig"
-      ]
+      "score": 272,
+      "comments": 161
     },
     {
       "id": "lob:l9iu1f",
@@ -114,61 +90,110 @@
       "summary": "<p>With all the recent breaches and lots more to come, what are you all doing for your personal security?</p>\n",
       "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
       "source": "Lobste.rs",
-      "score": 35,
-      "comments": 50,
+      "score": 43,
+      "comments": 69,
       "tags": [
         "ask",
         "security"
       ]
     },
     {
-      "id": "lob:xtgdzi",
-      "title": "Making rustc faster with TPDE",
+      "id": "hn:50817238",
+      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
       "summary": "",
-      "url": "https://technop.org/blog/tpde/",
+      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+      "source": "Hacker News",
+      "score": 149,
+      "comments": 63
+    },
+    {
+      "id": "lob:caqnj4",
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "summary": "",
+      "url": "https://neovim.io/news/release-0.13/",
       "source": "Lobste.rs",
-      "score": 58,
-      "comments": 28,
+      "score": 57,
+      "comments": 25,
       "tags": [
-        "performance",
-        "rust"
+        "editors"
       ]
     },
     {
-      "id": "hn:50826406",
-      "title": "Proofs for Free",
+      "id": "lob:rdrc21",
+      "title": "Proofs for free",
       "summary": "",
       "url": "https://elm-lang.org/news/proofs-for-free",
-      "source": "Hacker News",
-      "score": 175,
-      "comments": 49
+      "source": "Lobste.rs",
+      "score": 73,
+      "comments": 30,
+      "tags": [
+        "programming"
+      ]
     },
     {
-      "id": "hn:50827147",
-      "title": "GPUI Has Its Own Repository",
+      "id": "hn:50835942",
+      "title": "Apple tests locking iPhone apps over missed device payments",
       "summary": "",
-      "url": "https://zed.dev/blog/gpui-own-repository",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
       "source": "Hacker News",
-      "score": 155,
-      "comments": 37
+      "score": 112,
+      "comments": 69
     },
     {
-      "id": "hn:50831338",
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "summary": "",
-      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "source": "Hacker News",
-      "score": 69,
-      "comments": 36
+      "id": "rss:56b28126c7",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "Tech RSS",
+      "score": 0
     },
     {
-      "id": "hn:50828804",
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "id": "hn:50835779",
+      "title": "Stolen ebike recovery, the FLIT way",
       "summary": "",
-      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
       "source": "Hacker News",
-      "score": 103,
-      "comments": 39
+      "score": 92,
+      "comments": 57
+    },
+    {
+      "id": "lob:vsm96n",
+      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+      "summary": "",
+      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+      "source": "Lobste.rs",
+      "score": 24,
+      "comments": 10,
+      "tags": [
+        "netbsd",
+        "retrocomputing"
+      ]
+    },
+    {
+      "id": "arxiv:2612.15491v1",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b",
+      "url": "https://arxiv.org/abs/2612.15491v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.15491v1"
+    },
+    {
+      "id": "arxiv:2612.15445v1",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi",
+      "url": "https://arxiv.org/abs/2612.15445v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.15445v1"
     },
     {
       "id": "rss:9028dd29e3",
@@ -179,58 +204,31 @@
       "score": 0
     },
     {
-      "id": "lob:caqnj4",
-      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "id": "hn:50837516",
+      "title": "Qwen-SVG",
       "summary": "",
-      "url": "https://neovim.io/news/release-0.13/",
-      "source": "Lobste.rs",
-      "score": 35,
-      "comments": 3,
-      "tags": [
-        "editors"
-      ]
-    },
-    {
-      "id": "lob:vsm96n",
-      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-      "summary": "",
-      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
-      "source": "Lobste.rs",
-      "score": 22,
-      "comments": 10,
-      "tags": [
-        "netbsd",
-        "retrocomputing"
-      ]
-    },
-    {
-      "id": "lob:dqqbh4",
-      "title": "NemesIIS: The Path to RCE in Microsoft IIS",
-      "summary": "",
-      "url": "https://www.slcyber.io/research/nemesiis-writeup",
-      "source": "Lobste.rs",
-      "score": 16,
-      "comments": 6,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "hn:50829443",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "summary": "",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
       "source": "Hacker News",
-      "score": 53,
-      "comments": 34
+      "score": 93,
+      "comments": 19
     },
     {
-      "id": "rss:5cdebca9a5",
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday.\n\nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Deb",
-      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "hn:50835309",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "summary": "",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source": "Hacker News",
+      "score": 89,
+      "comments": 30
+    },
+    {
+      "id": "hn:50835970",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "summary": "",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "source": "Hacker News",
+      "score": 40,
+      "comments": 11
     }
   ],
   "ai_curated": true
