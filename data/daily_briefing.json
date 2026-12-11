@@ -1,110 +1,119 @@
 {
-  "date": "2026-12-10",
-  "update_time": "2026-12-10 13:49:57",
+  "date": "2026-12-11",
+  "update_time": "2026-12-11 05:29:02",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-10\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 互联网需要新锁，但别让 NSA 来配钥匙 (来源: HackerNews)\n- **核心干货**：一篇关于加密标准制定权之争的檄文，直指当前互联网信任根基的脆弱性——从 TLS 到后量子密码迁移，谁掌握了\"锁\"的设计权，谁就掌握了未来十年的数据命脉。作者的核心论点是：NSA 深度参与标准制定历史劣迹斑斑（参考 Dual_EC_DRBG 后门事件），后量子时代的密码标准化不能再走老路。\n- **毒舌/硬核点评**：让 NSA 帮你设计加密锁，约等于让狐狸帮你设计鸡舍门禁——它确实懂锁，但它更懂怎么留后门。1186 分的 HN 热度说明大家都不傻，问题是：不用 NSA，你打算用谁？学术界那帮人连个像样的开源实现都维护不利索。\n- **🔗 传送门**：[点击直达原链接](https://soghoian.net/blog/internet-needs-new-locks/)\n\n---\n\n### 2. 📌 Meta 发布\"通用大脑模型\"：一个编码器通吃五类脑机设备 (来源: GitHub / facebookresearch)\n- **核心干货**：Meta 开源了 Universal Brain Model，用单一编码器架构统一处理五种不同脑机接口设备的信号，训练数据高达 11.3 万小时。这意味着脑机接口领域长期存在的\"一设备一模型\"碎片化困局有了通用解法的雏形——跨设备、跨模态的信号表征对齐，是走向通用脑解码器的关键一步。\n- **毒舌/硬核点评**：Meta 在元宇宙上烧了几百亿没烧出个所以然，转头在脑机接口上倒搞出了点真东西。一个编码器通吃五类设备，听着像万能充，实际是脑信号界的\"统一场论\"雏形。不过友情提示：11.3 万小时的数据里，有多少是真正有价值的神经信号、有多少是实验室里被试打瞌睡的基线噪音，论文里可不一定告诉你。\n- **🔗 传送门**：[点击直达原链接](https://github.com/facebookresearch/universal-brain)\n\n---\n\n### 3. 📌 丹麦非营利社交网络两天完成两年用户目标 (来源: HackerNews)\n- **核心干货**：一个丹麦非营利组织做的 Facebook 替代品，原定两年完成的用户增长目标，上线两天就干完了。核心卖点很朴素：不卖数据、不搞算法推荐、非营利治理。这事的信号意义大于产品本身——用户对\"平台资本主义社交\"的忍耐正在触底，去中心化/非营利社交从理想主义小圈子开始往主流渗透。\n- **毒舌/硬核点评**：每次 Facebook 出丑闻，就有一批\"Facebook 杀手\"冒出来，然后死得比 Facebook 的隐私政策更新还快。这次的区别是：人家不融资、不上市、不卖广告，压根没打算靠你发财——反而可能是它活得最久的原因。不过两天达标别急着吹，留存率三个月后再看，社交网络的坟场上插满了\"上线即巅峰\"的墓碑。\n- **🔗 传送门**：[点击直达原链接](https://maccus.fr/en/theta-danish-social-network/)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术圈最大的幻觉，就是以为\"开源\"等于\"安全\"、\"非营利\"等于\"可信\"、\"去中心化\"等于\"不会被干掉\"——这三件事都需要有人持续干活，而干活的人是要吃饭的。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-11\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 GitLab 向所有实例推送\"提示注入\" (来源: HackerNews)\n- **核心干货**：GitLab 被曝在一次全局推送中向每个实例注入了 prompt injection 载荷。无论这是供应链攻击、内部失误还是\"特性\"，其本质都是：一个自托管 CI/CD 平台的全局分发通道，能把任意指令送到数以万计的企业内网，而受害者甚至不知道自己被\"注\"了。\n- **毒舌/硬核点评**：Prompt injection 从\"聊天框里骗 AI 说胡话\"进化到\"从代码托管平台批量投毒\"，攻防两端的想象力终于对齐了。自托管用户此刻正在疯狂翻 git log，而 GitLab 的公关部正在写\"我们高度重视安全\"。\n- **🔗 传送门**：[点击直达原链接](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)\n\n---\n\n### 2. 📌 美国政府和前沿 AI 实验室密谋\"快速消灭\"开放权重模型 (来源: HackerNews)\n- **核心干货**：爆料称美政府与头部 AI 实验室正在协调政策路径，试图以安全为名迅速收紧甚至封杀 open-weight 模型的分发。这不是技术争论，而是把\"闭源垄断\"包装成\"国家安全\"的立法闪电战——一旦落地，开源生态的护城河将被行政命令填平。\n- **毒舌/硬核点评**：所谓\"前沿实验室\"，翻译过来就是\"害怕被 Llama 们抄了后路的那几家\"。安全是旗帜，护城河是里子。开源社区这次要是再只会在 HN 上点赞，下一次下载权重就得翻墙加实名了。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/franzbruckhoff/status/2130839147124519241)\n\n---\n\n### 3. 📌 预训练数据才是模型\"跑偏\"的元凶 (来源: Anthropic Alignment / HackerNews)\n- **核心干货**：Anthropic 的对齐研究指出，预训练语料的构成对模型最终是否 misaligned 有显著因果影响——换句话说，后训练阶段的 RLHF 补丁可能只是在给一个从出生就歪掉的模型做整形。这意味着对齐工作的主战场要从\"教模型做好人\"前移到\"喂什么数据\"。\n- **毒舌/硬核点评**：行业花三年研究怎么用奖励模型给 AI 上思想品德课，结果发现病根在幼儿园食谱。对齐工程师们，你们的价值可能要重新评估了——或者至少，先去看看数据清洗 pipeline 的 PR。\n- **🔗 传送门**：[点击直达原链接](https://alignment.anthropic.com/2026/pretraining-misalignment/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"开源不是免费的午餐，是别人正在想办法把你的午餐收走——趁还能吃，多 fork 几份。\"",
   "briefing_items": [
     {
-      "title": "互联网需要新锁，但别让 NSA 来配钥匙",
+      "title": "GitLab 向所有实例推送\"提示注入\"",
       "source": "HackerNews",
-      "summary": "一篇关于加密标准制定权之争的檄文，直指当前互联网信任根基的脆弱性——从 TLS 到后量子密码迁移，谁掌握了\"锁\"的设计权，谁就掌握了未来十年的数据命脉。作者的核心论点是：NSA 深度参与标准制定历史劣迹斑斑（参考 Dual_EC_DRBG 后门事件），后量子时代的密码标准化不能再走老路。",
-      "commentary": "让 NSA 帮你设计加密锁，约等于让狐狸帮你设计鸡舍门禁——它确实懂锁，但它更懂怎么留后门。1186 分的 HN 热度说明大家都不傻，问题是：不用 NSA，你打算用谁？学术界那帮人连个像样的开源实现都维护不利索。",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+      "summary": "GitLab 被曝在一次全局推送中向每个实例注入了 prompt injection 载荷。无论这是供应链攻击、内部失误还是\"特性\"，其本质都是：一个自托管 CI/CD 平台的全局分发通道，能把任意指令送到数以万计的企业内网，而受害者甚至不知道自己被\"注\"了。",
+      "commentary": "Prompt injection 从\"聊天框里骗 AI 说胡话\"进化到\"从代码托管平台批量投毒\"，攻防两端的想象力终于对齐了。自托管用户此刻正在疯狂翻 git log，而 GitLab 的公关部正在写\"我们高度重视安全\"。",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
-      "title": "Meta 发布\"通用大脑模型\"：一个编码器通吃五类脑机设备",
-      "source": "GitHub / facebookresearch",
-      "summary": "Meta 开源了 Universal Brain Model，用单一编码器架构统一处理五种不同脑机接口设备的信号，训练数据高达 11.3 万小时。这意味着脑机接口领域长期存在的\"一设备一模型\"碎片化困局有了通用解法的雏形——跨设备、跨模态的信号表征对齐，是走向通用脑解码器的关键一步。",
-      "commentary": "Meta 在元宇宙上烧了几百亿没烧出个所以然，转头在脑机接口上倒搞出了点真东西。一个编码器通吃五类设备，听着像万能充，实际是脑信号界的\"统一场论\"雏形。不过友情提示：11.3 万小时的数据里，有多少是真正有价值的神经信号、有多少是实验室里被试打瞌睡的基线噪音，论文里可不一定告诉你。",
-      "url": "https://github.com/facebookresearch/universal-brain"
-    },
-    {
-      "title": "丹麦非营利社交网络两天完成两年用户目标",
+      "title": "美国政府和前沿 AI 实验室密谋\"快速消灭\"开放权重模型",
       "source": "HackerNews",
-      "summary": "一个丹麦非营利组织做的 Facebook 替代品，原定两年完成的用户增长目标，上线两天就干完了。核心卖点很朴素：不卖数据、不搞算法推荐、非营利治理。这事的信号意义大于产品本身——用户对\"平台资本主义社交\"的忍耐正在触底，去中心化/非营利社交从理想主义小圈子开始往主流渗透。",
-      "commentary": "每次 Facebook 出丑闻，就有一批\"Facebook 杀手\"冒出来，然后死得比 Facebook 的隐私政策更新还快。这次的区别是：人家不融资、不上市、不卖广告，压根没打算靠你发财——反而可能是它活得最久的原因。不过两天达标别急着吹，留存率三个月后再看，社交网络的坟场上插满了\"上线即巅峰\"的墓碑。",
-      "url": "https://maccus.fr/en/theta-danish-social-network/"
+      "summary": "爆料称美政府与头部 AI 实验室正在协调政策路径，试图以安全为名迅速收紧甚至封杀 open-weight 模型的分发。这不是技术争论，而是把\"闭源垄断\"包装成\"国家安全\"的立法闪电战——一旦落地，开源生态的护城河将被行政命令填平。",
+      "commentary": "所谓\"前沿实验室\"，翻译过来就是\"害怕被 Llama 们抄了后路的那几家\"。安全是旗帜，护城河是里子。开源社区这次要是再只会在 HN 上点赞，下一次下载权重就得翻墙加实名了。",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
     },
     {
-      "quote": "技术圈最大的幻觉，就是以为\"开源\"等于\"安全\"、\"非营利\"等于\"可信\"、\"去中心化\"等于\"不会被干掉\"——这三件事都需要有人持续干活，而干活的人是要吃饭的。"
+      "title": "预训练数据才是模型\"跑偏\"的元凶",
+      "source": "Anthropic Alignment / HackerNews",
+      "summary": "Anthropic 的对齐研究指出，预训练语料的构成对模型最终是否 misaligned 有显著因果影响——换句话说，后训练阶段的 RLHF 补丁可能只是在给一个从出生就歪掉的模型做整形。这意味着对齐工作的主战场要从\"教模型做好人\"前移到\"喂什么数据\"。",
+      "commentary": "行业花三年研究怎么用奖励模型给 AI 上思想品德课，结果发现病根在幼儿园食谱。对齐工程师们，你们的价值可能要重新评估了——或者至少，先去看看数据清洗 pipeline 的 PR。",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "quote": "\"开源不是免费的午餐，是别人正在想办法把你的午餐收走——趁还能吃，多 fork 几份。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50833569",
-      "title": "Run iOS 27 as an App on Android",
+      "id": "hn:50823234",
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
       "summary": "",
-      "url": "https://github.com/tiann/iDroid",
+      "url": "https://thanosapollo.org/posts/romacs-intro/",
       "source": "Hacker News",
-      "score": 372,
-      "comments": 133
+      "score": 175,
+      "comments": 87
     },
     {
-      "id": "hn:50807851",
-      "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+      "id": "hn:50843712",
+      "title": "GitLab pushes a prompt injection to every instance",
       "summary": "",
-      "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "Hacker News",
-      "score": 226,
-      "comments": 76
+      "score": 523,
+      "comments": 293
     },
     {
-      "id": "hn:50836606",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "id": "hn:50847856",
+      "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
       "summary": "",
-      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News",
-      "score": 311,
-      "comments": 151
+      "score": 283,
+      "comments": 124
     },
     {
-      "id": "hn:50836021",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "id": "hn:50843521",
+      "title": "Attention really is all you need",
+      "summary": "",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "source": "Hacker News",
+      "score": 451,
+      "comments": 164
+    },
+    {
+      "id": "hn:50844197",
+      "title": "Bring back netbooks please",
+      "summary": "",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "source": "Hacker News",
+      "score": 287,
+      "comments": 307
+    },
+    {
+      "id": "hn:50842081",
+      "title": "Evangelion UI",
+      "summary": "",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "source": "Hacker News",
+      "score": 468,
+      "comments": 106
+    },
+    {
+      "id": "hn:50841026",
+      "title": "Gemini Transcribe 1",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Hacker News",
+      "score": 466,
+      "comments": 255
+    },
+    {
+      "id": "hn:50843876",
+      "title": "Visualizing code helps a lot",
+      "summary": "",
+      "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+      "source": "Hacker News",
+      "score": 195,
+      "comments": 80
+    },
+    {
+      "id": "lob:ezlwzo",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
       "summary": "",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "source": "Hacker News",
-      "score": 493,
-      "comments": 298
-    },
-    {
-      "id": "hn:50826306",
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "summary": "",
-      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
-      "source": "Hacker News",
-      "score": 1186,
-      "comments": 467
-    },
-    {
-      "id": "hn:50832741",
-      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
-      "summary": "",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "source": "Hacker News",
-      "score": 272,
-      "comments": 161
-    },
-    {
-      "id": "lob:l9iu1f",
-      "title": "What is your personal infosec setup?",
-      "summary": "<p>With all the recent breaches and lots more to come, what are you all doing for your personal security?</p>\n",
-      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
       "source": "Lobste.rs",
-      "score": 43,
-      "comments": 69,
+      "score": 70,
+      "comments": 18,
       "tags": [
-        "ask",
-        "security"
+        "law",
+        "networking"
       ]
-    },
-    {
-      "id": "hn:50817238",
-      "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
-      "summary": "",
-      "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
-      "source": "Hacker News",
-      "score": 149,
-      "comments": 63
     },
     {
       "id": "lob:caqnj4",
@@ -112,32 +121,96 @@
       "summary": "",
       "url": "https://neovim.io/news/release-0.13/",
       "source": "Lobste.rs",
-      "score": 57,
-      "comments": 25,
+      "score": 73,
+      "comments": 41,
       "tags": [
         "editors"
       ]
     },
     {
-      "id": "lob:rdrc21",
-      "title": "Proofs for free",
+      "id": "lob:dybvkn",
+      "title": "libexpat and Sorona.xyz are not on the same team",
       "summary": "",
-      "url": "https://elm-lang.org/news/proofs-for-free",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
       "source": "Lobste.rs",
-      "score": 73,
-      "comments": 30,
+      "score": 61,
+      "comments": 10,
       "tags": [
-        "programming"
+        "security"
       ]
     },
     {
-      "id": "hn:50835942",
-      "title": "Apple tests locking iPhone apps over missed device payments",
+      "id": "hn:50843120",
+      "title": "Grafana introduces open-weight models for Observability",
       "summary": "",
-      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
       "source": "Hacker News",
-      "score": 112,
-      "comments": 69
+      "score": 217,
+      "comments": 13
+    },
+    {
+      "id": "lob:ovxbaa",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "summary": "",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "source": "Lobste.rs",
+      "score": 39,
+      "comments": 8,
+      "tags": [
+        "python",
+        "security"
+      ]
+    },
+    {
+      "id": "lob:bgxpyc",
+      "title": "The x86-64 levels do not match the hardware",
+      "summary": "",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
+      "source": "Lobste.rs",
+      "score": 42,
+      "comments": 7,
+      "tags": [
+        "assembly"
+      ]
+    },
+    {
+      "id": "hn:50846306",
+      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
+      "summary": "",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "source": "Hacker News",
+      "score": 116,
+      "comments": 45
+    },
+    {
+      "id": "hn:50847451",
+      "title": "Pretraining data can play a large role in misalignment",
+      "summary": "",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "source": "Hacker News",
+      "score": 102,
+      "comments": 72
+    },
+    {
+      "id": "arxiv:2612.17319v1",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such",
+      "url": "https://arxiv.org/abs/2612.17319v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.17319v1"
+    },
+    {
+      "id": "rss:5032d2aef4",
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equ",
+      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "source": "Tech RSS",
+      "score": 0
     },
     {
       "id": "rss:56b28126c7",
@@ -148,87 +221,17 @@
       "score": 0
     },
     {
-      "id": "hn:50835779",
-      "title": "Stolen ebike recovery, the FLIT way",
+      "id": "lob:ojdbod",
+      "title": "This Month in Redox - November 2026",
       "summary": "",
-      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
-      "source": "Hacker News",
-      "score": 92,
-      "comments": 57
-    },
-    {
-      "id": "lob:vsm96n",
-      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
-      "summary": "",
-      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+      "url": "https://www.redox-os.org/news/this-month-261130/",
       "source": "Lobste.rs",
-      "score": 24,
-      "comments": 10,
+      "score": 26,
+      "comments": 13,
       "tags": [
-        "netbsd",
-        "retrocomputing"
+        "osdev",
+        "rust"
       ]
-    },
-    {
-      "id": "arxiv:2612.15491v1",
-      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a b",
-      "url": "https://arxiv.org/abs/2612.15491v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.15491v1"
-    },
-    {
-      "id": "arxiv:2612.15445v1",
-      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
-      "summary": "Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermedi",
-      "url": "https://arxiv.org/abs/2612.15445v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.15445v1"
-    },
-    {
-      "id": "rss:9028dd29e3",
-      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.\n\nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Micr",
-      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "hn:50837516",
-      "title": "Qwen-SVG",
-      "summary": "",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "source": "Hacker News",
-      "score": 93,
-      "comments": 19
-    },
-    {
-      "id": "hn:50835309",
-      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
-      "summary": "",
-      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
-      "source": "Hacker News",
-      "score": 89,
-      "comments": 30
-    },
-    {
-      "id": "hn:50835970",
-      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
-      "summary": "",
-      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
-      "source": "Hacker News",
-      "score": 40,
-      "comments": 11
     }
   ],
   "ai_curated": true
