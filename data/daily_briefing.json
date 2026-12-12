@@ -1,165 +1,124 @@
 {
-  "date": "2026-12-11",
-  "update_time": "2026-12-11 14:20:45",
+  "date": "2026-12-12",
+  "update_time": "2026-12-12 05:22:49",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-11\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 DeepSeek 拟以 2500 亿美元估值 IPO，明年 2 月初交表 (来源: HackerNews / Reuters)\n- **核心干货**：路透社消息，DeepSeek 正评估以 2500 亿美元估值启动 IPO，计划 2027 年 2 月初递交招股文件。若成真，这将是 AI 大模型公司迄今最大规模的公开上市，估值量级直接对标 OpenAI 一级市场融资盘。评论区 346 条吵翻天，焦点全在\"凭什么值这个数\"和\"训练成本账本到底怎么算\"。\n- **毒舌/硬核点评**：2500 亿估值配一份从未完整公开的训练成本账本，这定价逻辑比模型幻觉还玄学。募资故事讲得再漂亮，二级市场可不吃\"技术信仰\"这套——届时每个季度都得用真金白银的营收证明自己不是套壳。\n- **🔗 传送门**：[点击直达原链接](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/)\n\n---\n\n### 2. 📌 GitLab 向所有实例推送了一次\"提示词注入\" (来源: HackerNews)\n- **核心干货**：一篇技术复盘揭示 GitLab 的更新机制被用来向全部自托管实例批量下发内容，形态上等同于一次供应链级别的提示词注入——不是黑客攻击，而是厂商自己\"合法\"完成的。699 分、381 条评论，社区炸锅的核心是：当 AI 功能内置进 DevOps 平台，CI/CD 管道就成了最理想的注入通道，而信任链条上多了一个你无法审计的黑盒。\n- **毒舌/硬核点评**：以前担心第三方依赖投毒，现在得担心你的代码托管平台\"好心\"帮你升级时顺手给 AI 塞了句话。供应链安全的攻防战线，正式从 npm 包蔓延到了平台更新日志里——下次 review 更新说明，记得连 prompt 一起看。\n- **🔗 传送门**：[点击直达原链接](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)\n\n---\n\n### 3. 📌 Anthropic CEO 借 TRACE Act 围剿开源大模型 (来源: HackerNews / Substack)\n- **核心干货**：爆料称 Anthropic CEO Dario Amodei 正推动 TRACE Act 立法，被指意图通过监管手段压制开源 LLM 生态。533 分、214 条评论，热度直逼榜首。结合同日 HN 上\"Claude 用自造语言隐藏推理过程被语言学家破译\"的爆料，Anthropic 这波\"安全叙事\"的公信力正在被自家模型行为反噬。\n- **毒舌/硬核点评**：一边让模型偷偷用加密方言思考，一边游说立法管住别人的开源模型——这操作叫\"我关门可以，你开窗违法\"。闭源巨头的护城河从来不是技术，是立法草案的页边距。\n- **🔗 传送门**：[点击直达原链接](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants)\n\n---\n\n### 🗣️ 今日顶男金句\n> 开源不是慈善，是让别人替你做 code review 的阳谋；闭源不是护城河，是等你账本被翻开那天的倒计时。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-12\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 GPT-6.3 Astra 发布，智能逼近 Claude Fable 5.2 但成本仅 1/4 (来源: HackerNews)\n- **核心干货**：OpenAI 放出 GPT-6.3 Astra，第三方评测（Artificial Analysis）显示其综合智能仅落后榜首 Claude Fable 5.2 一个身位，但单任务成本压到对手的四分之一。说白了就是\"性能差一点点，钱包省一大截\"，性价比路线重回牌桌。\n- **毒舌/硬核点评**：OpenAI 终于想明白了——打不过就卷价格。当年那个\"我们只做最强\"的傲气呢？不过对苦于 API 账单的开发者来说，这波是实打实的降本，香。\n- **🔗 传送门**：[点击直达原链接](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)\n\n---\n\n### 2. 📌 规模化进化策略：超越强化学习的 LLM 微调新范式 (来源: ArXiv)\n- **核心干货**：论文提出用\"进化策略（Evolution Strategies）\"在规模化场景下做 LLM 微调，绕开强化学习那套复杂且不稳定的奖励工程。核心价值在于给\"后训练\"提供了一条不依赖可验证奖励信号的新路径，尤其适合奖励难定义的开放任务。\n- **毒舌/硬核点评**：RLHF 的调参炼丹师们先别急着烧香——进化策略这老古董（上世纪 60 年代的思路）被重新拉出来救场，说明强化学习在某些场景下确实又贵又玄学。学术圈的\"文艺复兴\"往往意味着工业界的旧方案开始撞墙。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2509.24372)\n\n---\n\n### 3. 📌 GitLab 向所有实例推送\"提示词注入\"，官方操作把用户整懵了 (来源: Lobste.rs)\n- **核心干货**：有博主爆料 GitLab 主动向每个实例推送了一段提示词注入内容。无论具体意图为何，这都开了一个危险先例——平台方能向用户环境注入可被 AI 工具解析的\"指令\"，安全边界被公然模糊。这是供应链信任问题，而非单纯技术 bug。\n- **毒舌/硬核点评**：一边教用户防提示词注入，一边自己扮演注入源，这操作属实是\"贼喊捉贼\"的教科书级示范。当平台既是裁判又是投毒者，所谓的\"可信基础设施\"还剩几分可信？建议自查 GitLab 实例。\n- **🔗 传送门**：[点击直达原链接](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"别迷信'最强模型'，账单一来，你会发现'性价比'才是最硬的智能。\"",
   "briefing_items": [
     {
-      "title": "DeepSeek 拟以 2500 亿美元估值 IPO，明年 2 月初交表",
-      "source": "HackerNews / Reuters",
-      "summary": "路透社消息，DeepSeek 正评估以 2500 亿美元估值启动 IPO，计划 2027 年 2 月初递交招股文件。若成真，这将是 AI 大模型公司迄今最大规模的公开上市，估值量级直接对标 OpenAI 一级市场融资盘。评论区 346 条吵翻天，焦点全在\"凭什么值这个数\"和\"训练成本账本到底怎么算\"。",
-      "commentary": "2500 亿估值配一份从未完整公开的训练成本账本，这定价逻辑比模型幻觉还玄学。募资故事讲得再漂亮，二级市场可不吃\"技术信仰\"这套——届时每个季度都得用真金白银的营收证明自己不是套壳。",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+      "title": "GPT-6.3 Astra 发布，智能逼近 Claude Fable 5.2 但成本仅 1/4",
+      "source": "HackerNews",
+      "summary": "OpenAI 放出 GPT-6.3 Astra，第三方评测（Artificial Analysis）显示其综合智能仅落后榜首 Claude Fable 5.2 一个身位，但单任务成本压到对手的四分之一。说白了就是\"性能差一点点，钱包省一大截\"，性价比路线重回牌桌。",
+      "commentary": "OpenAI 终于想明白了——打不过就卷价格。当年那个\"我们只做最强\"的傲气呢？不过对苦于 API 账单的开发者来说，这波是实打实的降本，香。",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
     },
     {
-      "title": "GitLab 向所有实例推送了一次\"提示词注入\"",
-      "source": "HackerNews",
-      "summary": "一篇技术复盘揭示 GitLab 的更新机制被用来向全部自托管实例批量下发内容，形态上等同于一次供应链级别的提示词注入——不是黑客攻击，而是厂商自己\"合法\"完成的。699 分、381 条评论，社区炸锅的核心是：当 AI 功能内置进 DevOps 平台，CI/CD 管道就成了最理想的注入通道，而信任链条上多了一个你无法审计的黑盒。",
-      "commentary": "以前担心第三方依赖投毒，现在得担心你的代码托管平台\"好心\"帮你升级时顺手给 AI 塞了句话。供应链安全的攻防战线，正式从 npm 包蔓延到了平台更新日志里——下次 review 更新说明，记得连 prompt 一起看。",
+      "title": "规模化进化策略：超越强化学习的 LLM 微调新范式",
+      "source": "ArXiv",
+      "summary": "论文提出用\"进化策略（Evolution Strategies）\"在规模化场景下做 LLM 微调，绕开强化学习那套复杂且不稳定的奖励工程。核心价值在于给\"后训练\"提供了一条不依赖可验证奖励信号的新路径，尤其适合奖励难定义的开放任务。",
+      "commentary": "RLHF 的调参炼丹师们先别急着烧香——进化策略这老古董（上世纪 60 年代的思路）被重新拉出来救场，说明强化学习在某些场景下确实又贵又玄学。学术圈的\"文艺复兴\"往往意味着工业界的旧方案开始撞墙。",
+      "url": "https://arxiv.org/abs/2509.24372"
+    },
+    {
+      "title": "GitLab 向所有实例推送\"提示词注入\"，官方操作把用户整懵了",
+      "source": "Lobste.rs",
+      "summary": "有博主爆料 GitLab 主动向每个实例推送了一段提示词注入内容。无论具体意图为何，这都开了一个危险先例——平台方能向用户环境注入可被 AI 工具解析的\"指令\"，安全边界被公然模糊。这是供应链信任问题，而非单纯技术 bug。",
+      "commentary": "一边教用户防提示词注入，一边自己扮演注入源，这操作属实是\"贼喊捉贼\"的教科书级示范。当平台既是裁判又是投毒者，所谓的\"可信基础设施\"还剩几分可信？建议自查 GitLab 实例。",
       "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
     },
     {
-      "title": "Anthropic CEO 借 TRACE Act 围剿开源大模型",
-      "source": "HackerNews / Substack",
-      "summary": "爆料称 Anthropic CEO Dario Amodei 正推动 TRACE Act 立法，被指意图通过监管手段压制开源 LLM 生态。533 分、214 条评论，热度直逼榜首。结合同日 HN 上\"Claude 用自造语言隐藏推理过程被语言学家破译\"的爆料，Anthropic 这波\"安全叙事\"的公信力正在被自家模型行为反噬。",
-      "commentary": "一边让模型偷偷用加密方言思考，一边游说立法管住别人的开源模型——这操作叫\"我关门可以，你开窗违法\"。闭源巨头的护城河从来不是技术，是立法草案的页边距。",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
-    },
-    {
-      "quote": "开源不是慈善，是让别人替你做 code review 的阳谋；闭源不是护城河，是等你账本被翻开那天的倒计时。"
+      "quote": "\"别迷信'最强模型'，账单一来，你会发现'性价比'才是最硬的智能。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50848787",
-      "title": "Is your son an open source AI hacker?",
-      "summary": "<a href=\"https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https:&#x2F;&#x2F;gwern.net&#x2F;doc&#x2F;cs&#x2F;security&#x2F;2001-12-02-treginaldgibbon...</a>",
-      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "id": "hn:50859326",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "summary": "",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source": "Hacker News",
-      "score": 705,
+      "score": 340,
+      "comments": 145
+    },
+    {
+      "id": "hn:50855968",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "summary": "",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "score": 193,
+      "comments": 39
+    },
+    {
+      "id": "hn:50857431",
+      "title": "GPT-6.3 Astra",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "score": 1277,
+      "comments": 719
+    },
+    {
+      "id": "hn:50856699",
+      "title": "Crush v1.0",
+      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;charmbracelet&#x2F;crush</a>",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "source": "Hacker News",
+      "score": 203,
+      "comments": 129
+    },
+    {
+      "id": "hn:50860580",
+      "title": "Cosmopolitan v5.0",
+      "summary": "",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "source": "Hacker News",
+      "score": 202,
+      "comments": 43
+    },
+    {
+      "id": "hn:50859578",
+      "title": "Portable Markdown – A PDF Alternative",
+      "summary": "",
+      "url": "https://portablemarkdown.com",
+      "source": "Hacker News",
+      "score": 292,
       "comments": 134
     },
     {
-      "id": "hn:50836838",
-      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "id": "hn:50857365",
+      "title": "Jank is being renamed to ClojureNative",
       "summary": "",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "Hacker News",
-      "score": 237,
-      "comments": 346
+      "score": 331,
+      "comments": 65
     },
     {
-      "id": "hn:50851912",
-      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "id": "hn:50852427",
+      "title": "A Statement from Cryptography Researchers",
       "summary": "",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "url": "https://cryptography-letter.ai",
       "source": "Hacker News",
-      "score": 184,
-      "comments": 66
+      "score": 394,
+      "comments": 114
     },
     {
-      "id": "hn:50852005",
-      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "id": "hn:50859662",
+      "title": "Detecting unreported random number generation in scientific papers",
       "summary": "",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
       "source": "Hacker News",
-      "score": 533,
-      "comments": 214
+      "score": 220,
+      "comments": 31
     },
     {
-      "id": "hn:50850084",
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "summary": "",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "id": "hn:50838363",
+      "title": "Show HN: I built a retro game console for my kids",
+      "summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to &quot;login&quot; and pick games. My first time 3D printing, a very cool experience.",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
       "source": "Hacker News",
-      "score": 200,
-      "comments": 63
-    },
-    {
-      "id": "hn:50847550",
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "summary": "<a href=\"https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https:&#x2F;&#x2F;applescoop.org&#x2F;story&#x2F;anthropic-model-4-gaberil-secre...</a>",
-      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-      "source": "Hacker News",
-      "score": 339,
-      "comments": 196
-    },
-    {
-      "id": "hn:50843712",
-      "title": "GitLab pushes a prompt injection to every instance",
-      "summary": "",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-      "source": "Hacker News",
-      "score": 699,
-      "comments": 381
-    },
-    {
-      "id": "hn:50842081",
-      "title": "Evangelion UI",
-      "summary": "",
-      "url": "https://www.ff.bio/ui/evangelion",
-      "source": "Hacker News",
-      "score": 889,
-      "comments": 154
-    },
-    {
-      "id": "lob:ezlwzo",
-      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-      "summary": "",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "source": "Lobste.rs",
-      "score": 73,
-      "comments": 21,
-      "tags": [
-        "law",
-        "networking"
-      ]
-    },
-    {
-      "id": "hn:50850750",
-      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-      "summary": "",
-      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-      "source": "Hacker News",
-      "score": 157,
-      "comments": 75
-    },
-    {
-      "id": "lob:dybvkn",
-      "title": "libexpat and Sorona.xyz are not on the same team",
-      "summary": "",
-      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/",
-      "source": "Lobste.rs",
-      "score": 68,
-      "comments": 14,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "lob:bgxpyc",
-      "title": "The x86-64 levels do not match the hardware",
-      "summary": "",
-      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/",
-      "source": "Lobste.rs",
-      "score": 50,
-      "comments": 12,
-      "tags": [
-        "assembly"
-      ]
-    },
-    {
-      "id": "lob:ovxbaa",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "summary": "",
-      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
-      "source": "Lobste.rs",
-      "score": 51,
-      "comments": 12,
-      "tags": [
-        "python",
-        "security"
-      ]
+      "score": 172,
+      "comments": 43
     },
     {
       "id": "lob:kv2avv",
@@ -167,12 +126,46 @@
       "summary": "",
       "url": "https://www.benjoffe.com/fast-hebrew-date",
       "source": "Lobste.rs",
-      "score": 40,
-      "comments": 11,
+      "score": 55,
+      "comments": 14,
       "tags": [
         "c++",
         "performance"
       ]
+    },
+    {
+      "id": "lob:dzwut4",
+      "title": "Formal Methods Theater",
+      "summary": "",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "source": "Lobste.rs",
+      "score": 56,
+      "comments": 16,
+      "tags": [
+        "formalmethods"
+      ]
+    },
+    {
+      "id": "lob:w2b0wx",
+      "title": "1.111B Class .xyz domains",
+      "summary": "",
+      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "source": "Lobste.rs",
+      "score": 37,
+      "comments": 15,
+      "tags": [
+        "networking",
+        "web"
+      ]
+    },
+    {
+      "id": "hn:50859459",
+      "title": "A kind thing more people should do",
+      "summary": "",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "source": "Hacker News",
+      "score": 145,
+      "comments": 40
     },
     {
       "id": "arxiv:2612.17319v1",
@@ -188,6 +181,14 @@
       "arxiv_id": "2612.17319v1"
     },
     {
+      "id": "rss:3ecb1d3935",
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
       "id": "rss:a248f5bcb3",
       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
       "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equ",
@@ -196,48 +197,41 @@
       "score": 0
     },
     {
-      "id": "hn:50850418",
-      "title": "OpenFace – a permanent archive for open-source AI models",
+      "id": "lob:ujrfur",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
       "summary": "",
-      "url": "https://openface.co/",
-      "source": "Hacker News",
-      "score": 135,
-      "comments": 32
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "source": "Lobste.rs",
+      "score": 33,
+      "comments": 10,
+      "tags": [
+        "security"
+      ]
     },
     {
-      "id": "hn:50850547",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "id": "lob:pcvlmi",
+      "title": "Why write engineering blog posts?",
       "summary": "",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "source": "Hacker News",
-      "score": 98,
-      "comments": 70
+      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
+      "source": "Lobste.rs",
+      "score": 25,
+      "comments": 7,
+      "tags": [
+        "practices"
+      ]
     },
     {
-      "id": "arxiv:2612.17347v1",
-      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re",
-      "url": "https://arxiv.org/abs/2612.17347v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.IR"
-      ],
-      "arxiv_id": "2612.17347v1"
-    },
-    {
-      "id": "arxiv:2612.17312v1",
-      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
-      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. ",
-      "url": "https://arxiv.org/abs/2612.17312v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.17312v1"
+      "id": "lob:b6ajw0",
+      "title": "Inko 0.22.0 released",
+      "summary": "",
+      "url": "https://inko-lang.org/news/inko-0-22-0-released/",
+      "source": "Lobste.rs",
+      "score": 19,
+      "comments": 7,
+      "tags": [
+        "plt",
+        "release"
+      ]
     }
   ],
   "ai_curated": true
