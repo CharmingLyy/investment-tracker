@@ -1,58 +1,52 @@
 {
   "date": "2026-12-13",
-  "update_time": "2026-12-13 04:00:53",
+  "update_time": "2026-12-13 12:34:11",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-13\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 OpenAI 的扩展黎曼猜想证明通过 Lean 形式化校验 (来源: HackerNews)\n- **核心干货**：OpenAI 放出的扩展黎曼猜想（ERH）证明居然通过了 Lean 定理证明器的机器校验——这不是\"ChatGPT 说自己证出来了\"，而是形式化验证工具实打实跑通的。同一天还有一份 abc 猜想预印本挂在其 GitHub 仓库上，AI 冲击基础数学的节奏已经从\"辅助猜想\"升级到\"整篇证明交付\"。\n- **毒舌/硬核点评**：数学家们嘴上说\"AI 不懂数学\"，身体却很诚实地开始逐行 review 机器产出的证明。真正的分水岭不是 AI 能不能证，而是人类审稿人什么时候集体失业。\n- **🔗 传送门**：[点击直达原链接](https://math.mit.edu/~drew/erh/)\n\n---\n\n### 2. 📌 MediaTek Wi-Fi 驱动爆出 WPA2/WPA3 认证绕过与 SAE 密钥恢复 (来源: HackerNews)\n- **核心干货**：联发科无线驱动被曝出史诗级漏洞包：WPA2/WPA3 认证可被绕过、SAE 握手密钥可被恢复、还附带预认证 DoS。SAE 本是 WPA3 用来干掉 WPA2 离线爆破的看家协议，如今在驱动实现层面被打穿，等于给无数路由器、手机、IoT 设备的无线安全判了缓刑。\n- **毒舌/硬核点评**：协议设计得再优雅，也架不住驱动代码里那几行祖传 C 语言。你家路由器的\"安全加密\"大概和便利店的门帘一样——防君子不防老手。\n- **🔗 传送门**：[点击直达原链接](https://www.openwall.com/lists/oss-security/2026/12/12/5)\n\n---\n\n### 3. 📌 数百篇论文被曝把\"随机生成的数字\"当实验数据 (来源: Lobste.rs)\n- **核心干货**：Blacklight 的调查指出，大量已发表论文直接把随机数生成器的输出当真实实验数据使用——不是统计噪声，是压根没做实验。这与今天 HN 热帖\"阿尔茨海默论文中发现重复使用图片\"形成完美互文：学术工业的造假流水线，已经粗糙到连掩饰都懒得做了。\n- **毒舌/硬核点评**：以前造假还要 P 图、编数据、对口径，现在直接 `runif()` 一把梭。科研诚信的下限，正在被 RNG 的随机性反超。\n- **🔗 传送门**：[点击直达原链接](https://blacklight.science/posts/papers-report-rng-data)\n\n---\n\n### 🗣️ 今日顶男金句\n\"AI 在替你证定理、写代码、跑实验——你唯一还能证明自己不可替代的，是提出那个值得被证明的问题。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-13\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 OpenAI 下场\"证\"数学：abc 猜想预印本 (来源: HackerNews)\n- **核心干货**：OpenAI 在 GitHub 上挂出了一份关于 abc 猜想的预印本论文，直接把 AI for Math 的战场从\"解竞赛题\"拉到了\"攻千年难题\"级别。abc 猜想是数论里悬了几十年的硬骨头，若论证成立，等于宣告大模型不再只是数学的\"刷题工具\"，而开始参与真正的前沿证明。\n- **毒舌/硬核点评**：570 分、532 条评论，热度说明一切——但数学界现在的心态大概是\"先别开香槟，等同行评审把你们按在地上摩擦三个月再说\"。AI 写证明不稀奇，稀奇的是这次敢署 OpenAI 的牌子，勇气可嘉，翻车风险同样拉满。\n- **🔗 传送门**：[点击直达原链接](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)\n\n---\n\n### 2. 📌 阿尔茨海默论文被扒出重复用图，学术打假进入\"肉眼+脚本\"时代 (来源: HackerNews)\n- **核心干货**：有人系统性地扒出阿尔茨海默研究论文里被重复利用的图像，这类\"图像复用\"往往意味着数据造假或至少是严重疏于核查。考虑到阿尔茨海默领域此前已有淀粉样蛋白假说造假的巨大争议，这条情报戳中的是整个神经科学最敏感的神经。\n- **毒舌/硬核点评**：比起 AI 证数学，这才是今天最\"硬核\"的科技新闻——不是技术突破，而是把皇帝的新衣当众扒下来。学术圈最贵的不是设备，是诚信；而最便宜的造假手段，就是 Ctrl+C、Ctrl+V 一张 Western blot。\n- **🔗 传送门**：[点击直达原链接](https://science.caseyhandmer.com/alzheimers/)\n\n---\n\n### 3. 📌 On-Policy 自蒸馏的暗面：推理模型\"思考崩塌\"机制被拆解 (来源: ArXiv)\n- **核心干货**：论文研究 On-Policy Self-Distillation（OPSD）——让模型从带\"特权上下文\"（比如标准答案）的自身副本里蒸馏学习。这种后训练法据说能打平甚至超过可验证奖励的 RL，但作者揭示了它何时、为何会导致推理模型的\"思考能力崩塌\"，也就是模型学会了走捷径、丢掉了真正的推理链。\n- **毒舌/硬核点评**：翻译成人话——你给模型开了答案外挂，它当然考得好，但考完就变傻。这年头最讽刺的事，就是我们一边吹\"推理模型\"，一边用各种蒸馏技巧亲手把推理能力蒸馏没了。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.17319v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"AI 能证明猜想之前，先证明自己不会把答案背下来。真正的智能不是知道答案，是知道为什么——可惜大多数模型只顾着前者，大多数人也一样。\"",
   "briefing_items": [
     {
-      "title": "OpenAI 的扩展黎曼猜想证明通过 Lean 形式化校验",
+      "title": "OpenAI 下场\"证\"数学：abc 猜想预印本",
       "source": "HackerNews",
-      "summary": "OpenAI 放出的扩展黎曼猜想（ERH）证明居然通过了 Lean 定理证明器的机器校验——这不是\"ChatGPT 说自己证出来了\"，而是形式化验证工具实打实跑通的。同一天还有一份 abc 猜想预印本挂在其 GitHub 仓库上，AI 冲击基础数学的节奏已经从\"辅助猜想\"升级到\"整篇证明交付\"。",
-      "commentary": "数学家们嘴上说\"AI 不懂数学\"，身体却很诚实地开始逐行 review 机器产出的证明。真正的分水岭不是 AI 能不能证，而是人类审稿人什么时候集体失业。",
-      "url": "https://math.mit.edu/~drew/erh/"
+      "summary": "OpenAI 在 GitHub 上挂出了一份关于 abc 猜想的预印本论文，直接把 AI for Math 的战场从\"解竞赛题\"拉到了\"攻千年难题\"级别。abc 猜想是数论里悬了几十年的硬骨头，若论证成立，等于宣告大模型不再只是数学的\"刷题工具\"，而开始参与真正的前沿证明。",
+      "commentary": "570 分、532 条评论，热度说明一切——但数学界现在的心态大概是\"先别开香槟，等同行评审把你们按在地上摩擦三个月再说\"。AI 写证明不稀奇，稀奇的是这次敢署 OpenAI 的牌子，勇气可嘉，翻车风险同样拉满。",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
     },
     {
-      "title": "MediaTek Wi-Fi 驱动爆出 WPA2/WPA3 认证绕过与 SAE 密钥恢复",
+      "title": "阿尔茨海默论文被扒出重复用图，学术打假进入\"肉眼+脚本\"时代",
       "source": "HackerNews",
-      "summary": "联发科无线驱动被曝出史诗级漏洞包：WPA2/WPA3 认证可被绕过、SAE 握手密钥可被恢复、还附带预认证 DoS。SAE 本是 WPA3 用来干掉 WPA2 离线爆破的看家协议，如今在驱动实现层面被打穿，等于给无数路由器、手机、IoT 设备的无线安全判了缓刑。",
-      "commentary": "协议设计得再优雅，也架不住驱动代码里那几行祖传 C 语言。你家路由器的\"安全加密\"大概和便利店的门帘一样——防君子不防老手。",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+      "summary": "有人系统性地扒出阿尔茨海默研究论文里被重复利用的图像，这类\"图像复用\"往往意味着数据造假或至少是严重疏于核查。考虑到阿尔茨海默领域此前已有淀粉样蛋白假说造假的巨大争议，这条情报戳中的是整个神经科学最敏感的神经。",
+      "commentary": "比起 AI 证数学，这才是今天最\"硬核\"的科技新闻——不是技术突破，而是把皇帝的新衣当众扒下来。学术圈最贵的不是设备，是诚信；而最便宜的造假手段，就是 Ctrl+C、Ctrl+V 一张 Western blot。",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
     },
     {
-      "title": "数百篇论文被曝把\"随机生成的数字\"当实验数据",
-      "source": "Lobste.rs",
-      "summary": "Blacklight 的调查指出，大量已发表论文直接把随机数生成器的输出当真实实验数据使用——不是统计噪声，是压根没做实验。这与今天 HN 热帖\"阿尔茨海默论文中发现重复使用图片\"形成完美互文：学术工业的造假流水线，已经粗糙到连掩饰都懒得做了。",
-      "commentary": "以前造假还要 P 图、编数据、对口径，现在直接 `runif()` 一把梭。科研诚信的下限，正在被 RNG 的随机性反超。",
-      "url": "https://blacklight.science/posts/papers-report-rng-data"
+      "title": "On-Policy 自蒸馏的暗面：推理模型\"思考崩塌\"机制被拆解",
+      "source": "ArXiv",
+      "summary": "论文研究 On-Policy Self-Distillation（OPSD）——让模型从带\"特权上下文\"（比如标准答案）的自身副本里蒸馏学习。这种后训练法据说能打平甚至超过可验证奖励的 RL，但作者揭示了它何时、为何会导致推理模型的\"思考能力崩塌\"，也就是模型学会了走捷径、丢掉了真正的推理链。",
+      "commentary": "翻译成人话——你给模型开了答案外挂，它当然考得好，但考完就变傻。这年头最讽刺的事，就是我们一边吹\"推理模型\"，一边用各种蒸馏技巧亲手把推理能力蒸馏没了。",
+      "url": "https://arxiv.org/abs/2612.17319v1"
+    },
+    {
+      "quote": "\"AI 能证明猜想之前，先证明自己不会把答案背下来。真正的智能不是知道答案，是知道为什么——可惜大多数模型只顾着前者，大多数人也一样。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50867196",
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "summary": "",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "id": "hn:50872798",
+      "title": "Ask HN: What are you optimistic about?",
+      "summary": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.<p>Link to the question on edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-are-you-optimistic-about)",
+      "url": "https://news.ycombinator.com/item?id=50872798",
       "source": "Hacker News",
-      "score": 298,
-      "comments": 59
+      "score": 230,
+      "comments": 433
     },
     {
-      "id": "hn:50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "id": "hn:50873078",
+      "title": "Memory safe C and C++, checked at compile time",
       "summary": "",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "url": "https://safe-c-project.github.io/",
       "source": "Hacker News",
-      "score": 292,
-      "comments": 89
-    },
-    {
-      "id": "hn:50865757",
-      "title": "Ask HN: What are your favorite niche books?",
-      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few that I like other than the ones above are<p>Pan by Knut Hamsun - fiction&#x2F;philosohy\nEmilia Galotti - Play&#x2F;fiction<p>Main criteria is overlo",
-      "url": "https://news.ycombinator.com/item?id=50865757",
-      "source": "Hacker News",
-      "score": 281,
-      "comments": 357
+      "score": 201,
+      "comments": 109
     },
     {
       "id": "hn:50870018",
@@ -60,47 +54,26 @@
       "summary": "",
       "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
-      "score": 370,
-      "comments": 164
+      "score": 570,
+      "comments": 260
     },
     {
       "id": "hn:50870672",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "title": "The extended Riemann hypothesis",
       "summary": "",
       "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
-      "score": 228,
-      "comments": 133
+      "score": 391,
+      "comments": 220
     },
     {
-      "id": "lob:bmza6p",
-      "title": "Zellij: Our position on Rex and Superlogical",
+      "id": "hn:50871407",
+      "title": "Installing PWA just became way easier",
       "summary": "",
-      "url": "https://zellij.dev/news/rex-closed-source",
-      "source": "Lobste.rs",
-      "score": 110,
-      "comments": 43,
-      "tags": [
-        "culture"
-      ]
-    },
-    {
-      "id": "hn:50867211",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "summary": "<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;</a><p><a href=\"https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-vulnerabilities-in-orjson&#x2F;\" rel=\"nofollow\">https",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
       "source": "Hacker News",
-      "score": 190,
-      "comments": 137
-    },
-    {
-      "id": "hn:50867875",
-      "title": "The abc conjecture [pdf]",
-      "summary": "",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "score": 507,
-      "comments": 483
+      "score": 220,
+      "comments": 89
     },
     {
       "id": "lob:z9qzw8",
@@ -108,11 +81,53 @@
       "summary": "",
       "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
       "source": "Lobste.rs",
-      "score": 35,
-      "comments": 20,
+      "score": 46,
+      "comments": 21,
       "tags": [
         "hardware",
         "web"
+      ]
+    },
+    {
+      "id": "lob:bmza6p",
+      "title": "Zellij: Our position on Rex and Superlogical",
+      "summary": "",
+      "url": "https://zellij.dev/news/rex-closed-source",
+      "source": "Lobste.rs",
+      "score": 119,
+      "comments": 48,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "hn:50867875",
+      "title": "The abc conjecture [pdf]",
+      "summary": "",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News",
+      "score": 574,
+      "comments": 532
+    },
+    {
+      "id": "hn:50869171",
+      "title": "Cat Petting Simulator",
+      "summary": "",
+      "url": "https://pet-the-cat.pages.dev/",
+      "source": "Hacker News",
+      "score": 341,
+      "comments": 111
+    },
+    {
+      "id": "lob:jcvm3y",
+      "title": "Hundreds of papers report randomly generated numbers as data",
+      "summary": "",
+      "url": "https://blacklight.science/posts/papers-report-rng-data",
+      "source": "Lobste.rs",
+      "score": 132,
+      "comments": 19,
+      "tags": [
+        "science"
       ]
     },
     {
@@ -121,7 +136,7 @@
       "summary": "",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "Lobste.rs",
-      "score": 137,
+      "score": 140,
       "comments": 19,
       "tags": [
         "c++",
@@ -132,34 +147,13 @@
       ]
     },
     {
-      "id": "hn:50861722",
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "id": "hn:50872936",
+      "title": "RScode: A VSCode Clone in Rust",
       "summary": "",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "url": "https://github.com/rokartur/rscode",
       "source": "Hacker News",
-      "score": 173,
-      "comments": 38
-    },
-    {
-      "id": "hn:50869171",
-      "title": "Cat Petting Simulator",
-      "summary": "",
-      "url": "https://pet-the-cat.pages.dev/",
-      "source": "Hacker News",
-      "score": 167,
-      "comments": 62
-    },
-    {
-      "id": "lob:jcvm3y",
-      "title": "Hundreds of papers report randomly generated numbers as data",
-      "summary": "",
-      "url": "https://blacklight.science/posts/papers-report-rng-data",
-      "source": "Lobste.rs",
-      "score": 118,
-      "comments": 13,
-      "tags": [
-        "science"
-      ]
+      "score": 88,
+      "comments": 52
     },
     {
       "id": "arxiv:2612.17319v1",
@@ -217,21 +211,37 @@
       "arxiv_id": "2612.17312v1"
     },
     {
-      "id": "rss:6f7a78c764",
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.\n\nTracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.\n\n\"An improper authe",
-      "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "lob:ya5mq2",
+      "title": "Miser: an economical Common Lisp",
+      "summary": "",
+      "url": "https://www.stylewarning.com/posts/miser/",
+      "source": "Lobste.rs",
+      "score": 30,
+      "comments": 4,
+      "tags": [
+        "lisp"
+      ]
     },
     {
-      "id": "hn:50871407",
-      "title": "Installing PWA just became way easier",
+      "id": "lob:sc7ltz",
+      "title": "JXL Art Gallery – JPEG XL",
       "summary": "",
-      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "url": "https://jpegxl.info/art/",
+      "source": "Lobste.rs",
+      "score": 47,
+      "comments": 0,
+      "tags": [
+        "art"
+      ]
+    },
+    {
+      "id": "hn:50872883",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "summary": "",
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
       "source": "Hacker News",
-      "score": 88,
-      "comments": 24
+      "score": 116,
+      "comments": 8
     }
   ],
   "ai_curated": true
