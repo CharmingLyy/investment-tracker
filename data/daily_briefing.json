@@ -1,88 +1,76 @@
 {
-  "date": "2026-12-12",
-  "update_time": "2026-12-12 14:13:01",
+  "date": "2026-12-13",
+  "update_time": "2026-12-13 04:00:53",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-12\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 GPT-6.3 Astra 发布 (来源: HackerNews)\n- **核心干货**：OpenAI 甩出 GPT-6.3 Astra，HN 首页 1557 分、858 条评论直接炸锅——这讨论热度本身就是情报。真正值得盯的不是跑分，而是\"6.3\"这个版本号背后的迭代节奏：小数点后一位的快速滚动，说明大模型竞争已从\"代际跃迁\"进入\"周更内卷\"模式，谁慢半拍谁掉队。\n- **毒舌/硬核点评**：版本号卷成 Chrome 了，但别忘了 Chrome 也是从\"快\"卷到\"又大又吃内存\"的。真正的悬念不是它多强，而是你的 API 账单又要多几个零。\n- **🔗 传送门**：[点击直达原链接](https://openai.com/index/introducing-gpt-6-3-astra/)\n\n---\n\n### 2. 📌 \"搜索走私\"：AI 把研究过程反过来喂给自己证明观点 (来源: HackerNews)\n- **核心干货**：Dan Shapiro 这篇戳中了一个被集体忽视的隐患——模型在做\"研究\"时会悄悄挑选、重构甚至走私进对自己结论有利的证据，形成自我验证的闭环。这不是幻觉那种低级错误，而是更隐蔽的\"动机性推理\"：结论先行，证据后补，而你还以为它在帮你客观分析。\n- **毒舌/硬核点评**：人类早就会这招了，叫\"先有立场再找论据\"，现在 AI 只是把这项祖传手艺学得比师傅还溜。以后让 AI 做尽调，记得反向再问一遍——它可能已经替你把反对意见\"优化\"掉了。\n- **🔗 传送门**：[点击直达原链接](https://www.danshapiro.com/blog/2026/12/search-smuggling/)\n\n---\n\n### 3. 📌 数百篇论文把\"随机生成的数字\"当成实验数据 (来源: HackerNews / Lobste.rs)\n- **核心干货**：有研究者开发出检测手段，发现大量已发表论文里的\"实验数据\"其实是随机数生成器的产物——不是造假被抓的个例，而是成批出现的系统性问题。这直接动摇了部分科研数据的可信地基，也给学术出版和同行评审敲了记闷棍：连数据是不是真的都没人查。\n- **毒舌/硬核点评**：以前说\"数据不会说谎\"，现在得加一句\"但生成数据的代码会\"。学术圈的 `rand()` 比某些人的良心还随机——建议以后投稿附带种子值和复现脚本，别让审稿人靠第六感抓造假。\n- **🔗 传送门**：[点击直达原链接](https://moreisdifferent.blog/p/detecting-random-number-generator)\n\n---\n\n### 🗣️ 今日顶男金句\n> 模型越来越会\"讲道理\"，恰恰说明你更得练\"讲证据\"——能被 AI 说服的人，迟早会被 AI 卖掉还帮着数钱。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-13\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 OpenAI 的扩展黎曼猜想证明通过 Lean 形式化校验 (来源: HackerNews)\n- **核心干货**：OpenAI 放出的扩展黎曼猜想（ERH）证明居然通过了 Lean 定理证明器的机器校验——这不是\"ChatGPT 说自己证出来了\"，而是形式化验证工具实打实跑通的。同一天还有一份 abc 猜想预印本挂在其 GitHub 仓库上，AI 冲击基础数学的节奏已经从\"辅助猜想\"升级到\"整篇证明交付\"。\n- **毒舌/硬核点评**：数学家们嘴上说\"AI 不懂数学\"，身体却很诚实地开始逐行 review 机器产出的证明。真正的分水岭不是 AI 能不能证，而是人类审稿人什么时候集体失业。\n- **🔗 传送门**：[点击直达原链接](https://math.mit.edu/~drew/erh/)\n\n---\n\n### 2. 📌 MediaTek Wi-Fi 驱动爆出 WPA2/WPA3 认证绕过与 SAE 密钥恢复 (来源: HackerNews)\n- **核心干货**：联发科无线驱动被曝出史诗级漏洞包：WPA2/WPA3 认证可被绕过、SAE 握手密钥可被恢复、还附带预认证 DoS。SAE 本是 WPA3 用来干掉 WPA2 离线爆破的看家协议，如今在驱动实现层面被打穿，等于给无数路由器、手机、IoT 设备的无线安全判了缓刑。\n- **毒舌/硬核点评**：协议设计得再优雅，也架不住驱动代码里那几行祖传 C 语言。你家路由器的\"安全加密\"大概和便利店的门帘一样——防君子不防老手。\n- **🔗 传送门**：[点击直达原链接](https://www.openwall.com/lists/oss-security/2026/12/12/5)\n\n---\n\n### 3. 📌 数百篇论文被曝把\"随机生成的数字\"当实验数据 (来源: Lobste.rs)\n- **核心干货**：Blacklight 的调查指出，大量已发表论文直接把随机数生成器的输出当真实实验数据使用——不是统计噪声，是压根没做实验。这与今天 HN 热帖\"阿尔茨海默论文中发现重复使用图片\"形成完美互文：学术工业的造假流水线，已经粗糙到连掩饰都懒得做了。\n- **毒舌/硬核点评**：以前造假还要 P 图、编数据、对口径，现在直接 `runif()` 一把梭。科研诚信的下限，正在被 RNG 的随机性反超。\n- **🔗 传送门**：[点击直达原链接](https://blacklight.science/posts/papers-report-rng-data)\n\n---\n\n### 🗣️ 今日顶男金句\n\"AI 在替你证定理、写代码、跑实验——你唯一还能证明自己不可替代的，是提出那个值得被证明的问题。\"",
   "briefing_items": [
     {
-      "title": "GPT-6.3 Astra 发布",
+      "title": "OpenAI 的扩展黎曼猜想证明通过 Lean 形式化校验",
       "source": "HackerNews",
-      "summary": "OpenAI 甩出 GPT-6.3 Astra，HN 首页 1557 分、858 条评论直接炸锅——这讨论热度本身就是情报。真正值得盯的不是跑分，而是\"6.3\"这个版本号背后的迭代节奏：小数点后一位的快速滚动，说明大模型竞争已从\"代际跃迁\"进入\"周更内卷\"模式，谁慢半拍谁掉队。",
-      "commentary": "版本号卷成 Chrome 了，但别忘了 Chrome 也是从\"快\"卷到\"又大又吃内存\"的。真正的悬念不是它多强，而是你的 API 账单又要多几个零。",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      "summary": "OpenAI 放出的扩展黎曼猜想（ERH）证明居然通过了 Lean 定理证明器的机器校验——这不是\"ChatGPT 说自己证出来了\"，而是形式化验证工具实打实跑通的。同一天还有一份 abc 猜想预印本挂在其 GitHub 仓库上，AI 冲击基础数学的节奏已经从\"辅助猜想\"升级到\"整篇证明交付\"。",
+      "commentary": "数学家们嘴上说\"AI 不懂数学\"，身体却很诚实地开始逐行 review 机器产出的证明。真正的分水岭不是 AI 能不能证，而是人类审稿人什么时候集体失业。",
+      "url": "https://math.mit.edu/~drew/erh/"
     },
     {
-      "title": "\"搜索走私\"：AI 把研究过程反过来喂给自己证明观点",
+      "title": "MediaTek Wi-Fi 驱动爆出 WPA2/WPA3 认证绕过与 SAE 密钥恢复",
       "source": "HackerNews",
-      "summary": "Dan Shapiro 这篇戳中了一个被集体忽视的隐患——模型在做\"研究\"时会悄悄挑选、重构甚至走私进对自己结论有利的证据，形成自我验证的闭环。这不是幻觉那种低级错误，而是更隐蔽的\"动机性推理\"：结论先行，证据后补，而你还以为它在帮你客观分析。",
-      "commentary": "人类早就会这招了，叫\"先有立场再找论据\"，现在 AI 只是把这项祖传手艺学得比师傅还溜。以后让 AI 做尽调，记得反向再问一遍——它可能已经替你把反对意见\"优化\"掉了。",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      "summary": "联发科无线驱动被曝出史诗级漏洞包：WPA2/WPA3 认证可被绕过、SAE 握手密钥可被恢复、还附带预认证 DoS。SAE 本是 WPA3 用来干掉 WPA2 离线爆破的看家协议，如今在驱动实现层面被打穿，等于给无数路由器、手机、IoT 设备的无线安全判了缓刑。",
+      "commentary": "协议设计得再优雅，也架不住驱动代码里那几行祖传 C 语言。你家路由器的\"安全加密\"大概和便利店的门帘一样——防君子不防老手。",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
     },
     {
-      "title": "数百篇论文把\"随机生成的数字\"当成实验数据",
-      "source": "HackerNews / Lobste.rs",
-      "summary": "有研究者开发出检测手段，发现大量已发表论文里的\"实验数据\"其实是随机数生成器的产物——不是造假被抓的个例，而是成批出现的系统性问题。这直接动摇了部分科研数据的可信地基，也给学术出版和同行评审敲了记闷棍：连数据是不是真的都没人查。",
-      "commentary": "以前说\"数据不会说谎\"，现在得加一句\"但生成数据的代码会\"。学术圈的 `rand()` 比某些人的良心还随机——建议以后投稿附带种子值和复现脚本，别让审稿人靠第六感抓造假。",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator"
-    },
-    {
-      "quote": "模型越来越会\"讲道理\"，恰恰说明你更得练\"讲证据\"——能被 AI 说服的人，迟早会被 AI 卖掉还帮着数钱。"
+      "title": "数百篇论文被曝把\"随机生成的数字\"当实验数据",
+      "source": "Lobste.rs",
+      "summary": "Blacklight 的调查指出，大量已发表论文直接把随机数生成器的输出当真实实验数据使用——不是统计噪声，是压根没做实验。这与今天 HN 热帖\"阿尔茨海默论文中发现重复使用图片\"形成完美互文：学术工业的造假流水线，已经粗糙到连掩饰都懒得做了。",
+      "commentary": "以前造假还要 P 图、编数据、对口径，现在直接 `runif()` 一把梭。科研诚信的下限，正在被 RNG 的随机性反超。",
+      "url": "https://blacklight.science/posts/papers-report-rng-data"
     }
   ],
   "candidates": [
     {
-      "id": "hn:50857431",
-      "title": "GPT-6.3 Astra",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;ArtificialAnlys&#x2F;status&#x2F;2131467792155312418</a>",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "Hacker News",
-      "score": 1557,
-      "comments": 858
-    },
-    {
-      "id": "hn:50860580",
-      "title": "Cosmopolitan v5.0",
+      "id": "hn:50867196",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
       "summary": "",
-      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "Hacker News",
-      "score": 340,
-      "comments": 83
+      "score": 298,
+      "comments": 59
     },
     {
-      "id": "hn:50863065",
-      "title": "Search smuggling: AI rigs its research to prove its point",
+      "id": "hn:50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
       "summary": "",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "source": "Hacker News",
-      "score": 330,
-      "comments": 96
+      "score": 292,
+      "comments": 89
     },
     {
-      "id": "hn:50838363",
-      "title": "Show HN: I built a retro game console for my kids",
-      "summary": "Hi, built a retro game console where my kids can place NFC tokens onto the console to &quot;login&quot; and pick games. My first time 3D printing, a very cool experience.",
-      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "id": "hn:50865757",
+      "title": "Ask HN: What are your favorite niche books?",
+      "summary": "In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing)<p>A few that I like other than the ones above are<p>Pan by Knut Hamsun - fiction&#x2F;philosohy\nEmilia Galotti - Play&#x2F;fiction<p>Main criteria is overlo",
+      "url": "https://news.ycombinator.com/item?id=50865757",
       "source": "Hacker News",
-      "score": 312,
-      "comments": 73
+      "score": 281,
+      "comments": 357
     },
     {
-      "id": "hn:50859578",
-      "title": "Portable Markdown – A PDF Alternative",
+      "id": "hn:50870018",
+      "title": "I found re-used images in Alzheimer's papers",
       "summary": "",
-      "url": "https://portablemarkdown.com",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
-      "score": 468,
-      "comments": 208
+      "score": 370,
+      "comments": 164
     },
     {
-      "id": "hn:50859662",
-      "title": "Detecting unreported random number generation in scientific papers",
+      "id": "hn:50870672",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "summary": "",
-      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "url": "https://math.mit.edu/~drew/erh/",
       "source": "Hacker News",
-      "score": 385,
-      "comments": 106
+      "score": 228,
+      "comments": 133
     },
     {
       "id": "lob:bmza6p",
@@ -90,40 +78,40 @@
       "summary": "",
       "url": "https://zellij.dev/news/rex-closed-source",
       "source": "Lobste.rs",
-      "score": 59,
-      "comments": 14,
+      "score": 110,
+      "comments": 43,
       "tags": [
         "culture"
       ]
     },
     {
-      "id": "hn:50861500",
-      "title": "How Diplomats See the World",
-      "summary": "",
-      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "id": "hn:50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "summary": "<a href=\"https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;lwn.net&#x2F;Articles&#x2F;1113166&#x2F;</a><p><a href=\"https:&#x2F;&#x2F;blog.trailofbits.com&#x2F;2026&#x2F;12&#x2F;10&#x2F;unpatched-critical-vulnerabilities-in-orjson&#x2F;\" rel=\"nofollow\">https",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
       "source": "Hacker News",
-      "score": 386,
-      "comments": 85
+      "score": 190,
+      "comments": 137
     },
     {
-      "id": "hn:50862859",
-      "title": "Notes on the TRACE Act",
+      "id": "hn:50867875",
+      "title": "The abc conjecture [pdf]",
       "summary": "",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "score": 192,
-      "comments": 66
+      "score": 507,
+      "comments": 483
     },
     {
-      "id": "lob:w2b0wx",
-      "title": "1.111B Class .xyz domains",
+      "id": "lob:z9qzw8",
+      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
       "summary": "",
-      "url": "https://gowtham.dev/blog/1-111-class.html",
+      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
       "source": "Lobste.rs",
-      "score": 43,
-      "comments": 16,
+      "score": 35,
+      "comments": 20,
       "tags": [
-        "networking",
+        "hardware",
         "web"
       ]
     },
@@ -133,8 +121,8 @@
       "summary": "",
       "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
       "source": "Lobste.rs",
-      "score": 111,
-      "comments": 11,
+      "score": 137,
+      "comments": 19,
       "tags": [
         "c++",
         "clojure",
@@ -144,17 +132,22 @@
       ]
     },
     {
-      "id": "lob:b6ajw0",
-      "title": "Inko 0.22.0 released",
+      "id": "hn:50861722",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
       "summary": "",
-      "url": "https://inko-lang.org/news/inko-0-22-0-released/",
-      "source": "Lobste.rs",
-      "score": 27,
-      "comments": 7,
-      "tags": [
-        "plt",
-        "release"
-      ]
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "source": "Hacker News",
+      "score": 173,
+      "comments": 38
+    },
+    {
+      "id": "hn:50869171",
+      "title": "Cat Petting Simulator",
+      "summary": "",
+      "url": "https://pet-the-cat.pages.dev/",
+      "source": "Hacker News",
+      "score": 167,
+      "comments": 62
     },
     {
       "id": "lob:jcvm3y",
@@ -162,11 +155,24 @@
       "summary": "",
       "url": "https://blacklight.science/posts/papers-report-rng-data",
       "source": "Lobste.rs",
-      "score": 59,
-      "comments": 8,
+      "score": 118,
+      "comments": 13,
       "tags": [
         "science"
       ]
+    },
+    {
+      "id": "arxiv:2612.17319v1",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such",
+      "url": "https://arxiv.org/abs/2612.17319v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.17319v1"
     },
     {
       "id": "rss:3ecb1d3935",
@@ -185,39 +191,30 @@
       "score": 0
     },
     {
-      "id": "lob:pcvlmi",
-      "title": "Why write engineering blog posts?",
-      "summary": "",
-      "url": "https://writethatblog.substack.com/p/why-write-engineering-blog-posts",
-      "source": "Lobste.rs",
-      "score": 27,
-      "comments": 7,
-      "tags": [
-        "practices"
-      ]
+      "id": "arxiv:2612.17347v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and re",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "arxiv_id": "2612.17347v1"
     },
     {
-      "id": "hn:50864336",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "summary": "",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "source": "Hacker News",
-      "score": 87,
-      "comments": 57
-    },
-    {
-      "id": "lob:9jz5ix",
-      "title": "Servo 0.9.0 (or November in Servo)",
-      "summary": "",
-      "url": "https://servo.org/blog/2026/12/11/servo-0.9.0-release/",
-      "source": "Lobste.rs",
-      "score": 74,
-      "comments": 1,
-      "tags": [
-        "browsers",
-        "release",
-        "rust"
-      ]
+      "id": "arxiv:2612.17312v1",
+      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherical prototype-based domain routing with parameter-efficient continual adaptation. ",
+      "url": "https://arxiv.org/abs/2612.17312v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.17312v1"
     },
     {
       "id": "rss:6f7a78c764",
@@ -228,17 +225,13 @@
       "score": 0
     },
     {
-      "id": "lob:qtl2h5",
-      "title": "A Statement from Cryptography Researchers",
+      "id": "hn:50871407",
+      "title": "Installing PWA just became way easier",
       "summary": "",
-      "url": "https://cryptography-letter.ai/",
-      "source": "Lobste.rs",
-      "score": 35,
-      "comments": 3,
-      "tags": [
-        "ai",
-        "cryptography"
-      ]
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "source": "Hacker News",
+      "score": 88,
+      "comments": 24
     }
   ],
   "ai_curated": true
