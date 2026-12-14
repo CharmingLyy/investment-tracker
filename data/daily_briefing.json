@@ -1,32 +1,29 @@
 {
   "date": "2026-12-14",
-  "update_time": "2026-12-14 03:28:27",
+  "update_time": "2026-12-14 13:16:29",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-14\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Gravity Linux 让 M4 Mac 跑上 Vulkan 1.4，M5 发布在即 (来源: HackerNews)\n- **核心干货**：Gravity Linux 发布了针对 Apple M4 芯片的发行版，直接打通 Vulkan 1.4 图形栈——这意味着在 Apple Silicon 上跑 Linux 的原生 GPU 加速不再是玩具级 demo。叠加 M5 即将登场的消息，Mac 硬件\"去 macOS 化\"的窗口期正被开源社区硬生生撬开。\n- **毒舌/硬核点评**：Apple 卖的是封闭花园，结果一群极客在花园围墙外修了条高速公路。Vulkan 1.4 上 M4，最该紧张的不是苹果，是那些靠\"Mac 不能打游戏\"吃饭的刻板印象。\n- **🔗 传送门**：[点击直达原链接](https://gravitylinux.org/blog/m4-release/)\n\n---\n\n### 2. 📌 SØPHIA：用 WiFi/蓝牙信号\"嗅\"出伪装警车 (来源: HackerNews)\n- **核心干货**：这款 Android 应用通过扫描 WiFi 与蓝牙广播特征，识别街头那些外观伪装但车载电子设备暴露身份的便衣警车。它把\"射频指纹\"从安全圈的冷知识变成了普通人可用的路况情报工具。\n- **毒舌/硬核点评**：以前是警察监听你，现在是你用 2.4GHz 反监听警察——技术平权的魔幻现实主义。不过友情提示：这玩意儿在某些司法辖区大概率和它的探测对象一样\"便衣\"。\n- **🔗 传送门**：[点击直达原链接](https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth)\n\n---\n\n### 3. 📌 Vite 严重漏洞遭在野利用，Shellcode 藏进\"电池化学数据\" (来源: Tech RSS / The Hacker News)\n- **核心干货**：攻击者正利用 Vite 前端构建工具的关键漏洞（CVE-2026-140097）投递基于 Rust 的 shellcode 加载器，进而植入 Havoc C2 框架。最阴的是载荷伪装成电池化学数据文件——供应链投毒已经卷到\"你根本想不到哪个文件是凶器\"的程度。\n- **毒舌/硬核点评**：前端构建工具成了后门快递员，电池数据里藏着 C2 遥控器。开发者们，下次 `npm install` 之前先默念一遍：你不是在装依赖，你是在给陌生人开家门。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"硬件越来越贵，漏洞越来越便宜——所以真正值钱的从来不是算力，是你比别人早三天看懂风向的脑子。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-14\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Gravity Linux 正式登陆 M4 Mac，Vulkan 1.4 加持 (来源: HackerNews)\n- **核心干货**：Gravity Linux 发布了面向 Apple M4 芯片的正式版本，原生支持 Vulkan 1.4，同时 M5 发布已箭在弦上。这意味着 Apple Silicon 上的 Linux 生态从\"能跑\"正式迈入\"能打\"阶段——图形栈和硬件加速不再是残缺品。\n- **毒舌/硬核点评**：Apple 辛辛苦苦造芯片，结果最硬核的用法是拿来跑 Linux。M4 的 GPU 被 Vulkan 榨出性能的那一刻，库比蒂诺的产品经理大概在捂脸。\n- **🔗 传送门**：[点击直达原链接](https://gravitylinux.org/blog/m4-release/)\n\n---\n\n### 2. 📌 DeepSeek-v4.1-Flash 悄然上线，API 文档直接更新 (来源: HackerNews)\n- **核心干货**：DeepSeek 没有发布会、没有造势推文，直接在 API 文档里甩出 v4.1-Flash-1214。Flash 系列一贯主打极低推理成本 + 够用的能力，这次迭代大概率继续压缩单位 token 成本，对中小开发者和自部署玩家是实打实的利好。\n- **毒舌/硬核点评**：别人开发布会烧几百万美元讲 PPT，DeepSeek 改个文档版本号就完事了。这种\"闷声发模型\"的风格，才是对同行最狠的嘲讽。\n- **🔗 传送门**：[点击直达原链接](https://api-docs.deepseek.com/zh-cn/updates/)\n\n---\n\n### 3. 📌 Google Antigravity CLI 翻车：25MB 日志写出 287GB 磁盘占用 (来源: HackerNews)\n- **核心干货**：一个仅 25MB 的后台任务日志，Antigravity CLI 在约 3.5 小时内疯狂写入了 287GB 数据——典型的日志轮转/缓冲 bug 导致磁盘被瞬间打爆。Issue 已被顶上 GitHub，暴露了 Google 在开发者工具工程细节上的粗糙。\n- **毒舌/硬核点评**：25MB 变 287GB，膨胀率超过一万倍，这压缩比反向操作得比某些大模型幻觉还离谱。Google 连日志都能写出\"指数级增长\"，不愧是搞 AI 的公司。\n- **🔗 传送门**：[点击直达原链接](https://github.com/google-antigravity/antigravity-cli/issues/1641)\n\n---\n\n### 🗣️ 今日顶男金句\n\"真正的技术护城河，不是发布会上的掌声，而是别人翻你 API 文档时的那句'卧槽，什么时候更新的'。\"",
   "briefing_items": [
     {
-      "title": "Gravity Linux 让 M4 Mac 跑上 Vulkan 1.4，M5 发布在即",
+      "title": "Gravity Linux 正式登陆 M4 Mac，Vulkan 1.4 加持",
       "source": "HackerNews",
-      "summary": "Gravity Linux 发布了针对 Apple M4 芯片的发行版，直接打通 Vulkan 1.4 图形栈——这意味着在 Apple Silicon 上跑 Linux 的原生 GPU 加速不再是玩具级 demo。叠加 M5 即将登场的消息，Mac 硬件\"去 macOS 化\"的窗口期正被开源社区硬生生撬开。",
-      "commentary": "Apple 卖的是封闭花园，结果一群极客在花园围墙外修了条高速公路。Vulkan 1.4 上 M4，最该紧张的不是苹果，是那些靠\"Mac 不能打游戏\"吃饭的刻板印象。",
+      "summary": "Gravity Linux 发布了面向 Apple M4 芯片的正式版本，原生支持 Vulkan 1.4，同时 M5 发布已箭在弦上。这意味着 Apple Silicon 上的 Linux 生态从\"能跑\"正式迈入\"能打\"阶段——图形栈和硬件加速不再是残缺品。",
+      "commentary": "Apple 辛辛苦苦造芯片，结果最硬核的用法是拿来跑 Linux。M4 的 GPU 被 Vulkan 榨出性能的那一刻，库比蒂诺的产品经理大概在捂脸。",
       "url": "https://gravitylinux.org/blog/m4-release/"
     },
     {
-      "title": "SØPHIA：用 WiFi/蓝牙信号\"嗅\"出伪装警车",
+      "title": "DeepSeek-v4.1-Flash 悄然上线，API 文档直接更新",
       "source": "HackerNews",
-      "summary": "这款 Android 应用通过扫描 WiFi 与蓝牙广播特征，识别街头那些外观伪装但车载电子设备暴露身份的便衣警车。它把\"射频指纹\"从安全圈的冷知识变成了普通人可用的路况情报工具。",
-      "commentary": "以前是警察监听你，现在是你用 2.4GHz 反监听警察——技术平权的魔幻现实主义。不过友情提示：这玩意儿在某些司法辖区大概率和它的探测对象一样\"便衣\"。",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth"
+      "summary": "DeepSeek 没有发布会、没有造势推文，直接在 API 文档里甩出 v4.1-Flash-1214。Flash 系列一贯主打极低推理成本 + 够用的能力，这次迭代大概率继续压缩单位 token 成本，对中小开发者和自部署玩家是实打实的利好。",
+      "commentary": "别人开发布会烧几百万美元讲 PPT，DeepSeek 改个文档版本号就完事了。这种\"闷声发模型\"的风格，才是对同行最狠的嘲讽。",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
     },
     {
-      "title": "Vite 严重漏洞遭在野利用，Shellcode 藏进\"电池化学数据\"",
-      "source": "Tech RSS / The Hacker News",
-      "summary": "攻击者正利用 Vite 前端构建工具的关键漏洞（CVE-2026-140097）投递基于 Rust 的 shellcode 加载器，进而植入 Havoc C2 框架。最阴的是载荷伪装成电池化学数据文件——供应链投毒已经卷到\"你根本想不到哪个文件是凶器\"的程度。",
-      "commentary": "前端构建工具成了后门快递员，电池数据里藏着 C2 遥控器。开发者们，下次 `npm install` 之前先默念一遍：你不是在装依赖，你是在给陌生人开家门。",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-    },
-    {
-      "quote": "\"硬件越来越贵，漏洞越来越便宜——所以真正值钱的从来不是算力，是你比别人早三天看懂风向的脑子。\""
+      "title": "Google Antigravity CLI 翻车：25MB 日志写出 287GB 磁盘占用",
+      "source": "HackerNews",
+      "summary": "一个仅 25MB 的后台任务日志，Antigravity CLI 在约 3.5 小时内疯狂写入了 287GB 数据——典型的日志轮转/缓冲 bug 导致磁盘被瞬间打爆。Issue 已被顶上 GitHub，暴露了 Google 在开发者工具工程细节上的粗糙。",
+      "commentary": "25MB 变 287GB，膨胀率超过一万倍，这压缩比反向操作得比某些大模型幻觉还离谱。Google 连日志都能写出\"指数级增长\"，不愧是搞 AI 的公司。",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
     }
   ],
   "candidates": [
@@ -36,8 +33,8 @@
       "summary": "",
       "url": "https://gravitylinux.org/blog/m4-release/",
       "source": "Hacker News",
-      "score": 395,
-      "comments": 185
+      "score": 610,
+      "comments": 289
     },
     {
       "id": "hn:50882876",
@@ -45,39 +42,8 @@
       "summary": "",
       "url": "https://vurt.org/articles/leaving-canonical/",
       "source": "Hacker News",
-      "score": 195,
-      "comments": 41
-    },
-    {
-      "id": "hn:50839932",
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "summary": "",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "source": "Hacker News",
-      "score": 261,
-      "comments": 114
-    },
-    {
-      "id": "hn:50879762",
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;GoogleFi&#x2F;comments&#x2F;1xt0uqi&#x2F;fis_new_network_is_verizon&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.reddit.com&#x2F;r&#x2F;GoogleFi&#x2F;comments&#x2F;1xt0uqi&#x2F;fis_new_n...</a><p><a href=\"https:&#x2F;&#x2F;arstechnica.com&#x2F;goo",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-      "source": "Hacker News",
-      "score": 206,
-      "comments": 149
-    },
-    {
-      "id": "lob:z9qzw8",
-      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
-      "summary": "",
-      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
-      "source": "Lobste.rs",
-      "score": 59,
-      "comments": 27,
-      "tags": [
-        "hardware",
-        "web"
-      ]
+      "score": 522,
+      "comments": 134
     },
     {
       "id": "hn:50880426",
@@ -85,26 +51,35 @@
       "summary": "What are you working on? What have you been curious about lately?",
       "url": "https://news.ycombinator.com/item?id=50880426",
       "source": "Hacker News",
-      "score": 182,
-      "comments": 615
+      "score": 321,
+      "comments": 1060
     },
     {
-      "id": "hn:50876802",
-      "title": "First steps on a new server",
+      "id": "hn:50839932",
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
       "summary": "",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
       "source": "Hacker News",
-      "score": 437,
-      "comments": 205
+      "score": 394,
+      "comments": 174
     },
     {
-      "id": "hn:50881180",
-      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "id": "hn:50851402",
+      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
       "summary": "",
-      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
       "source": "Hacker News",
-      "score": 133,
-      "comments": 50
+      "score": 200,
+      "comments": 132
+    },
+    {
+      "id": "hn:50889013",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "summary": "",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "score": 172,
+      "comments": 53
     },
     {
       "id": "lob:fo3c2p",
@@ -112,30 +87,34 @@
       "summary": "",
       "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
       "source": "Lobste.rs",
-      "score": 63,
-      "comments": 13,
+      "score": 68,
+      "comments": 21,
       "tags": [
         "release",
         "rust"
       ]
     },
     {
-      "id": "hn:50883369",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "id": "lob:y0zb5t",
+      "title": "Rust needs to decentralize",
       "summary": "",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "source": "Hacker News",
-      "score": 140,
-      "comments": 42
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "source": "Lobste.rs",
+      "score": 31,
+      "comments": 15,
+      "tags": [
+        "culture",
+        "rust"
+      ]
     },
     {
-      "id": "hn:50883914",
-      "title": "Young viewers are losing interest in AI-made content",
-      "summary": "",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "id": "hn:50854572",
+      "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+      "summary": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more.<p>The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and",
+      "url": "https://lasergrid.app/?from=rd-hn2",
       "source": "Hacker News",
-      "score": 82,
-      "comments": 86
+      "score": 135,
+      "comments": 82
     },
     {
       "id": "lob:uw6jqr",
@@ -143,11 +122,32 @@
       "summary": "",
       "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
       "source": "Lobste.rs",
-      "score": 67,
-      "comments": 10,
+      "score": 84,
+      "comments": 14,
       "tags": [
         "law",
         "privacy"
+      ]
+    },
+    {
+      "id": "hn:50888073",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "summary": "",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "source": "Hacker News",
+      "score": 120,
+      "comments": 58
+    },
+    {
+      "id": "lob:6cvngk",
+      "title": "We can do better than realloc",
+      "summary": "",
+      "url": "https://belkadan.com/blog/2026/12/realloc/",
+      "source": "Lobste.rs",
+      "score": 39,
+      "comments": 12,
+      "tags": [
+        "rust"
       ]
     },
     {
@@ -159,79 +159,86 @@
       "score": 0
     },
     {
-      "id": "rss:a248f5bcb3",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild.\n\nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equ",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:ya5mq2",
-      "title": "Miser: an economical Common Lisp",
-      "summary": "",
-      "url": "https://www.stylewarning.com/posts/miser/",
-      "source": "Lobste.rs",
-      "score": 38,
-      "comments": 7,
-      "tags": [
-        "lisp"
-      ]
-    },
-    {
-      "id": "lob:6cvngk",
-      "title": "We can do better than realloc",
-      "summary": "",
-      "url": "https://belkadan.com/blog/2026/12/realloc/",
-      "source": "Lobste.rs",
-      "score": 36,
-      "comments": 11,
-      "tags": [
-        "rust"
-      ]
-    },
-    {
-      "id": "hn:50851402",
-      "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "summary": "",
-      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
-      "source": "Hacker News",
-      "score": 107,
-      "comments": 43
-    },
-    {
-      "id": "lob:y0zb5t",
-      "title": "Rust needs to decentralize",
-      "summary": "",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "source": "Lobste.rs",
-      "score": 25,
-      "comments": 10,
-      "tags": [
-        "culture",
-        "rust"
-      ]
-    },
-    {
-      "id": "hn:50872748",
-      "title": "A guide through civil court for people who show up alone",
-      "summary": "",
-      "url": "https://free.law/justice-initiatives/litigant-portal/",
-      "source": "Hacker News",
-      "score": 116,
-      "comments": 29
-    },
-    {
       "id": "lob:sc7ltz",
       "title": "JXL Art Gallery – JPEG XL",
       "summary": "",
       "url": "https://jpegxl.info/art/",
       "source": "Lobste.rs",
-      "score": 82,
-      "comments": 5,
+      "score": 89,
+      "comments": 6,
       "tags": [
         "art"
       ]
+    },
+    {
+      "id": "arxiv:2612.19034v1",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these",
+      "url": "https://arxiv.org/abs/2612.19034v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "arxiv_id": "2612.19034v1"
+    },
+    {
+      "id": "lob:byrvks",
+      "title": "A Language For Nobody",
+      "summary": "",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "source": "Lobste.rs",
+      "score": 30,
+      "comments": 9,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "hn:50788156",
+      "title": "Slatedb, Etcd in Rust",
+      "summary": "",
+      "url": "https://github.com/slatedb/slatedb",
+      "source": "Hacker News",
+      "score": 88,
+      "comments": 18
+    },
+    {
+      "id": "arxiv:2612.19030v1",
+      "title": "EigenMark : Robust and Undetectable Image Watermarking",
+      "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws o",
+      "url": "https://arxiv.org/abs/2612.19030v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.19030v1"
+    },
+    {
+      "id": "arxiv:2612.19026v1",
+      "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact ",
+      "url": "https://arxiv.org/abs/2612.19026v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.MA",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.19026v1"
+    },
+    {
+      "id": "arxiv:2612.19022v1",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and comput",
+      "url": "https://arxiv.org/abs/2612.19022v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.19022v1"
     }
   ],
   "ai_curated": true
