@@ -1,0 +1,816 @@
+{
+  "update_time": "2026-12-15 04:14:15",
+  "stocks": {
+    "a_stocks": [
+      {
+        "market": "A股",
+        "code": "002050",
+        "name": "三花智控",
+        "symbol": "sz.002050",
+        "industry": null,
+        "business": "冷热转换、智能控制的环境热管理解决方案开发，建筑暖通、电器设备和汽车热管理领域的专业化经营。",
+        "price": 33.96,
+        "open": 34.05,
+        "high": 34.7,
+        "low": 33.62,
+        "change_pct": 1.65,
+        "volume": 44060953,
+        "turnover": 15.02,
+        "market_cap": null,
+        "pe": 36.75,
+        "cash_flow": null,
+        "macd": -0.0973,
+        "macd_signal": -0.143,
+        "macd_histogram": 0.0915,
+        "rsi": 51.41,
+        "ma": {
+          "MA5": 33.49,
+          "MA10": 33.6,
+          "MA20": 33.3,
+          "MA60": 33.86
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "A股",
+        "code": "601727",
+        "name": "上海电气",
+        "symbol": "sh.601727",
+        "industry": null,
+        "business": "新能源及环保设备、高效清洁能源设备、工业装备、现代服务业。",
+        "price": 6.28,
+        "open": 6.26,
+        "high": 6.32,
+        "low": 6.25,
+        "change_pct": -0.32,
+        "volume": 48390844,
+        "turnover": 3.04,
+        "market_cap": null,
+        "pe": 70.51,
+        "cash_flow": null,
+        "macd": 0.0565,
+        "macd_signal": 0.0097,
+        "macd_histogram": 0.0936,
+        "rsi": 56.35,
+        "ma": {
+          "MA5": 6.3,
+          "MA10": 6.18,
+          "MA20": 6.03,
+          "MA60": 6.18
+        },
+        "main_net_flow": null
+      }
+    ],
+    "hk_stocks": [
+      {
+        "market": "港股",
+        "code": "01810",
+        "name": "小米集团-W",
+        "symbol": "01810",
+        "industry": "Consumer Electronics",
+        "business": "Xiaomi Corporation, an investment holding company, engages in the development an...",
+        "price": 24.94,
+        "open": 24.9,
+        "high": 25.36,
+        "low": 24.84,
+        "change_pct": -1.03,
+        "volume": 35635810,
+        "turnover": null,
+        "market_cap": 6411.78,
+        "pe": 17.94,
+        "cash_flow": 360.82,
+        "macd": -0.8584,
+        "macd_signal": -0.7693,
+        "macd_histogram": -0.178,
+        "rsi": 42.63,
+        "ma": {
+          "MA5": 24.64,
+          "MA10": 24.57,
+          "MA20": 25.95,
+          "MA60": 26.61
+        },
+        "main_net_flow": null
+      }
+    ],
+    "us_stocks": [
+      {
+        "market": "美股",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "symbol": "NVDA",
+        "industry": "Semiconductors",
+        "business": "NVIDIA Corporation operates as a data center scale AI infrastructure company in ...",
+        "price": 123.62,
+        "open": 127.31,
+        "high": 129.67,
+        "low": 123.54,
+        "change_pct": -3.07,
+        "volume": 211739500,
+        "turnover": null,
+        "market_cap": 29668.8,
+        "pe": 13.71,
+        "cash_flow": 983.38,
+        "macd": -15.2122,
+        "macd_signal": -14.8692,
+        "macd_histogram": -0.686,
+        "rsi": 31.12,
+        "ma": {
+          "MA5": 127.88,
+          "MA10": 136.78,
+          "MA20": 143.61,
+          "MA60": 189.93
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "GOOG",
+        "name": "Alphabet (Google)",
+        "symbol": "GOOG",
+        "industry": "Internet Content & Information",
+        "business": "Alphabet Inc. offers various products and platforms in the United States, Europe...",
+        "price": 263.04,
+        "open": 266.09,
+        "high": 271.56,
+        "low": 262.99,
+        "change_pct": -0.66,
+        "volume": 19639700,
+        "turnover": null,
+        "market_cap": 32338.14,
+        "pe": 13.74,
+        "cash_flow": 11.62,
+        "macd": -7.2776,
+        "macd_signal": -6.7285,
+        "macd_histogram": -1.0982,
+        "rsi": 35.18,
+        "ma": {
+          "MA5": 270.97,
+          "MA10": 279.25,
+          "MA20": 277.74,
+          "MA60": 307.01
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "CRCL",
+        "name": "Circle",
+        "symbol": "CRCL",
+        "industry": "Capital Markets",
+        "business": "Circle Internet Group, Inc. operates as a platform, network, and market infrastr...",
+        "price": 43.35,
+        "open": 44.46,
+        "high": 45.75,
+        "low": 43.1,
+        "change_pct": -1.66,
+        "volume": 7412300,
+        "turnover": null,
+        "market_cap": 111.22,
+        "pe": 26.11,
+        "cash_flow": 2.62,
+        "macd": -6.1346,
+        "macd_signal": -6.7533,
+        "macd_histogram": 1.2372,
+        "rsi": 30.68,
+        "ma": {
+          "MA5": 45.7,
+          "MA10": 46.43,
+          "MA20": 48.71,
+          "MA60": 69.92
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "MP",
+        "name": "MP Materials",
+        "symbol": "MP",
+        "industry": "Other Industrial Metals & Mining",
+        "business": "MP Materials Corp., together with its subsidiaries, produces rare earth material...",
+        "price": 34.0,
+        "open": 34.26,
+        "high": 35.96,
+        "low": 33.0,
+        "change_pct": -3.49,
+        "volume": 8154700,
+        "turnover": null,
+        "market_cap": 60.61,
+        "pe": 122.76,
+        "cash_flow": 4.1,
+        "macd": -0.6965,
+        "macd_signal": -0.5403,
+        "macd_histogram": -0.3124,
+        "rsi": 40.58,
+        "ma": {
+          "MA5": 36.14,
+          "MA10": 37.96,
+          "MA20": 36.84,
+          "MA60": 40.37
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "PLTR",
+        "name": "Palantir",
+        "symbol": "PLTR",
+        "industry": "Software - Infrastructure",
+        "business": "Palantir Technologies Inc. builds and deploys software platforms for the intelli...",
+        "price": 175.89,
+        "open": 179.0,
+        "high": 182.73,
+        "low": 175.78,
+        "change_pct": -2.19,
+        "volume": 16872600,
+        "turnover": null,
+        "market_cap": 4238.07,
+        "pe": 115.72,
+        "cash_flow": 26.52,
+        "macd": 1.8824,
+        "macd_signal": 0.3231,
+        "macd_histogram": 3.1187,
+        "rsi": 50.15,
+        "ma": {
+          "MA5": 181.88,
+          "MA10": 181.11,
+          "MA20": 170.33,
+          "MA60": 182.08
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "NOW",
+        "name": "ServiceNow",
+        "symbol": "NOW",
+        "industry": "Software - Application",
+        "business": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...",
+        "price": 77.99,
+        "open": 76.43,
+        "high": 78.37,
+        "low": 75.52,
+        "change_pct": 3.23,
+        "volume": 22845900,
+        "turnover": null,
+        "market_cap": 809.47,
+        "pe": 56.11,
+        "cash_flow": 57.54,
+        "macd": -8.7354,
+        "macd_signal": -8.9283,
+        "macd_histogram": 0.3858,
+        "rsi": 27.43,
+        "ma": {
+          "MA5": 80.73,
+          "MA10": 84.0,
+          "MA20": 87.92,
+          "MA60": 116.58
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "DDOG",
+        "name": "Datadog",
+        "symbol": "DDOG",
+        "industry": "Software - Application",
+        "business": "Datadog, Inc. operates an observability and security platform for cloud applicat...",
+        "price": 176.0,
+        "open": 165.35,
+        "high": 184.4,
+        "low": 165.35,
+        "change_pct": 6.44,
+        "volume": 6117900,
+        "turnover": null,
+        "market_cap": 635.43,
+        "pe": 244.44,
+        "cash_flow": 10.66,
+        "macd": -8.1536,
+        "macd_signal": -10.733,
+        "macd_histogram": 5.1587,
+        "rsi": 44.96,
+        "ma": {
+          "MA5": 177.89,
+          "MA10": 181.41,
+          "MA20": 173.61,
+          "MA60": 223.34
+        },
+        "main_net_flow": null
+      }
+    ],
+    "crypto": [
+      {
+        "market": "加密货币",
+        "code": "bitcoin",
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "industry": null,
+        "price": 44672,
+        "open": null,
+        "high": 47608,
+        "low": 45101,
+        "change_pct": -5.58,
+        "volume": 23745814779,
+        "turnover": null,
+        "market_cap": 8990.06,
+        "market_cap_rank": 1,
+        "pe": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "etf_inflow": null,
+        "etf_outflow": null,
+        "etf_net_flow": null,
+        "macd": -5021.5953,
+        "macd_signal": -5229.6653,
+        "macd_histogram": 416.1401,
+        "rsi": 28.14,
+        "ma": {
+          "MA5": 46504.52,
+          "MA10": 47096.91,
+          "MA20": 51500.66,
+          "MA60": 66061.56
+        },
+        "main_net_flow": null,
+        "onchain": {
+          "circulating_supply": 20124390.625,
+          "total_supply": 20124390.625,
+          "circ_ratio": null,
+          "price_change_7d": null,
+          "price_change_30d": null,
+          "ath_pct": null,
+          "ath_date": null,
+          "categories": [],
+          "hash_rate": null,
+          "active_addresses": null,
+          "tx_fee_usd": null,
+          "gas_gwei": null,
+          "staking_apr": null,
+          "validators": null
+        }
+      },
+      {
+        "market": "加密货币",
+        "code": "ethereum",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "industry": null,
+        "price": 1371.93,
+        "open": null,
+        "high": 1488.15,
+        "low": 1368.83,
+        "change_pct": -6.8,
+        "volume": 8726702009,
+        "turnover": null,
+        "market_cap": 1677.95,
+        "market_cap_rank": 3,
+        "pe": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "etf_inflow": null,
+        "etf_outflow": null,
+        "etf_net_flow": null,
+        "macd": null,
+        "macd_signal": null,
+        "macd_histogram": null,
+        "rsi": null,
+        "ma": {},
+        "main_net_flow": null,
+        "onchain": {
+          "circulating_supply": 122305508.01795559,
+          "total_supply": 122305508.01795559,
+          "circ_ratio": null,
+          "price_change_7d": null,
+          "price_change_30d": null,
+          "ath_pct": null,
+          "ath_date": null,
+          "categories": [],
+          "hash_rate": null,
+          "active_addresses": null,
+          "tx_fee_usd": null,
+          "gas_gwei": null,
+          "staking_apr": null,
+          "validators": null
+        }
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "35b871d31c",
+      "title": "[播客]独家实拍：我那永远跪着的母亲(11/07 22:10)",
+      "summary": "独家实拍：我那永远跪着的母亲",
+      "link": "http://go.rss.sina.com.cn/redirect.php?url=http://you.video.sina.com.cn/b/16972162-1239095354.html",
+      "source": "rss.sina.com.cn",
+      "published": ""
+    },
+    {
+      "id": "a53b1d0e8c",
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 02:15:00 GMT"
+    },
+    {
+      "id": "19e732a62b",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 01:15:00 GMT"
+    },
+    {
+      "id": "3bc55c26dd",
+      "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+      "summary": "The final tally of his estate reads much like his investment decisions.",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 01:00:00 GMT"
+    },
+    {
+      "id": "e67f856d93",
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "summary": "Oracle’s second-quarter results showed investors that the company is executing quickly on building and bringing data centers online",
+      "link": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 00:07:00 GMT"
+    },
+    {
+      "id": "b5566e7a6e",
+      "title": "A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’",
+      "summary": "Sen. Jeff Merkley’s proposal could extend program’s solvency another 50 years, one analysis says",
+      "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Mon, 14 Dec 2026 22:12:00 GMT"
+    },
+    {
+      "id": "d2e4f24de9",
+      "title": "Why this stock-market correction still hasn’t hit bottom",
+      "summary": "A contrarian analysis of stock-market timers’ sentiment indicates things need to get worse before they’ll get better",
+      "link": "https://www.marketwatch.com/story/why-this-stock-market-correction-still-hasnt-hit-bottom-98cd453f?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Mon, 14 Dec 2026 21:59:00 GMT"
+    },
+    {
+      "id": "b7f2580994",
+      "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+      "summary": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S&amp;P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+      "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Mon, 14 Dec 2026 21:52:00 GMT"
+    },
+    {
+      "id": "b0e11cb9f0",
+      "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+      "summary": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+      "link": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Mon, 14 Dec 2026 21:39:00 GMT"
+    },
+    {
+      "id": "32e9099842",
+      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+      "summary": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
+      "link": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Mon, 14 Dec 2026 21:30:00 GMT"
+    },
+    {
+      "id": "c84950d7e5",
+      "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+      "summary": "An analyst cut his estimates for the chip maker’s future revenue as its neocloud partners face challenges with financing.",
+      "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Mon, 14 Dec 2026 21:25:00 GMT"
+    },
+    {
+      "id": "7bb751d436",
+      "title": "Anthropic signs 15-year lease for another Australian data centre",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/australias-macquarie-technology-signs-anthropic-lease-for-7095-million-data-centre-5086095",
+      "source": "www.investing.com",
+      "published": "2026-12-15 04:06:19"
+    },
+    {
+      "id": "7a6bb02058",
+      "title": "Air Industries Group director buys $26,500 in stock",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/air-industries-group-director-buys-26500-in-stock-93CH-5086340",
+      "source": "www.investing.com",
+      "published": "2026-12-15 04:01:18"
+    },
+    {
+      "id": "8f3d0c36cf",
+      "title": "American Shared Hospital Services chairman buys $51,671 in stock",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/american-shared-hospital-services-chairman-buys-51671-in-stock-93CH-5086339",
+      "source": "www.investing.com",
+      "published": "2026-12-15 04:00:56"
+    },
+    {
+      "id": "afa728c702",
+      "title": "Major owner buys $39,658 in Empire Petroleum shares",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/major-owner-buys-39658-in-empire-petroleum-shares-93CH-5086338",
+      "source": "www.investing.com",
+      "published": "2026-12-15 04:00:51"
+    },
+    {
+      "id": "8bf84e5f9f",
+      "title": "C1 fund director Scott A. Reed buys $29,400 in company shares",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/c1-fund-director-scott-a-reed-buys-29400-in-company-shares-93CH-5086337",
+      "source": "www.investing.com",
+      "published": "2026-12-15 04:00:40"
+    },
+    {
+      "id": "ccccbb4e7a",
+      "title": "General Atomics to spend about $600 million to resume Reaper drone production",
+      "summary": "",
+      "link": "https://www.investing.com/news/economy-news/general-atomics-to-spend-about-600-million-to-resume-reaper-drone-production-5086282",
+      "source": "www.investing.com",
+      "published": "2026-12-15 04:00:23"
+    },
+    {
+      "id": "b97253af60",
+      "title": "China’s economy limps towards year-end as trade risks mount",
+      "summary": "",
+      "link": "https://www.investing.com/news/economy-news/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly-5086103",
+      "source": "www.investing.com",
+      "published": "2026-12-15 03:54:47"
+    },
+    {
+      "id": "6b33307dfd",
+      "title": "China’s home prices slide again despite big-city gains",
+      "summary": "",
+      "link": "https://www.investing.com/news/economic-indicators/chinas-new-home-prices-fall-again-in-november-5086100",
+      "source": "www.investing.com",
+      "published": "2026-12-15 03:54:34"
+    },
+    {
+      "id": "a9f41aeb69",
+      "title": "Australian regulators urge financial firms to bolster cyber defences as attacks mount",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount-5086330",
+      "source": "www.investing.com",
+      "published": "2026-12-15 03:48:21"
+    },
+    {
+      "id": "e254441091",
+      "title": "TFS Financial risk chief sells $41,395 in company stock",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/tfs-financial-risk-chief-sells-41395-in-company-stock-93CH-5086329",
+      "source": "www.investing.com",
+      "published": "2026-12-15 03:45:53"
+    }
+  ],
+  "briefing": {
+    "date": "2026-12-14",
+    "update_time": "2026-12-14 13:16:29",
+    "candidate_count": 20,
+    "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-14\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Gravity Linux 正式登陆 M4 Mac，Vulkan 1.4 加持 (来源: HackerNews)\n- **核心干货**：Gravity Linux 发布了面向 Apple M4 芯片的正式版本，原生支持 Vulkan 1.4，同时 M5 发布已箭在弦上。这意味着 Apple Silicon 上的 Linux 生态从\"能跑\"正式迈入\"能打\"阶段——图形栈和硬件加速不再是残缺品。\n- **毒舌/硬核点评**：Apple 辛辛苦苦造芯片，结果最硬核的用法是拿来跑 Linux。M4 的 GPU 被 Vulkan 榨出性能的那一刻，库比蒂诺的产品经理大概在捂脸。\n- **🔗 传送门**：[点击直达原链接](https://gravitylinux.org/blog/m4-release/)\n\n---\n\n### 2. 📌 DeepSeek-v4.1-Flash 悄然上线，API 文档直接更新 (来源: HackerNews)\n- **核心干货**：DeepSeek 没有发布会、没有造势推文，直接在 API 文档里甩出 v4.1-Flash-1214。Flash 系列一贯主打极低推理成本 + 够用的能力，这次迭代大概率继续压缩单位 token 成本，对中小开发者和自部署玩家是实打实的利好。\n- **毒舌/硬核点评**：别人开发布会烧几百万美元讲 PPT，DeepSeek 改个文档版本号就完事了。这种\"闷声发模型\"的风格，才是对同行最狠的嘲讽。\n- **🔗 传送门**：[点击直达原链接](https://api-docs.deepseek.com/zh-cn/updates/)\n\n---\n\n### 3. 📌 Google Antigravity CLI 翻车：25MB 日志写出 287GB 磁盘占用 (来源: HackerNews)\n- **核心干货**：一个仅 25MB 的后台任务日志，Antigravity CLI 在约 3.5 小时内疯狂写入了 287GB 数据——典型的日志轮转/缓冲 bug 导致磁盘被瞬间打爆。Issue 已被顶上 GitHub，暴露了 Google 在开发者工具工程细节上的粗糙。\n- **毒舌/硬核点评**：25MB 变 287GB，膨胀率超过一万倍，这压缩比反向操作得比某些大模型幻觉还离谱。Google 连日志都能写出\"指数级增长\"，不愧是搞 AI 的公司。\n- **🔗 传送门**：[点击直达原链接](https://github.com/google-antigravity/antigravity-cli/issues/1641)\n\n---\n\n### 🗣️ 今日顶男金句\n\"真正的技术护城河，不是发布会上的掌声，而是别人翻你 API 文档时的那句'卧槽，什么时候更新的'。\"",
+    "briefing_items": [
+      {
+        "title": "Gravity Linux 正式登陆 M4 Mac，Vulkan 1.4 加持",
+        "source": "HackerNews",
+        "summary": "Gravity Linux 发布了面向 Apple M4 芯片的正式版本，原生支持 Vulkan 1.4，同时 M5 发布已箭在弦上。这意味着 Apple Silicon 上的 Linux 生态从\"能跑\"正式迈入\"能打\"阶段——图形栈和硬件加速不再是残缺品。",
+        "commentary": "Apple 辛辛苦苦造芯片，结果最硬核的用法是拿来跑 Linux。M4 的 GPU 被 Vulkan 榨出性能的那一刻，库比蒂诺的产品经理大概在捂脸。",
+        "url": "https://gravitylinux.org/blog/m4-release/"
+      },
+      {
+        "title": "DeepSeek-v4.1-Flash 悄然上线，API 文档直接更新",
+        "source": "HackerNews",
+        "summary": "DeepSeek 没有发布会、没有造势推文，直接在 API 文档里甩出 v4.1-Flash-1214。Flash 系列一贯主打极低推理成本 + 够用的能力，这次迭代大概率继续压缩单位 token 成本，对中小开发者和自部署玩家是实打实的利好。",
+        "commentary": "别人开发布会烧几百万美元讲 PPT，DeepSeek 改个文档版本号就完事了。这种\"闷声发模型\"的风格，才是对同行最狠的嘲讽。",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      },
+      {
+        "title": "Google Antigravity CLI 翻车：25MB 日志写出 287GB 磁盘占用",
+        "source": "HackerNews",
+        "summary": "一个仅 25MB 的后台任务日志，Antigravity CLI 在约 3.5 小时内疯狂写入了 287GB 数据——典型的日志轮转/缓冲 bug 导致磁盘被瞬间打爆。Issue 已被顶上 GitHub，暴露了 Google 在开发者工具工程细节上的粗糙。",
+        "commentary": "25MB 变 287GB，膨胀率超过一万倍，这压缩比反向操作得比某些大模型幻觉还离谱。Google 连日志都能写出\"指数级增长\"，不愧是搞 AI 的公司。",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+      }
+    ],
+    "candidates": [
+      {
+        "id": "hn:50880229",
+        "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "summary": "",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "source": "Hacker News",
+        "score": 610,
+        "comments": 289
+      },
+      {
+        "id": "hn:50882876",
+        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+        "summary": "",
+        "url": "https://vurt.org/articles/leaving-canonical/",
+        "source": "Hacker News",
+        "score": 522,
+        "comments": 134
+      },
+      {
+        "id": "hn:50880426",
+        "title": "Ask HN: What are you working on? (December 2026)",
+        "summary": "What are you working on? What have you been curious about lately?",
+        "url": "https://news.ycombinator.com/item?id=50880426",
+        "source": "Hacker News",
+        "score": 321,
+        "comments": 1060
+      },
+      {
+        "id": "hn:50839932",
+        "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+        "summary": "",
+        "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+        "source": "Hacker News",
+        "score": 394,
+        "comments": 174
+      },
+      {
+        "id": "hn:50851402",
+        "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
+        "summary": "",
+        "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "source": "Hacker News",
+        "score": 200,
+        "comments": 132
+      },
+      {
+        "id": "hn:50889013",
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "summary": "",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "source": "Hacker News",
+        "score": 172,
+        "comments": 53
+      },
+      {
+        "id": "lob:fo3c2p",
+        "title": "And now we are Rust",
+        "summary": "",
+        "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+        "source": "Lobste.rs",
+        "score": 68,
+        "comments": 21,
+        "tags": [
+          "release",
+          "rust"
+        ]
+      },
+      {
+        "id": "lob:y0zb5t",
+        "title": "Rust needs to decentralize",
+        "summary": "",
+        "url": "https://jyn.dev/rust-needs-to-decentralize/",
+        "source": "Lobste.rs",
+        "score": 31,
+        "comments": 15,
+        "tags": [
+          "culture",
+          "rust"
+        ]
+      },
+      {
+        "id": "hn:50854572",
+        "title": "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+        "summary": "The concept of the game is figuring out how to guide lasers to their objectives using mirrors and later other mechanics like beam splitters, portals, linked grids and more.<p>The game has an added element of finding the solution that gets every star, which requires using all pieces on the board, and",
+        "url": "https://lasergrid.app/?from=rd-hn2",
+        "source": "Hacker News",
+        "score": 135,
+        "comments": 82
+      },
+      {
+        "id": "lob:uw6jqr",
+        "title": "Stop the STOP CSAM Act",
+        "summary": "",
+        "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+        "source": "Lobste.rs",
+        "score": 84,
+        "comments": 14,
+        "tags": [
+          "law",
+          "privacy"
+        ]
+      },
+      {
+        "id": "hn:50888073",
+        "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+        "summary": "",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+        "source": "Hacker News",
+        "score": 120,
+        "comments": 58
+      },
+      {
+        "id": "lob:6cvngk",
+        "title": "We can do better than realloc",
+        "summary": "",
+        "url": "https://belkadan.com/blog/2026/12/realloc/",
+        "source": "Lobste.rs",
+        "score": 39,
+        "comments": 12,
+        "tags": [
+          "rust"
+        ]
+      },
+      {
+        "id": "rss:3ecb1d3935",
+        "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+        "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts.\n\nThe vulnerability in question is CVE-2026-140097",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+        "source": "Tech RSS",
+        "score": 0
+      },
+      {
+        "id": "lob:sc7ltz",
+        "title": "JXL Art Gallery – JPEG XL",
+        "summary": "",
+        "url": "https://jpegxl.info/art/",
+        "source": "Lobste.rs",
+        "score": 89,
+        "comments": 6,
+        "tags": [
+          "art"
+        ]
+      },
+      {
+        "id": "arxiv:2612.19034v1",
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these",
+        "url": "https://arxiv.org/abs/2612.19034v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV"
+        ],
+        "arxiv_id": "2612.19034v1"
+      },
+      {
+        "id": "lob:byrvks",
+        "title": "A Language For Nobody",
+        "summary": "",
+        "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+        "source": "Lobste.rs",
+        "score": 30,
+        "comments": 9,
+        "tags": [
+          "ai"
+        ]
+      },
+      {
+        "id": "hn:50788156",
+        "title": "Slatedb, Etcd in Rust",
+        "summary": "",
+        "url": "https://github.com/slatedb/slatedb",
+        "source": "Hacker News",
+        "score": 88,
+        "comments": 18
+      },
+      {
+        "id": "arxiv:2612.19030v1",
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws o",
+        "url": "https://arxiv.org/abs/2612.19030v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "arxiv_id": "2612.19030v1"
+      },
+      {
+        "id": "arxiv:2612.19026v1",
+        "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+        "summary": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact ",
+        "url": "https://arxiv.org/abs/2612.19026v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.MA",
+          "cs.AI"
+        ],
+        "arxiv_id": "2612.19026v1"
+      },
+      {
+        "id": "arxiv:2612.19022v1",
+        "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+        "summary": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and comput",
+        "url": "https://arxiv.org/abs/2612.19022v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.AI"
+        ],
+        "arxiv_id": "2612.19022v1"
+      }
+    ],
+    "ai_curated": true
+  },
+  "fear_greed": {
+    "value": 5,
+    "classification": "Extreme Fear",
+    "timestamp": "2026-12-15 00:00:00"
+  }
+}
