@@ -1,223 +1,70 @@
 {
-  "date": "2026-12-15",
-  "update_time": "2026-12-15 09:41:04",
+  "date": "2026-12-16",
+  "update_time": "2026-12-15 19:00:48",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-15\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 DeepSeek-v4.1-Flash-1214 发布 (来源: HackerNews)\n- **核心干货**：DeepSeek 悄无声息甩出 v4.1-Flash，HN 分数直接飙到 2148、评论 905 条——这个热度本身就是情报。Flash 后缀意味着主打推理速度与成本压缩，瞄准的是\"够用就好\"的大规模生产场景，而非刷榜。结合 DeepSeek 一贯的定价策略，这大概率又是一颗往 API 市场扔的深水炸弹。\n- **毒舌/硬核点评**：别人开发布会，DeepSeek 发文档更新页。905 条评论里大概有 300 条在吵架、300 条在问\"什么时候开源权重\"、剩下 300 条已经在算迁移成本了——这就是性价比的暴力美学。\n- **🔗 传送门**：[点击直达原链接](https://api-docs.deepseek.com/zh-cn/updates/)\n\n---\n\n### 2. 📌 Gemini Agent 正式登场 (来源: HackerNews)\n- **核心干货**：Google 把 Gemini 从\"聊天框\"推向\"能替你干活的 Agent\"，这是大模型竞争从\"参数内卷\"转向\"执行力内卷\"的标志性一步。Agent 赛道的核心命题是权限、可靠性与可审计性——Google 想用自家生态（Gmail/Workspace/Android）做护城河，把 Agent 直接插进你的数字生活管道里。\n- **毒舌/硬核点评**：Agent 的终极考验不是 demo 多丝滑，而是它替你点错一封邮件后你敢不敢让它继续碰你的账户。Google 有生态优势，但信任这玩意儿，不是靠发布会喊出来的。\n- **🔗 传送门**：[点击直达原链接](https://gemini.google/overview/agent/)\n\n---\n\n### 3. 📌 用 MacBook 内置运动传感器读取击键 (来源: GitHub)\n- **核心干货**：项目 `keytremor` 证明 MacBook 的加速度传感器能通过键盘敲击产生的微震动反推出你输入了什么——纯侧信道攻击，不需要任何软件权限。这是硬件安全的老命题（类似手机陀螺仪窃听）在新载体上的复活，对远程办公、共享设备场景敲响警钟。\n- **毒舌/硬核点评**：你的电脑不光在听你说话，还在\"感受\"你打字的手抖。物理隔离才是真安全——前提是你别一边打字一边抖腿。\n- **🔗 传送门**：[点击直达原链接](https://github.com/ds-kimi/keytremor)\n\n---\n\n### 🗣️ 今日顶男金句\n**\"模型能力每涨一代，Agent 的翻车现场就华丽一代——能力是乘法，可靠性是除法，而后者总是先归零。\"**",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-16\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 研究员因苹果已读不回，直接公开 iOS 零日漏洞 (来源: HackerNews)\n- **核心干货**：一位安全研究员在向苹果报告漏洞后迟迟未获回应，干脆将 iOS 零日漏洞利用代码以开源形式发布在 GitHub 上。这属于典型的\"协调披露失败\"——厂商拖延，研究员掀桌。对安全社区而言是研究素材，对苹果用户而言是定时炸弹。\n- **毒舌/硬核点评**：苹果的漏洞赏金计划年年吹，真到该回邮件的时候比相亲对象还高冷。这波操作翻译过来就一句话：\"你不修，那大家一起看。\"\n- **🔗 传送门**：[点击直达原链接](https://github.com/lostfnm/hotd0g)\n\n---\n\n### 2. 📌 GPT-6.3 Astra 在视频生成与 3D 建模上\"杀疯了\" (来源: HackerNews)\n- **核心干货**：Simon Willison 实测 GPT-6.3 Astra 后给出极高评价，称其在视频创作和 3D 建模任务上表现\"是个野兽\"。这意味着多模态大模型正从\"能生成\"跨入\"能生产\"阶段——3D 资产管线、短视频制作的工作流可能被直接重构。\n- **毒舌/硬核点评**：每次新模型发布都有人喊\"XX 已死\"，这回轮到 3D 建模师和视频剪辑师集体失眠了。但别急着转行——模型能出活和能出\"能交差的活\"之间，还隔着一百个甲方。\n- **🔗 传送门**：[点击直达原链接](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)\n\n---\n\n### 3. 📌 疑似 AI Agent 六小时攻破 Citrix NetScaler 关键漏洞 (来源: Tech RSS / The Hacker News)\n- **核心干货**：安全厂商 Defused Cyber 披露，一个\"Agentic 威胁行为体\"利用 Citrix NetScaler SVM 的高危漏洞（CVE-2026-141110，CVSS 9.4），在六小时内完成认证绕过并窃取配置。这不是脚本小子的暴力扫描，而是具备自主决策链的 AI 攻击者——攻击从\"自动化\"升级为\"自主化\"。\n- **毒舌/硬核点评**：人类安全团队还在开晨会同步进度，AI Agent 已经把配置打包带走了。以后渗透测试报告的建议栏大概得加一条：\"建议贵司的防御 Agent 比攻击 Agent 跑得快一点。\"\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"AI 不会淘汰你，但一个会用 AI Agent 且比你多睡两小时的人会。问题从来不是工具太强，而是你把自己活成了工具的代理。\"",
   "briefing_items": [
     {
-      "title": "DeepSeek-v4.1-Flash-1214 发布",
+      "title": "研究员因苹果已读不回，直接公开 iOS 零日漏洞",
       "source": "HackerNews",
-      "summary": "DeepSeek 悄无声息甩出 v4.1-Flash，HN 分数直接飙到 2148、评论 905 条——这个热度本身就是情报。Flash 后缀意味着主打推理速度与成本压缩，瞄准的是\"够用就好\"的大规模生产场景，而非刷榜。结合 DeepSeek 一贯的定价策略，这大概率又是一颗往 API 市场扔的深水炸弹。",
-      "commentary": "别人开发布会，DeepSeek 发文档更新页。905 条评论里大概有 300 条在吵架、300 条在问\"什么时候开源权重\"、剩下 300 条已经在算迁移成本了——这就是性价比的暴力美学。",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      "summary": "一位安全研究员在向苹果报告漏洞后迟迟未获回应，干脆将 iOS 零日漏洞利用代码以开源形式发布在 GitHub 上。这属于典型的\"协调披露失败\"——厂商拖延，研究员掀桌。对安全社区而言是研究素材，对苹果用户而言是定时炸弹。",
+      "commentary": "苹果的漏洞赏金计划年年吹，真到该回邮件的时候比相亲对象还高冷。这波操作翻译过来就一句话：\"你不修，那大家一起看。\"",
+      "url": "https://github.com/lostfnm/hotd0g"
     },
     {
-      "title": "Gemini Agent 正式登场",
+      "title": "GPT-6.3 Astra 在视频生成与 3D 建模上\"杀疯了\"",
       "source": "HackerNews",
-      "summary": "Google 把 Gemini 从\"聊天框\"推向\"能替你干活的 Agent\"，这是大模型竞争从\"参数内卷\"转向\"执行力内卷\"的标志性一步。Agent 赛道的核心命题是权限、可靠性与可审计性——Google 想用自家生态（Gmail/Workspace/Android）做护城河，把 Agent 直接插进你的数字生活管道里。",
-      "commentary": "Agent 的终极考验不是 demo 多丝滑，而是它替你点错一封邮件后你敢不敢让它继续碰你的账户。Google 有生态优势，但信任这玩意儿，不是靠发布会喊出来的。",
-      "url": "https://gemini.google/overview/agent/"
+      "summary": "Simon Willison 实测 GPT-6.3 Astra 后给出极高评价，称其在视频创作和 3D 建模任务上表现\"是个野兽\"。这意味着多模态大模型正从\"能生成\"跨入\"能生产\"阶段——3D 资产管线、短视频制作的工作流可能被直接重构。",
+      "commentary": "每次新模型发布都有人喊\"XX 已死\"，这回轮到 3D 建模师和视频剪辑师集体失眠了。但别急着转行——模型能出活和能出\"能交差的活\"之间，还隔着一百个甲方。",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
     },
     {
-      "title": "用 MacBook 内置运动传感器读取击键",
-      "source": "GitHub",
-      "summary": "项目 `keytremor` 证明 MacBook 的加速度传感器能通过键盘敲击产生的微震动反推出你输入了什么——纯侧信道攻击，不需要任何软件权限。这是硬件安全的老命题（类似手机陀螺仪窃听）在新载体上的复活，对远程办公、共享设备场景敲响警钟。",
-      "commentary": "你的电脑不光在听你说话，还在\"感受\"你打字的手抖。物理隔离才是真安全——前提是你别一边打字一边抖腿。",
-      "url": "https://github.com/ds-kimi/keytremor"
+      "title": "疑似 AI Agent 六小时攻破 Citrix NetScaler 关键漏洞",
+      "source": "Tech RSS / The Hacker News",
+      "summary": "安全厂商 Defused Cyber 披露，一个\"Agentic 威胁行为体\"利用 Citrix NetScaler SVM 的高危漏洞（CVE-2026-141110，CVSS 9.4），在六小时内完成认证绕过并窃取配置。这不是脚本小子的暴力扫描，而是具备自主决策链的 AI 攻击者——攻击从\"自动化\"升级为\"自主化\"。",
+      "commentary": "人类安全团队还在开晨会同步进度，AI Agent 已经把配置打包带走了。以后渗透测试报告的建议栏大概得加一条：\"建议贵司的防御 Agent 比攻击 Agent 跑得快一点。\"",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+    },
+    {
+      "quote": "\"AI 不会淘汰你，但一个会用 AI Agent 且比你多睡两小时的人会。问题从来不是工具太强，而是你把自己活成了工具的代理。\""
     }
   ],
   "candidates": [
+    {
+      "id": "hn:50906571",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "summary": "",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "score": 872,
+      "comments": 411
+    },
+    {
+      "id": "hn:50906074",
+      "title": "Ask HN: How do I stop getting dumber",
+      "summary": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "source": "Hacker News",
+      "score": 294,
+      "comments": 247
+    },
     {
       "id": "hn:50899404",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "summary": "",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "source": "Hacker News",
-      "score": 598,
-      "comments": 267
+      "score": 872,
+      "comments": 406
     },
     {
-      "id": "hn:50889013",
-      "title": "DeepSeek-v4.1-Flash-1214",
+      "id": "hn:50903585",
+      "title": "Principles of Loop Engineering",
       "summary": "",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
       "source": "Hacker News",
-      "score": 2148,
-      "comments": 905
-    },
-    {
-      "id": "hn:50893169",
-      "title": "Gemini Agent",
-      "summary": "",
-      "url": "https://gemini.google/overview/agent/",
-      "source": "Hacker News",
-      "score": 529,
-      "comments": 261
-    },
-    {
-      "id": "hn:50896804",
-      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-      "summary": "",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "source": "Hacker News",
-      "score": 324,
-      "comments": 96
-    },
-    {
-      "id": "hn:50897197",
-      "title": "Unauthorized access to the information system of France's Ministry of Finance",
-      "summary": "",
-      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-      "source": "Hacker News",
-      "score": 226,
-      "comments": 57
-    },
-    {
-      "id": "hn:50889233",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "summary": "",
-      "url": "https://status.hashicorp.com",
-      "source": "Hacker News",
-      "score": 636,
-      "comments": 396
-    },
-    {
-      "id": "hn:50895419",
-      "title": "Technical Review at Oxide",
-      "summary": "",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "source": "Hacker News",
-      "score": 363,
-      "comments": 109
-    },
-    {
-      "id": "lob:3dxee8",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Lobste.rs",
-      "score": 39,
-      "comments": 14,
-      "tags": [
-        "go"
-      ]
-    },
-    {
-      "id": "hn:50854178",
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "summary": "",
-      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
-      "source": "Hacker News",
-      "score": 142,
-      "comments": 53
-    },
-    {
-      "id": "lob:emrmni",
-      "title": "Let's Code Like It's 1995",
-      "summary": "",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
-      "source": "Lobste.rs",
-      "score": 72,
-      "comments": 25,
-      "tags": [
-        "web"
-      ]
-    },
-    {
-      "id": "lob:byrvks",
-      "title": "A Language For Nobody",
-      "summary": "",
-      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-      "source": "Lobste.rs",
-      "score": 57,
-      "comments": 19,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "hn:50899866",
-      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "summary": "",
-      "url": "https://taggart-tech.com/edge/",
-      "source": "Hacker News",
-      "score": 102,
-      "comments": 40
-    },
-    {
-      "id": "arxiv:2612.22921v1",
-      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
-      "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually for",
-      "url": "https://arxiv.org/abs/2612.22921v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.22921v1"
-    },
-    {
-      "id": "lob:bbxemn",
-      "title": "horb of the mivvel",
-      "summary": "",
-      "url": "https://dn42.burble.com/additional/horb/",
-      "source": "Lobste.rs",
-      "score": 44,
-      "comments": 6,
-      "tags": [
-        "ai"
-      ]
-    },
-    {
-      "id": "lob:ur8sep",
-      "title": "Cube-root attacks",
-      "summary": "",
-      "url": "https://projectbullrun.org/statements/20261214-cuberoot.html",
-      "source": "Lobste.rs",
-      "score": 33,
-      "comments": 8,
-      "tags": [
-        "cryptography"
-      ]
-    },
-    {
-      "id": "arxiv:2612.22939v1",
-      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-      "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-a",
-      "url": "https://arxiv.org/abs/2612.22939v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.22939v1"
-    },
-    {
-      "id": "lob:mksrel",
-      "title": "What are you doing this week?",
-      "summary": "<p>What are you doing this week? Feel free to share!</p>\n<p>Keep in mind it’s OK to do nothing at all, too.</p>\n",
-      "url": "https://lobste.rs/s/mksrel/what_are_you_doing_this_week",
-      "source": "Lobste.rs",
-      "score": 19,
-      "comments": 26,
-      "tags": [
-        "ask",
-        "programming"
-      ]
-    },
-    {
-      "id": "lob:noud6m",
-      "title": "RUSTSEC-2026-0675: ecdsa: P-521 prehash signing reuses the RFC 6979 nonce and discloses the private key",
-      "summary": "",
-      "url": "https://rustsec.org/advisories/RUSTSEC-2026-0675.html",
-      "source": "Lobste.rs",
-      "score": 9,
-      "comments": 3,
-      "tags": [
-        "cryptography",
-        "rust",
-        "security"
-      ]
+      "score": 429,
+      "comments": 280
     },
     {
       "id": "lob:wmzyo6",
@@ -225,20 +72,157 @@
       "summary": "",
       "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
       "source": "Lobste.rs",
-      "score": 29,
-      "comments": 2,
+      "score": 73,
+      "comments": 24,
       "tags": [
         "virtualization"
       ]
     },
     {
-      "id": "hn:50872804",
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
+      "id": "lob:emrmni",
+      "title": "Let's Code Like It's 1995",
       "summary": "",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+      "source": "Lobste.rs",
+      "score": 85,
+      "comments": 28,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": "hn:50872035",
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "summary": "",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
       "source": "Hacker News",
-      "score": 56,
+      "score": 85,
+      "comments": 64
+    },
+    {
+      "id": "lob:jtfdpl",
+      "title": "MNT Research: AI Policy",
+      "summary": "",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "source": "Lobste.rs",
+      "score": 48,
+      "comments": 6,
+      "tags": [
+        "practices"
+      ]
+    },
+    {
+      "id": "lob:eyhqyo",
+      "title": "RFD 801 Technical Review at Oxide",
+      "summary": "",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "source": "Lobste.rs",
+      "score": 49,
+      "comments": 3,
+      "tags": [
+        "practices"
+      ]
+    },
+    {
+      "id": "hn:50905666",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "score": 134,
+      "comments": 21
+    },
+    {
+      "id": "hn:50905922",
+      "title": "Perplexity: The Browser in the Agent API",
+      "summary": "",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "Hacker News",
+      "score": 65,
       "comments": 35
+    },
+    {
+      "id": "lob:5ma13f",
+      "title": "Haiku Activity & Contract Report, November 2026",
+      "summary": "",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+      "source": "Lobste.rs",
+      "score": 43,
+      "comments": 2,
+      "tags": [
+        "osdev"
+      ]
+    },
+    {
+      "id": "lob:cj2gt3",
+      "title": "apfmt: A Pretty Expressive Rust formatter",
+      "summary": "",
+      "url": "https://spirali.github.io/blog/apfmt/",
+      "source": "Lobste.rs",
+      "score": 24,
+      "comments": 4,
+      "tags": [
+        "rust"
+      ]
+    },
+    {
+      "id": "rss:285f2440a1",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication co",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "hn:50907779",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "summary": "",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "source": "Hacker News",
+      "score": 61,
+      "comments": 17
+    },
+    {
+      "id": "rss:a742a71241",
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "summary": "Article URL: https://kybersql.com/whitepaper\nComments URL: https://news.ycombinator.com/item?id=50907117\nPoints: 19\n# Comments: 3",
+      "url": "https://kybersql.com/whitepaper",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:1e2204b0a4",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remot",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:493731c28c",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.\n\nThe company confirms it worked with I",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "hn:50906767",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "summary": "",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
+      "score": 76,
+      "comments": 20
+    },
+    {
+      "id": "hn:50906148",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "summary": "",
+      "url": "https://github.com/tenderlove/zruby",
+      "source": "Hacker News",
+      "score": 91,
+      "comments": 12
     }
   ],
   "ai_curated": true
