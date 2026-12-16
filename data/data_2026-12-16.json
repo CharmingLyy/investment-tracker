@@ -1,0 +1,813 @@
+{
+  "update_time": "2026-12-16 03:21:14",
+  "stocks": {
+    "a_stocks": [
+      {
+        "market": "A股",
+        "code": "002050",
+        "name": "三花智控",
+        "symbol": "sz.002050",
+        "industry": null,
+        "business": "冷热转换、智能控制的环境热管理解决方案开发，建筑暖通、电器设备和汽车热管理领域的专业化经营。",
+        "price": 34.24,
+        "open": 33.7,
+        "high": 34.78,
+        "low": 33.5,
+        "change_pct": 0.82,
+        "volume": 54129095,
+        "turnover": 18.54,
+        "market_cap": null,
+        "pe": 37.05,
+        "cash_flow": null,
+        "macd": -0.0322,
+        "macd_signal": -0.1209,
+        "macd_histogram": 0.1774,
+        "rsi": 52.52,
+        "ma": {
+          "MA5": 33.76,
+          "MA10": 33.5,
+          "MA20": 33.37,
+          "MA60": 33.85
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "A股",
+        "code": "601727",
+        "name": "上海电气",
+        "symbol": "sh.601727",
+        "industry": null,
+        "business": "新能源及环保设备、高效清洁能源设备、工业装备、现代服务业。",
+        "price": 6.17,
+        "open": 6.26,
+        "high": 6.27,
+        "low": 6.16,
+        "change_pct": -1.75,
+        "volume": 48199690,
+        "turnover": 2.98,
+        "market_cap": null,
+        "pe": 69.28,
+        "cash_flow": null,
+        "macd": 0.0521,
+        "macd_signal": 0.0181,
+        "macd_histogram": 0.0679,
+        "rsi": 51.93,
+        "ma": {
+          "MA5": 6.25,
+          "MA10": 6.2,
+          "MA20": 6.05,
+          "MA60": 6.18
+        },
+        "main_net_flow": null
+      }
+    ],
+    "hk_stocks": [
+      {
+        "market": "港股",
+        "code": "01810",
+        "name": "小米集团-W",
+        "symbol": "01810",
+        "industry": "Consumer Electronics",
+        "business": "Xiaomi Corporation, an investment holding company, engages in the development an...",
+        "price": 24.72,
+        "open": 24.94,
+        "high": 24.94,
+        "low": 24.36,
+        "change_pct": -1.51,
+        "volume": 32686975,
+        "turnover": null,
+        "market_cap": 6355.22,
+        "pe": 17.78,
+        "cash_flow": 360.82,
+        "macd": -0.819,
+        "macd_signal": -0.7772,
+        "macd_histogram": -0.0837,
+        "rsi": 41.35,
+        "ma": {
+          "MA5": 24.68,
+          "MA10": 24.57,
+          "MA20": 25.71,
+          "MA60": 26.57
+        },
+        "main_net_flow": null
+      }
+    ],
+    "us_stocks": [
+      {
+        "market": "美股",
+        "code": "NVDA",
+        "name": "NVIDIA",
+        "symbol": "NVDA",
+        "industry": "Semiconductors",
+        "business": "NVIDIA Corporation operates as a data center scale AI infrastructure company in ...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 296020776,
+        "turnover": null,
+        "market_cap": 28612.8,
+        "pe": 12.81,
+        "cash_flow": 773.38,
+        "macd": -15.2119,
+        "macd_signal": -14.9374,
+        "macd_histogram": -0.549,
+        "rsi": 31.12,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "GOOG",
+        "name": "Alphabet (Google)",
+        "symbol": "GOOG",
+        "industry": "Internet Content & Information",
+        "business": "Alphabet Inc. offers various products and platforms in the United States, Europe...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 19760845,
+        "turnover": null,
+        "market_cap": 31831.62,
+        "pe": 13.52,
+        "cash_flow": 11.62,
+        "macd": -7.2778,
+        "macd_signal": -6.8386,
+        "macd_histogram": -0.8784,
+        "rsi": 35.18,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "CRCL",
+        "name": "Circle",
+        "symbol": "CRCL",
+        "industry": "Capital Markets",
+        "business": "Circle Internet Group, Inc. operates as a platform, network, and market infrastr...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 13677821,
+        "turnover": null,
+        "market_cap": 104.6,
+        "pe": 24.56,
+        "cash_flow": 2.62,
+        "macd": -6.1344,
+        "macd_signal": -6.6292,
+        "macd_histogram": 0.9896,
+        "rsi": 30.69,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "MP",
+        "name": "MP Materials",
+        "symbol": "MP",
+        "industry": "Other Industrial Metals & Mining",
+        "business": "MP Materials Corp., together with its subsidiaries, produces rare earth material...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 6731867,
+        "turnover": null,
+        "market_cap": 59.15,
+        "pe": 119.8,
+        "cash_flow": 4.1,
+        "macd": -0.6964,
+        "macd_signal": -0.5714,
+        "macd_histogram": -0.25,
+        "rsi": 40.58,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "PLTR",
+        "name": "Palantir",
+        "symbol": "PLTR",
+        "industry": "Software - Infrastructure",
+        "business": "Palantir Technologies Inc. builds and deploys software platforms for the intelli...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 12618027,
+        "turnover": null,
+        "market_cap": 4287.94,
+        "pe": 117.08,
+        "cash_flow": 26.52,
+        "macd": 1.8825,
+        "macd_signal": 0.6351,
+        "macd_histogram": 2.4949,
+        "rsi": 50.15,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "NOW",
+        "name": "ServiceNow",
+        "symbol": "NOW",
+        "industry": "Software - Application",
+        "business": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 15622979,
+        "turnover": null,
+        "market_cap": 802.0,
+        "pe": 55.59,
+        "cash_flow": 57.54,
+        "macd": -8.7352,
+        "macd_signal": -8.8894,
+        "macd_histogram": 0.3085,
+        "rsi": 27.43,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "美股",
+        "code": "DDOG",
+        "name": "Datadog",
+        "symbol": "DDOG",
+        "industry": "Software - Application",
+        "business": "Datadog, Inc. operates an observability and security platform for cloud applicat...",
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
+        "volume": 6826655,
+        "turnover": null,
+        "market_cap": 675.26,
+        "pe": 259.76,
+        "cash_flow": 10.66,
+        "macd": -8.1535,
+        "macd_signal": -10.2169,
+        "macd_histogram": 4.1269,
+        "rsi": 44.96,
+        "ma": {
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
+        },
+        "main_net_flow": null
+      }
+    ],
+    "crypto": [
+      {
+        "market": "加密货币",
+        "code": "bitcoin",
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "industry": "Smart Contract Platform",
+        "price": 44783,
+        "open": null,
+        "high": 45936,
+        "low": 43666,
+        "change_pct": -1.19,
+        "volume": 39549522749,
+        "turnover": null,
+        "market_cap": 9012.32,
+        "market_cap_rank": 1,
+        "pe": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "etf_inflow": null,
+        "etf_outflow": null,
+        "etf_net_flow": null,
+        "macd": -4958.888,
+        "macd_signal": -5180.8964,
+        "macd_histogram": 444.0167,
+        "rsi": 29.32,
+        "ma": {
+          "MA5": 45982.31,
+          "MA10": 46890.17,
+          "MA20": 50691.95,
+          "MA60": 65443.69
+        },
+        "main_net_flow": null,
+        "onchain": {
+          "circulating_supply": 20124390.625,
+          "total_supply": 20124390.625,
+          "circ_ratio": 100.0,
+          "price_change_7d": -4.78612,
+          "price_change_30d": -31.24992,
+          "ath_pct": -64.48,
+          "ath_date": null,
+          "categories": [
+            "Smart Contract Platform",
+            "Layer 1 (L1)",
+            "FTX Holdings"
+          ],
+          "hash_rate": null,
+          "active_addresses": null,
+          "tx_fee_usd": null,
+          "gas_gwei": null,
+          "staking_apr": null,
+          "validators": null
+        }
+      },
+      {
+        "market": "加密货币",
+        "code": "ethereum",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "industry": "Smart Contract Platform",
+        "price": 1399.56,
+        "open": null,
+        "high": 1417.79,
+        "low": 1353.79,
+        "change_pct": 1.21,
+        "volume": 10861107647,
+        "turnover": null,
+        "market_cap": 1711.74,
+        "market_cap_rank": 3,
+        "pe": null,
+        "funding_rate": null,
+        "open_interest": null,
+        "etf_inflow": null,
+        "etf_outflow": null,
+        "etf_net_flow": null,
+        "macd": -112.1478,
+        "macd_signal": -123.2531,
+        "macd_histogram": 22.2106,
+        "rsi": 33.2,
+        "ma": {
+          "MA5": 1417.81,
+          "MA10": 1436.88,
+          "MA20": 1504.42,
+          "MA60": 1897.58
+        },
+        "main_net_flow": null,
+        "onchain": {
+          "circulating_supply": 122305507.9561188,
+          "total_supply": 122305507.9561188,
+          "circ_ratio": 100.0,
+          "price_change_7d": -1.06428,
+          "price_change_30d": -23.3087,
+          "ath_pct": -71.7,
+          "ath_date": null,
+          "categories": [
+            "Smart Contract Platform",
+            "Layer 1 (L1)",
+            "Ethereum Ecosystem"
+          ],
+          "hash_rate": null,
+          "active_addresses": null,
+          "tx_fee_usd": null,
+          "gas_gwei": null,
+          "staking_apr": null,
+          "validators": null
+        }
+      }
+    ]
+  },
+  "news": [
+    {
+      "id": "35b871d31c",
+      "title": "[播客]独家实拍：我那永远跪着的母亲(11/07 22:10)",
+      "summary": "独家实拍：我那永远跪着的母亲",
+      "link": "http://go.rss.sina.com.cn/redirect.php?url=http://you.video.sina.com.cn/b/16972162-1239095354.html",
+      "source": "rss.sina.com.cn",
+      "published": ""
+    },
+    {
+      "id": "a53b1d0e8c",
+      "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+      "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Wed, 16 Dec 2026 02:30:00 GMT"
+    },
+    {
+      "id": "93a7effb3d",
+      "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "summary": "“My career was in finance, so I am savvier than many about money.”",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Wed, 16 Dec 2026 02:15:00 GMT"
+    },
+    {
+      "id": "65b34c8b21",
+      "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
+      "summary": "The final tally of his estate reads much like his investment decisions.",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Wed, 16 Dec 2026 02:00:00 GMT"
+    },
+    {
+      "id": "f4e9ae2a2d",
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "summary": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Wed, 16 Dec 2026 01:35:00 GMT"
+    },
+    {
+      "id": "19e732a62b",
+      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Wed, 16 Dec 2026 00:15:00 GMT"
+    },
+    {
+      "id": "fad02544a8",
+      "title": "Warren Buffett’s will: Radical transparency or TMI?",
+      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 22:48:00 GMT"
+    },
+    {
+      "id": "6d546a3bf2",
+      "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+      "summary": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+      "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 22:30:00 GMT"
+    },
+    {
+      "id": "2afb743adf",
+      "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+      "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
+      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 21:44:00 GMT"
+    },
+    {
+      "id": "72e72881a3",
+      "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+      "summary": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+      "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 21:24:00 GMT"
+    },
+    {
+      "id": "16bfe4c03d",
+      "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "summary": "The drug company expects lower-than-expected sales next year. Its stock is sliding.",
+      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Tue, 15 Dec 2026 21:08:00 GMT"
+    },
+    {
+      "id": "c55dabde7e",
+      "title": "TSMC picks Texas site for $22.6 bln chip plant in Brazos County",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790",
+      "source": "www.investing.com",
+      "published": "2026-12-16 03:02:26"
+    },
+    {
+      "id": "cc24573b73",
+      "title": "Axt CEO Morris Young reports $8.05M stock sales by family members",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/axt-ceo-morris-young-reports-805m-stock-sales-by-family-members-93CH-5088789",
+      "source": "www.investing.com",
+      "published": "2026-12-16 03:01:13"
+    },
+    {
+      "id": "40e0291a42",
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
+      "source": "www.investing.com",
+      "published": "2026-12-16 03:00:18"
+    },
+    {
+      "id": "3e82d2f7e8",
+      "title": "Why is NVIDIA stock falling after-hours today?",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-5088780",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:57:02"
+    },
+    {
+      "id": "1384c6d7ef",
+      "title": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-fires-air-traffic-controllers-for-time-card-fraud-5088110",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:54:15"
+    },
+    {
+      "id": "bd89e58563",
+      "title": "Vail’s proxy fight with hedge fund Oasis drags on, legal challenge likely",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/oasis-says-vail-shareholders-unequivocally-voted-to-elect-chapek-to-board-5088046",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:48:23"
+    },
+    {
+      "id": "11d7466145",
+      "title": "Commercial Vehicle Group director buys $49,000 in stock",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/commercial-vehicle-group-director-buys-49000-in-stock-93CH-5088776",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:45:58"
+    },
+    {
+      "id": "6706bdb361",
+      "title": "Canton Strategic Holdings CEO buys $88,403 in company stock",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/canton-strategic-holdings-ceo-buys-88403-in-company-stock-93CH-5088775",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:45:49"
+    },
+    {
+      "id": "5148f73f4c",
+      "title": "Canton Strategic Holdings COO buys $23,966 in common stock",
+      "summary": "",
+      "link": "https://www.investing.com/news/insider-trading-news/canton-strategic-holdings-coo-buys-23966-in-common-stock-93CH-5088773",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:45:41"
+    },
+    {
+      "id": "354d85a97d",
+      "title": "Australia’s Westpac warns of rising stress among home and business borrowers",
+      "summary": "",
+      "link": "https://www.investing.com/news/economy-news/australias-westpac-warns-of-higher-bad-debt-charges-as-mortgage-stress-rises-5088557",
+      "source": "www.investing.com",
+      "published": "2026-12-16 02:36:20"
+    }
+  ],
+  "briefing": {
+    "date": "2026-12-16",
+    "update_time": "2026-12-15 19:00:48",
+    "candidate_count": 20,
+    "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-16\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 研究员因苹果已读不回，直接公开 iOS 零日漏洞 (来源: HackerNews)\n- **核心干货**：一位安全研究员在向苹果报告漏洞后迟迟未获回应，干脆将 iOS 零日漏洞利用代码以开源形式发布在 GitHub 上。这属于典型的\"协调披露失败\"——厂商拖延，研究员掀桌。对安全社区而言是研究素材，对苹果用户而言是定时炸弹。\n- **毒舌/硬核点评**：苹果的漏洞赏金计划年年吹，真到该回邮件的时候比相亲对象还高冷。这波操作翻译过来就一句话：\"你不修，那大家一起看。\"\n- **🔗 传送门**：[点击直达原链接](https://github.com/lostfnm/hotd0g)\n\n---\n\n### 2. 📌 GPT-6.3 Astra 在视频生成与 3D 建模上\"杀疯了\" (来源: HackerNews)\n- **核心干货**：Simon Willison 实测 GPT-6.3 Astra 后给出极高评价，称其在视频创作和 3D 建模任务上表现\"是个野兽\"。这意味着多模态大模型正从\"能生成\"跨入\"能生产\"阶段——3D 资产管线、短视频制作的工作流可能被直接重构。\n- **毒舌/硬核点评**：每次新模型发布都有人喊\"XX 已死\"，这回轮到 3D 建模师和视频剪辑师集体失眠了。但别急着转行——模型能出活和能出\"能交差的活\"之间，还隔着一百个甲方。\n- **🔗 传送门**：[点击直达原链接](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)\n\n---\n\n### 3. 📌 疑似 AI Agent 六小时攻破 Citrix NetScaler 关键漏洞 (来源: Tech RSS / The Hacker News)\n- **核心干货**：安全厂商 Defused Cyber 披露，一个\"Agentic 威胁行为体\"利用 Citrix NetScaler SVM 的高危漏洞（CVE-2026-141110，CVSS 9.4），在六小时内完成认证绕过并窃取配置。这不是脚本小子的暴力扫描，而是具备自主决策链的 AI 攻击者——攻击从\"自动化\"升级为\"自主化\"。\n- **毒舌/硬核点评**：人类安全团队还在开晨会同步进度，AI Agent 已经把配置打包带走了。以后渗透测试报告的建议栏大概得加一条：\"建议贵司的防御 Agent 比攻击 Agent 跑得快一点。\"\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"AI 不会淘汰你，但一个会用 AI Agent 且比你多睡两小时的人会。问题从来不是工具太强，而是你把自己活成了工具的代理。\"",
+    "briefing_items": [
+      {
+        "title": "研究员因苹果已读不回，直接公开 iOS 零日漏洞",
+        "source": "HackerNews",
+        "summary": "一位安全研究员在向苹果报告漏洞后迟迟未获回应，干脆将 iOS 零日漏洞利用代码以开源形式发布在 GitHub 上。这属于典型的\"协调披露失败\"——厂商拖延，研究员掀桌。对安全社区而言是研究素材，对苹果用户而言是定时炸弹。",
+        "commentary": "苹果的漏洞赏金计划年年吹，真到该回邮件的时候比相亲对象还高冷。这波操作翻译过来就一句话：\"你不修，那大家一起看。\"",
+        "url": "https://github.com/lostfnm/hotd0g"
+      },
+      {
+        "title": "GPT-6.3 Astra 在视频生成与 3D 建模上\"杀疯了\"",
+        "source": "HackerNews",
+        "summary": "Simon Willison 实测 GPT-6.3 Astra 后给出极高评价，称其在视频创作和 3D 建模任务上表现\"是个野兽\"。这意味着多模态大模型正从\"能生成\"跨入\"能生产\"阶段——3D 资产管线、短视频制作的工作流可能被直接重构。",
+        "commentary": "每次新模型发布都有人喊\"XX 已死\"，这回轮到 3D 建模师和视频剪辑师集体失眠了。但别急着转行——模型能出活和能出\"能交差的活\"之间，还隔着一百个甲方。",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      {
+        "title": "疑似 AI Agent 六小时攻破 Citrix NetScaler 关键漏洞",
+        "source": "Tech RSS / The Hacker News",
+        "summary": "安全厂商 Defused Cyber 披露，一个\"Agentic 威胁行为体\"利用 Citrix NetScaler SVM 的高危漏洞（CVE-2026-141110，CVSS 9.4），在六小时内完成认证绕过并窃取配置。这不是脚本小子的暴力扫描，而是具备自主决策链的 AI 攻击者——攻击从\"自动化\"升级为\"自主化\"。",
+        "commentary": "人类安全团队还在开晨会同步进度，AI Agent 已经把配置打包带走了。以后渗透测试报告的建议栏大概得加一条：\"建议贵司的防御 Agent 比攻击 Agent 跑得快一点。\"",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+      },
+      {
+        "quote": "\"AI 不会淘汰你，但一个会用 AI Agent 且比你多睡两小时的人会。问题从来不是工具太强，而是你把自己活成了工具的代理。\""
+      }
+    ],
+    "candidates": [
+      {
+        "id": "hn:50906571",
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "summary": "",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "source": "Hacker News",
+        "score": 872,
+        "comments": 411
+      },
+      {
+        "id": "hn:50906074",
+        "title": "Ask HN: How do I stop getting dumber",
+        "summary": "I&#x27;m a junior dev, and my productivity has gone crazy with new AI developments, but it&#x27;s also just expected growth. How do I make sure I&#x27;m not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in gene",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "source": "Hacker News",
+        "score": 294,
+        "comments": 247
+      },
+      {
+        "id": "hn:50899404",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "summary": "",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "source": "Hacker News",
+        "score": 872,
+        "comments": 406
+      },
+      {
+        "id": "hn:50903585",
+        "title": "Principles of Loop Engineering",
+        "summary": "",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "source": "Hacker News",
+        "score": 429,
+        "comments": 280
+      },
+      {
+        "id": "lob:wmzyo6",
+        "title": "The Apparent End Of The Road For Oracle VirtualBox",
+        "summary": "",
+        "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+        "source": "Lobste.rs",
+        "score": 73,
+        "comments": 24,
+        "tags": [
+          "virtualization"
+        ]
+      },
+      {
+        "id": "lob:emrmni",
+        "title": "Let's Code Like It's 1995",
+        "summary": "",
+        "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
+        "source": "Lobste.rs",
+        "score": 85,
+        "comments": 28,
+        "tags": [
+          "web"
+        ]
+      },
+      {
+        "id": "hn:50872035",
+        "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+        "summary": "",
+        "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+        "source": "Hacker News",
+        "score": 85,
+        "comments": 64
+      },
+      {
+        "id": "lob:jtfdpl",
+        "title": "MNT Research: AI Policy",
+        "summary": "",
+        "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+        "source": "Lobste.rs",
+        "score": 48,
+        "comments": 6,
+        "tags": [
+          "practices"
+        ]
+      },
+      {
+        "id": "lob:eyhqyo",
+        "title": "RFD 801 Technical Review at Oxide",
+        "summary": "",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "source": "Lobste.rs",
+        "score": 49,
+        "comments": 3,
+        "tags": [
+          "practices"
+        ]
+      },
+      {
+        "id": "hn:50905666",
+        "title": "Go Contributions in the LLM Era",
+        "summary": "",
+        "url": "https://go.dev/blog/llm-era",
+        "source": "Hacker News",
+        "score": 134,
+        "comments": 21
+      },
+      {
+        "id": "hn:50905922",
+        "title": "Perplexity: The Browser in the Agent API",
+        "summary": "",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "source": "Hacker News",
+        "score": 65,
+        "comments": 35
+      },
+      {
+        "id": "lob:5ma13f",
+        "title": "Haiku Activity & Contract Report, November 2026",
+        "summary": "",
+        "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026/",
+        "source": "Lobste.rs",
+        "score": 43,
+        "comments": 2,
+        "tags": [
+          "osdev"
+        ]
+      },
+      {
+        "id": "lob:cj2gt3",
+        "title": "apfmt: A Pretty Expressive Rust formatter",
+        "summary": "",
+        "url": "https://spirali.github.io/blog/apfmt/",
+        "source": "Lobste.rs",
+        "score": 24,
+        "comments": 4,
+        "tags": [
+          "rust"
+        ]
+      },
+      {
+        "id": "rss:285f2440a1",
+        "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+        "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication co",
+        "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+        "source": "Tech RSS",
+        "score": 0
+      },
+      {
+        "id": "hn:50907779",
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "summary": "",
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "source": "Hacker News",
+        "score": 61,
+        "comments": 17
+      },
+      {
+        "id": "rss:a742a71241",
+        "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+        "summary": "Article URL: https://kybersql.com/whitepaper\nComments URL: https://news.ycombinator.com/item?id=50907117\nPoints: 19\n# Comments: 3",
+        "url": "https://kybersql.com/whitepaper",
+        "source": "Tech RSS",
+        "score": 0
+      },
+      {
+        "id": "rss:1e2204b0a4",
+        "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+        "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remot",
+        "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+        "source": "Tech RSS",
+        "score": 0
+      },
+      {
+        "id": "rss:493731c28c",
+        "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+        "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.\n\nThe company confirms it worked with I",
+        "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+        "source": "Tech RSS",
+        "score": 0
+      },
+      {
+        "id": "hn:50906767",
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "summary": "",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "source": "Hacker News",
+        "score": 76,
+        "comments": 20
+      },
+      {
+        "id": "hn:50906148",
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "summary": "",
+        "url": "https://github.com/tenderlove/zruby",
+        "source": "Hacker News",
+        "score": 91,
+        "comments": 12
+      }
+    ],
+    "ai_curated": true
+  },
+  "fear_greed": {
+    "value": 6,
+    "classification": "Extreme Fear",
+    "timestamp": "2026-12-16 00:00:00"
+  }
+}
