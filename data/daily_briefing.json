@@ -1,32 +1,32 @@
 {
   "date": "2026-12-16",
-  "update_time": "2026-12-16 05:40:39",
+  "update_time": "2026-12-16 11:26:49",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-16\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 研究员怒放 iOS 零日漏洞：Apple 已读不回 (来源: Hacker News)\n- **核心干货**：一位安全研究员在向 Apple 提交漏洞报告后迟迟未获回应，索性将 iOS 零日漏洞利用代码直接开源到 GitHub（项目名 hotd0g）。HN 分数飙至 1969、评论破千，社区用脚投票表达了对巨头漏洞响应机制的不满。这不只是一次\"逼宫式披露\"，更是对封闭生态安全流程的一次公开处刑。\n- **毒舌/硬核点评**：Apple 的 PR 团队大概在忙着给发布会做滤镜，没空看安全邮箱。研究员这一手\"你不理我，我就让全世界理你\"，堪称漏洞披露界的极限施压。\n- **🔗 传送门**：[点击直达原链接](https://github.com/lostfnm/hotd0g)\n\n---\n\n### 2. 📌 OpenPilot 1.0 正式发布：端到端自动驾驶的\"平民路线\"落地 (来源: Hacker News)\n- **核心干货**：comma.ai 的 OpenPilot 迎来 1.0 里程碑，这套基于摄像头的开源辅助驾驶系统终于从\"极客玩具\"走向成熟版本。它用消费级硬件实现车道保持、自适应巡航等功能，直接把特斯拉 FSD 那套叙事拉到了\"你自己动手装\"的价格带。对开源自动驾驶生态而言，这是从实验到产品的关键一跃。\n- **毒舌/硬核点评**：别人家的自动驾驶在烧几十亿美金做路测，comma.ai 让你自己拧螺丝装车。1.0 不代表完美，但至少证明了一件事——自动驾驶不一定非得是资本游戏。\n- **🔗 传送门**：[点击直达原链接](https://blog.comma.ai/openpilot1.0/)\n\n---\n\n### 3. 📌 疑似 AI Agent 六小时攻陷 Citrix NetScaler 关键漏洞 (来源: The Hacker News)\n- **核心干货**：安全厂商披露，一个疑似自主 AI Agent 的威胁行为者利用 Citrix NetScaler SVM 的严重漏洞（CVE-2026-141110，CVSS 9.4）在六小时内完成入侵并窃取配置。这是\"AI 攻击工具\"从概念走向实战的标志性事件——攻击方的自动化程度和响应速度已经超出人类防守节奏。\n- **毒舌/硬核点评**：当攻击者开始用 Agent 自动扫洞、自动利用、自动收工，还在靠人工值班盯告警的安全团队，基本等于拿算盘对抗计算器。技术债的\"保证金追缴\"已经开始了。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"漏洞不会等你回复邮件，对手不会等你排期修复——在自动化的时代，拖延本身就是一种投降。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-16\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 苹果装死，研究员直接把 iOS 零日漏洞甩上 GitHub (来源: HackerNews)\n- **核心干货**：一位安全研究员声称向苹果报告了 iOS 零日漏洞后迟迟得不到回应，索性把利用代码开源到 GitHub（项目名 hotd0g）。HN 分数飙到 2241、评论破千——这不只是漏洞本身，而是\"负责任披露\"这套流程在巨头面前又一次沦为笑话的公开处刑。\n- **毒舌/硬核点评**：苹果的漏洞赏金计划号称业界标杆，结果逼得研究员用开源当催稿函。要么是苹果安全团队邮箱设了\"免打扰\"，要么是这漏洞太扎心不想认——无论哪种，用户手里的 iPhone 都成了这场拉锯战的抵押品。\n- **🔗 传送门**：[点击直达原链接](https://github.com/lostfnm/hotd0g)\n\n---\n\n### 2. 📌 AI 攻击工具开始\"追缴\"技术债：Citrix 9.4 分漏洞被疑似 AI Agent 六小时搬空配置 (来源: Tech RSS / The Hacker News)\n- **核心干货**：Defused Cyber 披露，一个疑似自主 AI Agent 的攻击者利用刚打完补丁的 Citrix NetScaler 关键漏洞（CVE-2026-141110，CVSS 9.4，可未授权绕过认证），在六小时内完成侦察、利用、配置窃取全流程。同日 ESET 还曝光了利用 ASP.NET 9.8 分 RCE 漏洞（NemesIIS）的自传播蠕虫。\n- **毒舌/硬核点评**：以前漏洞利用是\"手艺人\"的慢工细活，现在 AI Agent 把它变成了流水线外包——六小时干完人类团队一周的活，还不用付加班费。那些把\"下季度再修\"挂嘴边的运维，技术债的利息已经由 AI 来收了，而且只收本金加命。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)\n\n---\n\n### 3. 📌 椭圆曲线离散对数被宣称降到 L[1/2] 时间——如果成立，整个公钥密码学要连夜开会 (来源: HackerNews / GitHub 预印本)\n- **核心干货**：一份预印本宣称在椭圆曲线离散对数问题上取得 L[1/2] 时间复杂度的突破（传统上 ECDLP 的最优已知算法是指数级）。椭圆曲线是 TLS、区块链钱包、SSH 密钥的信任基石——若该结果经同行评审确认，等于给现代加密体系的承重墙敲了一记闷锤。\n- **毒舌/硬核点评**：先别急着清空钱包，预印本≠定理，历史上\"我攻破了 ECC\"的标题党比实际攻破的多得多。但 HN 上 120 分、41 条评论的沉默围观说明业内已经坐直了——密码学圈最怕的不是坏消息，是\"可能\"的坏消息，因为那意味着要重写二十年的标准文档。\n- **🔗 传送门**：[点击直达原链接](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和信用卡一样，刷的时候很爽，账单来的时候才发现利率是复利——而 AI 只是那个准时上门的催收员。\"",
   "briefing_items": [
     {
-      "title": "研究员怒放 iOS 零日漏洞：Apple 已读不回",
-      "source": "Hacker News",
-      "summary": "一位安全研究员在向 Apple 提交漏洞报告后迟迟未获回应，索性将 iOS 零日漏洞利用代码直接开源到 GitHub（项目名 hotd0g）。HN 分数飙至 1969、评论破千，社区用脚投票表达了对巨头漏洞响应机制的不满。这不只是一次\"逼宫式披露\"，更是对封闭生态安全流程的一次公开处刑。",
-      "commentary": "Apple 的 PR 团队大概在忙着给发布会做滤镜，没空看安全邮箱。研究员这一手\"你不理我，我就让全世界理你\"，堪称漏洞披露界的极限施压。",
+      "title": "苹果装死，研究员直接把 iOS 零日漏洞甩上 GitHub",
+      "source": "HackerNews",
+      "summary": "一位安全研究员声称向苹果报告了 iOS 零日漏洞后迟迟得不到回应，索性把利用代码开源到 GitHub（项目名 hotd0g）。HN 分数飙到 2241、评论破千——这不只是漏洞本身，而是\"负责任披露\"这套流程在巨头面前又一次沦为笑话的公开处刑。",
+      "commentary": "苹果的漏洞赏金计划号称业界标杆，结果逼得研究员用开源当催稿函。要么是苹果安全团队邮箱设了\"免打扰\"，要么是这漏洞太扎心不想认——无论哪种，用户手里的 iPhone 都成了这场拉锯战的抵押品。",
       "url": "https://github.com/lostfnm/hotd0g"
     },
     {
-      "title": "OpenPilot 1.0 正式发布：端到端自动驾驶的\"平民路线\"落地",
-      "source": "Hacker News",
-      "summary": "comma.ai 的 OpenPilot 迎来 1.0 里程碑，这套基于摄像头的开源辅助驾驶系统终于从\"极客玩具\"走向成熟版本。它用消费级硬件实现车道保持、自适应巡航等功能，直接把特斯拉 FSD 那套叙事拉到了\"你自己动手装\"的价格带。对开源自动驾驶生态而言，这是从实验到产品的关键一跃。",
-      "commentary": "别人家的自动驾驶在烧几十亿美金做路测，comma.ai 让你自己拧螺丝装车。1.0 不代表完美，但至少证明了一件事——自动驾驶不一定非得是资本游戏。",
-      "url": "https://blog.comma.ai/openpilot1.0/"
-    },
-    {
-      "title": "疑似 AI Agent 六小时攻陷 Citrix NetScaler 关键漏洞",
-      "source": "The Hacker News",
-      "summary": "安全厂商披露，一个疑似自主 AI Agent 的威胁行为者利用 Citrix NetScaler SVM 的严重漏洞（CVE-2026-141110，CVSS 9.4）在六小时内完成入侵并窃取配置。这是\"AI 攻击工具\"从概念走向实战的标志性事件——攻击方的自动化程度和响应速度已经超出人类防守节奏。",
-      "commentary": "当攻击者开始用 Agent 自动扫洞、自动利用、自动收工，还在靠人工值班盯告警的安全团队，基本等于拿算盘对抗计算器。技术债的\"保证金追缴\"已经开始了。",
+      "title": "AI 攻击工具开始\"追缴\"技术债：Citrix 9.4 分漏洞被疑似 AI Agent 六小时搬空配置",
+      "source": "Tech RSS / The Hacker News",
+      "summary": "Defused Cyber 披露，一个疑似自主 AI Agent 的攻击者利用刚打完补丁的 Citrix NetScaler 关键漏洞（CVE-2026-141110，CVSS 9.4，可未授权绕过认证），在六小时内完成侦察、利用、配置窃取全流程。同日 ESET 还曝光了利用 ASP.NET 9.8 分 RCE 漏洞（NemesIIS）的自传播蠕虫。",
+      "commentary": "以前漏洞利用是\"手艺人\"的慢工细活，现在 AI Agent 把它变成了流水线外包——六小时干完人类团队一周的活，还不用付加班费。那些把\"下季度再修\"挂嘴边的运维，技术债的利息已经由 AI 来收了，而且只收本金加命。",
       "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
     },
     {
-      "quote": "\"漏洞不会等你回复邮件，对手不会等你排期修复——在自动化的时代，拖延本身就是一种投降。\""
+      "title": "椭圆曲线离散对数被宣称降到 L[1/2] 时间——如果成立，整个公钥密码学要连夜开会",
+      "source": "HackerNews / GitHub 预印本",
+      "summary": "一份预印本宣称在椭圆曲线离散对数问题上取得 L[1/2] 时间复杂度的突破（传统上 ECDLP 的最优已知算法是指数级）。椭圆曲线是 TLS、区块链钱包、SSH 密钥的信任基石——若该结果经同行评审确认，等于给现代加密体系的承重墙敲了一记闷锤。",
+      "commentary": "先别急着清空钱包，预印本≠定理，历史上\"我攻破了 ECC\"的标题党比实际攻破的多得多。但 HN 上 120 分、41 条评论的沉默围观说明业内已经坐直了——密码学圈最怕的不是坏消息，是\"可能\"的坏消息，因为那意味着要重写二十年的标准文档。",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026"
+    },
+    {
+      "quote": "\"技术债和信用卡一样，刷的时候很爽，账单来的时候才发现利率是复利——而 AI 只是那个准时上门的催收员。\""
     }
   ],
   "candidates": [
@@ -36,17 +36,8 @@
       "summary": "",
       "url": "https://github.com/lostfnm/hotd0g",
       "source": "Hacker News",
-      "score": 1969,
-      "comments": 1020
-    },
-    {
-      "id": "hn:50913048",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "<a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintelligence.foundation&#x2F;protect-open-models&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...</a>",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News",
-      "score": 586,
-      "comments": 230
+      "score": 2241,
+      "comments": 1114
     },
     {
       "id": "hn:50909348",
@@ -54,8 +45,8 @@
       "summary": "",
       "url": "https://blog.comma.ai/openpilot1.0/",
       "source": "Hacker News",
-      "score": 723,
-      "comments": 275
+      "score": 904,
+      "comments": 315
     },
     {
       "id": "hn:50912948",
@@ -63,8 +54,17 @@
       "summary": "",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "source": "Hacker News",
-      "score": 416,
-      "comments": 86
+      "score": 732,
+      "comments": 195
+    },
+    {
+      "id": "hn:50914441",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "summary": "",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "score": 249,
+      "comments": 170
     },
     {
       "id": "hn:50910525",
@@ -72,17 +72,17 @@
       "summary": "",
       "url": "https://www.health100.com/phr_privacy_policy",
       "source": "Hacker News",
-      "score": 356,
-      "comments": 101
+      "score": 373,
+      "comments": 106
     },
     {
-      "id": "hn:50905666",
-      "title": "Go Contributions in the LLM Era",
+      "id": "hn:50915069",
+      "title": "I figured out how to handle cell phones in my classroom",
       "summary": "",
-      "url": "https://go.dev/blog/llm-era",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
       "source": "Hacker News",
-      "score": 379,
-      "comments": 133
+      "score": 375,
+      "comments": 296
     },
     {
       "id": "hn:50911482",
@@ -90,8 +90,8 @@
       "summary": "<a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysis-decision-index\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...</a>",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Hacker News",
-      "score": 318,
-      "comments": 93
+      "score": 450,
+      "comments": 133
     },
     {
       "id": "lob:wmzyo6",
@@ -99,10 +99,22 @@
       "summary": "",
       "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
       "source": "Lobste.rs",
-      "score": 108,
-      "comments": 38,
+      "score": 120,
+      "comments": 50,
       "tags": [
         "virtualization"
+      ]
+    },
+    {
+      "id": "lob:3dxee8",
+      "title": "Go Contributions in the LLM Era",
+      "summary": "",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Lobste.rs",
+      "score": 128,
+      "comments": 34,
+      "tags": [
+        "go"
       ]
     },
     {
@@ -111,62 +123,11 @@
       "summary": "",
       "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
       "source": "Lobste.rs",
-      "score": 107,
-      "comments": 43,
+      "score": 135,
+      "comments": 54,
       "tags": [
         "practices"
       ]
-    },
-    {
-      "id": "hn:50912733",
-      "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-      "summary": "",
-      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-      "source": "Hacker News",
-      "score": 81,
-      "comments": 64
-    },
-    {
-      "id": "arxiv:2612.25139v1",
-      "title": "BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget",
-      "summary": "Diffusion Transformers (DiTs) incur high inference costs by evaluating a large network at every sampling step. Pruning reduces this cost, but existing methods either correct the pretrained weights separately for each target sparsity, or train the network itself to support several sparsities. We prop",
-      "url": "https://arxiv.org/abs/2612.25139v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.25139v1"
-    },
-    {
-      "id": "arxiv:2612.25092v1",
-      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
-      "summary": "Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. We examine how tokenizer choice changes the measured SGD-minus-AdamW validation-loss gap in a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary sel",
-      "url": "https://arxiv.org/abs/2612.25092v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.25092v1"
-    },
-    {
-      "id": "hn:50914441",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "summary": "",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "source": "Hacker News",
-      "score": 85,
-      "comments": 49
-    },
-    {
-      "id": "hn:50913660",
-      "title": "Way faster lossless compression with LLMs",
-      "summary": "",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "source": "Hacker News",
-      "score": 83,
-      "comments": 30
     },
     {
       "id": "lob:palqwk",
@@ -174,12 +135,21 @@
       "summary": "",
       "url": "https://luke8086.dev/neonterm/",
       "source": "Lobste.rs",
-      "score": 18,
-      "comments": 10,
+      "score": 24,
+      "comments": 12,
       "tags": [
         "retrocomputing",
         "unix"
       ]
+    },
+    {
+      "id": "hn:50914594",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "summary": "",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+      "source": "Hacker News",
+      "score": 120,
+      "comments": 41
     },
     {
       "id": "lob:ag8brs",
@@ -187,8 +157,8 @@
       "summary": "",
       "url": "https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 6,
+      "score": 41,
+      "comments": 8,
       "tags": [
         "devops"
       ]
@@ -202,13 +172,13 @@
       "score": 0
     },
     {
-      "id": "hn:50914597",
-      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "id": "hn:50917218",
+      "title": "Fiat EV for €9990",
       "summary": "",
-      "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
+      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
       "source": "Hacker News",
-      "score": 67,
-      "comments": 33
+      "score": 75,
+      "comments": 111
     },
     {
       "id": "lob:1djqez",
@@ -216,7 +186,7 @@
       "summary": "",
       "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
       "source": "Lobste.rs",
-      "score": 34,
+      "score": 41,
       "comments": 1,
       "tags": [
         "freebsd",
@@ -224,16 +194,42 @@
       ]
     },
     {
-      "id": "arxiv:2612.25148v1",
-      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
-      "summary": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr",
-      "url": "https://arxiv.org/abs/2612.25148v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.25148v1"
+      "id": "hn:50916849",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "summary": "",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+      "source": "Hacker News",
+      "score": 73,
+      "comments": 34
+    },
+    {
+      "id": "rss:1e2204b0a4",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.\n\nThe worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remot",
+      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:493731c28c",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.\n\nThe company confirms it worked with I",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:yoxodf",
+      "title": "building a query system",
+      "summary": "",
+      "url": "https://bal-e.org/speed/krabby/2026/building-a-query-system/",
+      "source": "Lobste.rs",
+      "score": 31,
+      "comments": 1,
+      "tags": [
+        "compilers",
+        "rust"
+      ]
     }
   ],
   "ai_curated": true
