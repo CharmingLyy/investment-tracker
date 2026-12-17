@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>📊 投资观察面板 | 2026-12-17 14:47 UTC+8 (北京时间)</title>
+    <title>📊 投资观察面板 | 2026-12-17 17:52 UTC+8 (北京时间)</title>
     <style>
         /* ===== 全局样式 ===== */
         :root {
@@ -529,7 +529,7 @@
                     <span>港股 <span class="status-dot open"></span></span>
                     <span>美股 <span class="status-dot open"></span></span>
                 </div>
-                <span class="update-badge">🕐 更新: 2026-12-17 14:47 UTC+8 (北京时间)</span>
+                <span class="update-badge">🕐 更新: 2026-12-17 17:52 UTC+8 (北京时间)</span>
             </div>
         </div>
     </header>
@@ -563,8 +563,8 @@
             </div>
             <div class="summary-card">
                 <div class="card-label">🔴 今日下跌</div>
-                <div class="card-value down">2</div>
-                <div class="card-sub">占比 16.7%</div>
+                <div class="card-value down">1</div>
+                <div class="card-sub">占比 8.3%</div>
             </div>
             
             
@@ -588,7 +588,7 @@
         <section class="market-section">
             <div class="section-header">
                 <h2>🗞️ 每日硬核情报简报</h2>
-                <span class="section-badge" style="background: rgba(139,92,246,0.15); color: var(--accent-purple);">2026-12-17</span>
+                <span class="section-badge" style="background: rgba(139,92,246,0.15); color: var(--accent-purple);">2026-12-18</span>
                 
                 <span style="font-size:0.7rem;color:var(--accent-green);margin-left:4px;">🤖 AI策展</span>
                 
@@ -599,18 +599,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#1</span>
-                        <span class="briefing-source-tag">HackerNews / 安全新闻</span>
+                        <span class="briefing-source-tag">Lobste.rs / The Hacker News</span>
                     </div>
                     <a href="https://seclists.org/oss-sec/2026/q4/1214" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 Linux &#34;Dirty Wrap&#34; 提权漏洞：从 v4.20 起全线沦陷</div>
+                        <div class="briefing-title">📌 Linux 内核史诗级提权漏洞 &#34;Dirty Wrap&#34;</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">一个名为 &#34;Dirty Wrap&#34; 的 Linux 内核漏洞（CVE-2026-145930）影响自 v4.20 以来的几乎所有内核版本，问题出在 kTLS 子系统。普通本地用户可借此直接拿到 root 权限，研究者在特定条件下还用它实现了 Docker 容器逃逸到宿主机。各大发行版无一幸免。</div>
+                        <div class="briefing-text">CVE-2026-145930，一个藏在 kTLS 子系统里的本地提权漏洞，影响从 2018 年的 v4.20 到 v7.4-rc6 的几乎所有内核版本，覆盖各大主流发行版。未授权本地用户可直接拿 root，特定条件下还能从 Docker 容器逃逸到宿主机。跨度八年、全版本沦陷，这不是补丁能救的，是内核代码审计的一记响亮耳光。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">Linux 内核的安全通告现在比发版日志还勤快。你以为容器隔离是铜墙铁壁，结果人家一根&#34;脏卷&#34;就把你从沙盒里卷到了宿主机 root shell。运维兄弟们，今天别摸鱼了，先打补丁。</div>
+                        <div class="briefing-text briefing-commentary">八年了，kTLS 躺在内核里没人细看，现在一次性把所有人的 root 权限和容器隔离信仰一起打碎。建议运维今晚别睡了，补丁打完再谈&#34;零信任&#34;。</div>
                     </div>
                 </div>
                 
@@ -619,18 +619,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#2</span>
-                        <span class="briefing-source-tag">HackerNews</span>
+                        <span class="briefing-source-tag">Hacker News</span>
                     </div>
-                    <a href="https://news.ycombinator.com/item?id=50927980" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 加拿大通过 C-22 法案：政府可强制企业内置监控后门</div>
+                    <a href="https://opencode.ai/changelog/v2.6.0" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 OpenCode 抛弃 Electron 转投原生 Rust：快 100 倍，内存 40MB</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">加拿大议会通过 Bill C-22，据加拿大公民自由协会的说法，该法案允许政府命令任何数字服务——聊天应用、智能家居设备、你的手机和笔记本——在无司法授权的情况下内置监控工具，企业还可能被强制持续追踪用户。HN 上炸出 869 分、351 条评论，Windscribe 等公司已宣布撤离加拿大。</div>
+                        <div class="briefing-text">OpenCode v2.6.0 彻底砍掉 Electron，用原生 Rust 重写，宣称性能提升最高 100 倍、内存占用压到 40MB。对一个开发者工具来说，这是把&#34;网页套壳&#34;的懒政直接扔进垃圾桶——启动快、内存省、体验回到桌面应用该有的样子。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">这法案翻译成人话就是：&#34;为了你的安全，请把你的隐私交出来，谢谢配合。&#34; VPN 厂商用脚投票跑路，比任何公关声明都诚实。下一个&#34;数据避风港&#34;在哪，自己掂量。</div>
+                        <div class="briefing-text briefing-commentary">Electron 的&#34;一次编写、到处卡顿&#34;终于又少了一个信徒。100 倍这个数字大概只在某个微基准里成立，但方向对了：桌面软件就该是桌面软件，不是塞进浏览器的网页。</div>
                     </div>
                 </div>
                 
@@ -639,18 +639,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#3</span>
-                        <span class="briefing-source-tag">HackerNews</span>
+                        <span class="briefing-source-tag">Hacker News</span>
                     </div>
-                    <a href="https://redis.io/blog/security-incident-redis-development-systems-122026/" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 Redis 确认被入侵：26 个客户数据库的 8.4MB 备份遭窃</div>
+                    <a href="https://news.ycombinator.com/item?id=50927980" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 加拿大通过 C-22 隐私毁灭法案，企业开始用脚投票</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">Redis 官方确认发生安全事件，攻击者从其开发系统中窃取了覆盖 26 个客户数据库、总计 8.4MB 的备份数据。作为内存数据库领域的事实标准，Redis 被大量生产环境依赖，这次事件暴露的是开发/运维链条上的薄弱环节，而非产品本身被攻破。</div>
+                        <div class="briefing-text">Bill C-22 已在加拿大通过，据加拿大公民自由协会说法，政府可下令任何数字服务——聊天软件、智能家居、笔记本、手机——在无司法授权的情况下内置监控工具，企业还可能被强制持续追踪用户。HN 上 2336 分、941 条评论，讨论热度说明这不只是加拿大人的事，而是全球隐私与合规格局的一次震荡。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">又是&#34;开发系统&#34;背锅。数据量只有 8.4MB，听上去不多，但那是 26 个客户的生产备份——备份文件从来不是问题，问题是它们为什么躺在开发环境里裸奔。安全团队和开发团队的边界，往往就是攻击者的入口。</div>
+                        <div class="briefing-text briefing-commentary">把&#34;后门合法化&#34;写进法律，还指望科技公司留下？企业离开不是因为爱国情怀，是因为合规成本和用户信任一起归零。加拿大这波操作，堪称给本国科技业写了一封分手信。</div>
                     </div>
                 </div>
                 
@@ -791,10 +791,10 @@
                             </td>
                             <td><span class="stock-industry">Consumer Electronics</span></td>
                             <td><span class="stock-business" title="Xiaomi Corporation, an investment holding company, engages in the development an...">Xiaomi Corporation, an investment holding company, engages in the development an...</span></td>
-                            <td class="price">HK$24.16</td>
+                            <td class="price">HK$nan</td>
                             <td>
                                 <span class="change-badge negative">
-                                    -1.95%
+                                    nan%
                                 </span>
                             </td>
                             <td>6211.26</td>
@@ -803,13 +803,13 @@
                                 360.82
                             </td>
                             <td class="indicator bearish">
-                                -0.8385
+                                -0.8254
                             </td>
                             <td class="indicator bearish">
-                                38.38
+                                40.93
                             </td>
-                            <td>24.64</td>
-                            <td>25.48</td>
+                            <td>None</td>
+                            <td>None</td>
                         </tr>
                         
                     </tbody>
@@ -852,25 +852,25 @@
                             </td>
                             <td><span class="stock-industry">Semiconductors</span></td>
                             <td><span class="stock-business" title="NVIDIA Corporation operates as a data center scale AI infrastructure company in ...">NVIDIA Corporation operates as a data center scale AI infrastructure company in ...</span></td>
-                            <td class="price">$134.23</td>
+                            <td class="price">$135.94</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +8.88%
+                                    +10.27%
                                 </span>
                             </td>
-                            <td>32214.6</td>
-                            <td>14.42</td>
+                            <td>32625.05</td>
+                            <td>14.6</td>
                             <td class="up">
                                 773.38
                             </td>
                             <td class="indicator bearish">
-                                -13.9372
+                                -13.8008
                             </td>
                             <td class="indicator bearish">
-                                41.58
+                                42.72
                             </td>
-                            <td>125.58</td>
-                            <td>139.36</td>
+                            <td>125.92</td>
+                            <td>139.44</td>
                         </tr>
                         
                         <tr>
@@ -880,25 +880,25 @@
                             </td>
                             <td><span class="stock-industry">Internet Content &amp; Information</span></td>
                             <td><span class="stock-business" title="Alphabet Inc. offers various products and platforms in the United States, Europe...">Alphabet Inc. offers various products and platforms in the United States, Europe...</span></td>
-                            <td class="price">$269.9</td>
+                            <td class="price">$274.11</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +3.03%
+                                    +4.64%
                                 </span>
                             </td>
-                            <td>33181.5</td>
-                            <td>14.09</td>
+                            <td>33698.47</td>
+                            <td>14.31</td>
                             <td class="up">
                                 11.62
                             </td>
                             <td class="indicator bearish">
-                                -7.8526
+                                -7.5171
                             </td>
                             <td class="indicator bearish">
-                                42.95
+                                46.03
                             </td>
-                            <td>263.72</td>
-                            <td>275.4</td>
+                            <td>264.57</td>
+                            <td>275.61</td>
                         </tr>
                         
                         <tr>
@@ -908,25 +908,25 @@
                             </td>
                             <td><span class="stock-industry">Capital Markets</span></td>
                             <td><span class="stock-business" title="Circle Internet Group, Inc. operates as a platform, network, and market infrastr...">Circle Internet Group, Inc. operates as a platform, network, and market infrastr...</span></td>
-                            <td class="price">$43.23</td>
+                            <td class="price">$44.42</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +6.19%
+                                    +9.1%
                                 </span>
                             </td>
-                            <td>110.91</td>
-                            <td>26.04</td>
+                            <td>113.95</td>
+                            <td>26.76</td>
                             <td class="up">
                                 2.62
                             </td>
                             <td class="indicator bearish">
-                                -5.8909
+                                -5.7964
                             </td>
                             <td class="indicator bearish">
-                                34.41
+                                37.06
                             </td>
-                            <td>42.43</td>
-                            <td>46.67</td>
+                            <td>42.67</td>
+                            <td>46.73</td>
                         </tr>
                         
                         <tr>
@@ -936,25 +936,25 @@
                             </td>
                             <td><span class="stock-industry">Other Industrial Metals &amp; Mining</span></td>
                             <td><span class="stock-business" title="MP Materials Corp., together with its subsidiaries, produces rare earth material...">MP Materials Corp., together with its subsidiaries, produces rare earth material...</span></td>
-                            <td class="price">$33.87</td>
+                            <td class="price">$33.17</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +4.15%
+                                    +2.01%
                                 </span>
                             </td>
-                            <td>60.38</td>
-                            <td>122.29</td>
+                            <td>59.14</td>
+                            <td>119.78</td>
                             <td class="up">
                                 4.1
                             </td>
                             <td class="indicator bearish">
-                                -1.2267
+                                -1.2821
                             </td>
                             <td class="indicator bearish">
-                                41.97
+                                39.78
                             </td>
-                            <td>33.76</td>
-                            <td>36.48</td>
+                            <td>33.62</td>
+                            <td>36.44</td>
                         </tr>
                         
                         <tr>
@@ -964,25 +964,25 @@
                             </td>
                             <td><span class="stock-industry">Software - Infrastructure</span></td>
                             <td><span class="stock-business" title="Palantir Technologies Inc. builds and deploys software platforms for the intelli...">Palantir Technologies Inc. builds and deploys software platforms for the intelli...</span></td>
-                            <td class="price">$190.01</td>
+                            <td class="price">$192.9</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +3.85%
+                                    +5.43%
                                 </span>
                             </td>
-                            <td>4578.29</td>
-                            <td>127.52</td>
+                            <td>4646.77</td>
+                            <td>129.43</td>
                             <td class="up">
                                 26.52
                             </td>
                             <td class="indicator bullish">
-                                2.836
+                                3.0661
                             </td>
                             <td class="indicator bullish">
-                                60.28
+                                61.94
                             </td>
-                            <td>181.33</td>
-                            <td>174.19</td>
+                            <td>181.91</td>
+                            <td>174.34</td>
                         </tr>
                         
                         <tr>
@@ -992,25 +992,25 @@
                             </td>
                             <td><span class="stock-industry">Software - Application</span></td>
                             <td><span class="stock-business" title="ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...">ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...</span></td>
-                            <td class="price">$77.51</td>
+                            <td class="price">$77.86</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +2.11%
+                                    +2.57%
                                 </span>
                             </td>
-                            <td>804.49</td>
-                            <td>55.76</td>
+                            <td>808.1</td>
+                            <td>56.01</td>
                             <td class="up">
                                 57.54
                             </td>
                             <td class="indicator bearish">
-                                -8.3367
+                                -8.3089
                             </td>
                             <td class="indicator bearish">
-                                29.35
+                                30.08
                             </td>
-                            <td>76.85</td>
-                            <td>85.31</td>
+                            <td>76.92</td>
+                            <td>85.33</td>
                         </tr>
                         
                         <tr>
@@ -1020,25 +1020,25 @@
                             </td>
                             <td><span class="stock-industry">Software - Application</span></td>
                             <td><span class="stock-business" title="Datadog, Inc. operates an observability and security platform for cloud applicat...">Datadog, Inc. operates an observability and security platform for cloud applicat...</span></td>
-                            <td class="price">$192.68</td>
+                            <td class="price">$198.45</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +3.42%
+                                    +6.52%
                                 </span>
                             </td>
-                            <td>695.64</td>
-                            <td>267.6</td>
+                            <td>716.49</td>
+                            <td>275.62</td>
                             <td class="up">
                                 10.66
                             </td>
                             <td class="indicator bearish">
-                                -4.2857
+                                -3.8251
                             </td>
                             <td class="indicator bullish">
-                                52.91
+                                55.34
                             </td>
-                            <td>181.47</td>
-                            <td>176.66</td>
+                            <td>182.63</td>
+                            <td>176.95</td>
                         </tr>
                         
                     </tbody>
@@ -1081,13 +1081,13 @@
                                 <span class="stock-code">BTC</span>
                             </td>
                             <td><span class="stock-industry">Smart Contract Platform</span></td>
-                            <td class="price">$45261</td>
+                            <td class="price">$46159</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +3.98%
+                                    +7.58%
                                 </span>
                             </td>
-                            <td>9111.04</td>
+                            <td>9289.96</td>
                             <td>#1</td>
                             <td class="">
                                 -
@@ -1096,19 +1096,19 @@
                                 -
                             </td>
                             <td class="indicator bearish">
-                                -4832.9307
+                                -4761.7552
                             </td>
                             <td class="indicator bearish">
-                                31.69
+                                34.47
                             </td>
                             <td class="down">
-                                -6.0%
+                                -3.0%
                             </td>
                             <td class="down">
-                                -30.4%
+                                -27.5%
                             </td>
                             <td class="down">
-                                -64.1%
+                                -63.4%
                             </td>
                         </tr>
                         
@@ -1118,13 +1118,13 @@
                                 <span class="stock-code">ETH</span>
                             </td>
                             <td><span class="stock-industry">Smart Contract Platform</span></td>
-                            <td class="price">$1442.7</td>
+                            <td class="price">$1490.86</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +7.34%
+                                    +13.18%
                                 </span>
                             </td>
-                            <td>1765.36</td>
+                            <td>1823.38</td>
                             <td>#2</td>
                             <td class="">
                                 -
@@ -1133,19 +1133,19 @@
                                 -
                             </td>
                             <td class="indicator bearish">
-                                -106.9724
+                                -103.1605
                             </td>
                             <td class="indicator bearish">
-                                39.46
+                                43.93
+                            </td>
+                            <td class="up">
+                                +1.3%
                             </td>
                             <td class="down">
-                                -1.9%
+                                -16.1%
                             </td>
                             <td class="down">
-                                -21.1%
-                            </td>
-                            <td class="down">
-                                -70.8%
+                                -69.9%
                             </td>
                         </tr>
                         
@@ -1232,34 +1232,12 @@
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.</div>
-                        <div class="news-summary">The European Central Bank delivered its third interest-rate increase this year to fight high inflation, warning that the energy shock from the Iran war “has proved more persistent” in recent months.</div>
+                    <a href="https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing</div>
+                        <div class="news-summary">Commerce secretary says an indictment is coming “very soon” for former Megaspeed executive Alice Huang.</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:45:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Rand Paul’s new proposal: No Social Security for the children of rich people</div>
-                        <div class="news-summary">The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:43:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">The soup aisle is getting a makeover thanks to America’s unyielding quest for protein</div>
-                        <div class="news-summary">Major food brands are packing healthier ingredients into their soups as they try to turn the category into an all-weather option for protein-hungry consumers.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:31:00 GMT</span>
+                            <span>Thu, 17 Dec 2026 17:47:00 GMT</span>
                         </div>
                     </a>
                 </div>
@@ -1270,40 +1248,18 @@
                         <div class="news-summary">“He’s promised to pay me back in full by the end of March.”</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:30:00 GMT</span>
+                            <span>Thu, 17 Dec 2026 17:45:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.</div>
-                        <div class="news-summary">The average person who misses a retirement withdrawal pays more than $1,000 in IRS penalties that could have been avoided.</div>
+                    <a href="https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t</div>
+                        <div class="news-summary">Broadcom has an opportunity to reverse its severe underperformance, according to an analyst.</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:27:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.</div>
-                        <div class="news-summary">What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing Americans more than a billio</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:09:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules</div>
-                        <div class="news-summary">The Senate Banking Committee’s hearing began at 9 a.m. Eastern.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 14:03:00 GMT</span>
+                            <span>Thu, 17 Dec 2026 16:28:00 GMT</span>
                         </div>
                     </a>
                 </div>
@@ -1311,142 +1267,186 @@
                 <div class="news-card">
                     <a href="https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories" target="_blank" rel="noopener">
                         <div class="news-title">Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll</div>
-                        <div class="news-summary">The social media platform has been ordered to pay the largest fine given under the European Union’s Digital Services Act.</div>
+                        <div class="news-summary">The social-media platform has been ordered to pay the largest fine ever given under the European Union’s Digital Services Act.</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 13:06:00 GMT</span>
+                            <span>Thu, 17 Dec 2026 16:11:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage</div>
-                        <div class="news-summary">Options traders who favor the platform said the outage made it difficult to manage their positions</div>
+                    <a href="https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?</div>
+                        <div class="news-summary">Everyday costs and shorter-term goals make saving for the future difficult for Gen Z and millennials</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 12:17:00 GMT</span>
+                            <span>Thu, 17 Dec 2026 16:00:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?</div>
-                        <div class="news-summary">“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”</div>
+                    <a href="https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">AI boom is driving up the cost of critical U.S. imports at the fastest pace on record</div>
+                        <div class="news-summary">The roots of the current inflation surge trace back to the Trump administration tariffs in 2025 and a spike in oil prices last spring after the start of the war with Iran. Now a historic investment bo</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Thu, 17 Dec 2026 12:15:00 GMT</span>
+                            <span>Thu, 17 Dec 2026 15:57:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/why-is-cipher-digital-stock-surging-today-93CH-5092974" target="_blank" rel="noopener">
-                        <div class="news-title">Why is Cipher Digital stock surging today?</div>
+                    <a href="https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return</div>
+                        <div class="news-summary">Shares of Nvidia climbed on reports of a new Anthropic chip deal along with general semiconductor enthusiasm.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 17 Dec 2026 15:35:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">We planned a trip to Italy on our Social Security budget — and saved hundreds of dollars by using AI</div>
+                        <div class="news-summary">Artificial intelligence helped us hammer out accommodations, transportation, activities, tours and restaurants</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 17 Dec 2026 15:30:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?</div>
+                        <div class="news-summary">“My career was in finance, so I am savvier than many about money.”</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 17 Dec 2026 15:15:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.</div>
+                        <div class="news-summary">The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Thu, 17 Dec 2026 15:10:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/company-news/caredx-inc-stock-hits-52week-high-of-909-usd-93CH-5093238" target="_blank" rel="noopener">
+                        <div class="news-title">Caredx Inc stock hits 52-week high of 90.9 USD</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:43:52</span>
+                            <span>2026-12-17 17:44:16</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231" target="_blank" rel="noopener">
+                        <div class="news-title">BoE rate pause, ECB hike open door to possible policy divergence from Fed</div>
+                        <div class="news-summary"></div>
+                        <div class="news-meta">
+                            <span class="news-source">www.investing.com</span>
+                            <span>2026-12-17 17:43:42</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218" target="_blank" rel="noopener">
+                        <div class="news-title">New York City due to pass safety bill regulating Amazon package deliveries</div>
+                        <div class="news-summary"></div>
+                        <div class="news-meta">
+                            <span class="news-source">www.investing.com</span>
+                            <span>2026-12-17 17:43:27</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236" target="_blank" rel="noopener">
+                        <div class="news-title">Four takeaways from Commerce Secretary Lutnick’s testimony on Nvidia</div>
+                        <div class="news-summary"></div>
+                        <div class="news-meta">
+                            <span class="news-source">www.investing.com</span>
+                            <span>2026-12-17 17:42:59</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/company-news/a10-networks-stock-hits-alltime-high-at-4086-usd-93CH-5093235" target="_blank" rel="noopener">
+                        <div class="news-title">A10 Networks stock hits all-time high at 40.86 USD</div>
+                        <div class="news-summary"></div>
+                        <div class="news-meta">
+                            <span class="news-source">www.investing.com</span>
+                            <span>2026-12-17 17:42:47</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/stock-market-news/fcc-chair-says-disney-diversity-probe-continues-despite-court-ruling-5093234" target="_blank" rel="noopener">
+                        <div class="news-title">FCC chair says Disney diversity probe continues despite court ruling</div>
+                        <div class="news-summary"></div>
+                        <div class="news-meta">
+                            <span class="news-source">www.investing.com</span>
+                            <span>2026-12-17 17:42:44</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
                     <a href="https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253" target="_blank" rel="noopener">
-                        <div class="news-title">ECB raises interest rates again as inflation looks stubborn</div>
+                        <div class="news-title">ECB raises rates and opens door to further hike as inflation rises</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:43:48</span>
+                            <span>2026-12-17 17:37:34</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/exxon-totalenergies-santosapprove-14-billion-investment-for-papua-lng-project-5092973" target="_blank" rel="noopener">
-                        <div class="news-title">Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project</div>
+                    <a href="https://www.investing.com/news/stock-market-news/us-house-votes-overwhelmingly-to-approve-chinese-car-ban-5093220" target="_blank" rel="noopener">
+                        <div class="news-title">US House votes to approve Chinese car ban, sends to Trump</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:43:38</span>
+                            <span>2026-12-17 17:37:01</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/economic-indicators/us-singlefamily-housing-starts-dive-to-612year-low-in-november-5092963" target="_blank" rel="noopener">
-                        <div class="news-title">US single-family housing starts dive to 6-1/2-year low in November</div>
+                    <a href="https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795" target="_blank" rel="noopener">
+                        <div class="news-title">European shares rise as ECB raises rates and BoE springs hold</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:43:19</span>
+                            <span>2026-12-17 17:34:10</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/roth-bullish-on-nxp-semiconductors-sees-20-annual-eps-growth-to-2028-5092972" target="_blank" rel="noopener">
-                        <div class="news-title">Roth bullish on NXP Semiconductors, sees 20% annual EPS growth to 2028</div>
+                    <a href="https://www.investing.com/news/stock-market-news/jeep-maker-stellantis-cash-burn-fuels-investor-fears-of-capital-raise-5093229" target="_blank" rel="noopener">
+                        <div class="news-title">Jeep maker Stellantis cash burn fuels investor fears of capital raise</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:43:10</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909" target="_blank" rel="noopener">
-                        <div class="news-title">Brazilian director’s death at 30 puts mpox outbreak in spotlight</div>
-                        <div class="news-summary"></div>
-                        <div class="news-meta">
-                            <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:43:03</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.investing.com/news/company-news/ingles-markets-stock-hits-52week-low-at-6778-usd-93CH-5092971" target="_blank" rel="noopener">
-                        <div class="news-title">Ingles Markets stock hits 52-week low at 67.78 USD</div>
-                        <div class="news-summary"></div>
-                        <div class="news-meta">
-                            <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:42:54</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/ups-orders-20-boeing-777-freighters-to-support-rising-air-cargo-demand-5092961" target="_blank" rel="noopener">
-                        <div class="news-title">UPS orders 20 Boeing 777 freighters to support rising air cargo demand</div>
-                        <div class="news-summary"></div>
-                        <div class="news-meta">
-                            <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:42:43</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/wall-st-opens-higher-on-chips-boost-lutnick-testimony-in-focus-5092970" target="_blank" rel="noopener">
-                        <div class="news-title">Wall St opens higher on chips boost; Lutnick testimony in focus</div>
-                        <div class="news-summary"></div>
-                        <div class="news-meta">
-                            <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:42:28</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/cipher-digital-jumps-12-on-major-texas-data-center-power-milestone-5092968" target="_blank" rel="noopener">
-                        <div class="news-title">Cipher Digital jumps 12% on major Texas data center power milestone</div>
-                        <div class="news-summary"></div>
-                        <div class="news-meta">
-                            <span class="news-source">www.investing.com</span>
-                            <span>2026-12-17 14:41:53</span>
+                            <span>2026-12-17 17:31:57</span>
                         </div>
                     </a>
                 </div>
@@ -1471,7 +1471,7 @@
 
         // ===== 状态 =====
         var autoRefreshEnabled = localStorage.getItem('auto-refresh') !== 'false';
-        var pageUpdateTime = '2026-12-17 14:47 UTC+8 (北京时间)';  // 页面生成时间
+        var pageUpdateTime = '2026-12-17 17:52 UTC+8 (北京时间)';  // 页面生成时间
         var countdownSeconds = REFRESH_INTERVAL;
         var dataCheckTimer = null;
         var countdownTimer = null;
