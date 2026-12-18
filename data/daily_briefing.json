@@ -1,107 +1,120 @@
 {
-  "date": "2026-12-18",
-  "update_time": "2026-12-18 04:41:16",
+  "date": "2026-12-19",
+  "update_time": "2026-12-18 17:29:23",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-18\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 CVE-2026-145930 \"Dirty Wrap\"：Linux 内核八年老洞，从 4.20 到 7.4-rc6 全线沦陷 (来源: Lobste.rs)\n- **核心干货**：又一个能本地提权的 Linux 内核漏洞，影响范围横跨 2018 年的 v4.20 到最新的 v7.4-rc6，覆盖几乎所有还在服役的生产内核。名字致敬 \"Dirty Pipe/Dirty COW\"，说明这大概率是同类逻辑：一个看似无害的边界处理失误，被精心绕过后直接拿到 root。\n- **毒舌/硬核点评**：Linux 内核每隔几年就要交一次\"我们真的会做代码审计\"的学费。八年前埋的雷，今天才被发现，所谓\"开源更安全\"的前提是——有人真的在读代码。运维的兄弟，今晚别睡了。\n- **🔗 传送门**：[点击直达原链接](https://seclists.org/oss-sec/2026/q4/1214)\n\n---\n\n### 2. 📌 告别 Electron：opencode 把桌面端和 Web 端全迁到自家 Rune 运行时 (来源: Hacker News, 864 分)\n- **核心干货**：opencode v2.6.0 宣布彻底抛弃 Electron，桌面端与 Web 端统一跑在自研的 Rune 运行时上。直击 Electron 的经典痛点——几百 MB 的 Chromium 壳子、内存黑洞和冷启动龟速，用原生渲染换性能与包体。\n- **毒舌/硬核点评**：每次有人宣布\"干掉 Electron\"，开发者群里都像过年，但最后往往活成了\"又一个 Chromium 壳\"。这次能不能真香，就看 Rune 的生态兼容性能不能撑住——毕竟用户不在乎你用什么运行时，只在乎它别卡。\n- **🔗 传送门**：[点击直达原链接](https://opencode.ai/changelog/v2.6.0)\n\n---\n\n### 3. 📌 Magnolia：欧洲上线免费后量子证书颁发机构 (来源: Hacker News, 213 分)\n- **核心干货**：Magnolia 在欧洲运营一个免费的后量子 CA，为网站签发抗量子计算攻击的数字证书。在\"先窃取、后解密\"（harvest now, decrypt later）成为现实威胁的当下，这是把后量子密码学从论文搬进真实 TLS 信任链的关键一步。\n- **毒舌/硬核点评**：量子计算机还没造出来，证书先换上了——这波属于给未来买保险，而且是免费送。问题是：证书免费，但你的旧设备、旧浏览器和一堆不认新算法的中间件，谁来买单？\n- **🔗 传送门**：[点击直达原链接](https://blog.magnolia-ca.eu/hello/)\n\n---\n\n### 🗣️ 今日顶男金句\n\n> \"安全漏洞从不等你准备好，它只等你偷懒。八年的内核老洞告诉我们：技术债不会消失，它只会挑最贵的那天来收账。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-19\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 NoModem – 用 5 美元的 ESP32-S3 跑 LTE，不要 modem 芯片，不要 SIM 卡 (来源: HackerNews)\n- **核心干货**：有人用一颗 5 美元的 ESP32-S3 单片机，靠软件定义无线电的思路直接实现了 LTE 接入——没有专用基带芯片，没有实体 SIM 卡。这等于把蜂窝通信的硬件门槛从\"一颗几十美元的基带+运营商授权\"砍到\"一块乐鑫开发板\"，对 IoT 设备、应急通信和边缘部署来说是实打实的成本结构破坏。\n- **毒舌/硬核点评**：运营商看了想报警，高通看了想涨价。当然，先别急着扔掉你的手机——LTE 协议栈的时序和射频前端不是闹着玩的，但\"能跑通\"本身就是对封闭基带生态的一记耳光。\n- **🔗 传送门**：[点击直达原链接](https://github.com/jonathanmuller/NoModem)\n\n---\n\n### 2. 📌 Mistral 5 Nano and Flash 发布，HN 冲到 1580 分 (来源: HackerNews)\n- **核心干货**：Mistral 一次性放出 Nano 和 Flash 两个型号，主打小体积、高吞吐的推理场景。在 Anthropic、Google 轮番轰炸大模型的当口，Mistral 选择把\"便宜、快、能塞进边缘\"这条线焊死，赌的是推理成本才是真正的战场——毕竟企业不会永远为 benchmark 榜单买单。\n- **毒舌/硬核点评**：当所有人都在比谁的模型更\"大\"时，Mistral 在比谁的模型更\"省\"。1580 分的 HN 热度说明一件事：开发者对\"能自部署、能算得清账单\"的渴望，远大于对又一个聊天玩具的期待。\n- **🔗 传送门**：[点击直达原链接](https://mistral.ai/news/mistral-5/)\n\n---\n\n### 3. 📌 Lies, Damned Lies, and AI Benchmarks——AI 榜单的统计学骗局 (来源: HackerNews)\n- **核心干货**：这篇长文系统拆解了当前 AI benchmark 评估里的统计陷阱：样本量不足、置信区间被无视、选择性汇报、以及\"刷榜\"与\"真实能力\"之间的系统性脱节。它指出很多排行榜上的微小分数差异在统计上根本不显著，却被当成产品迭代的卖点。配合同日 ArXiv 上那篇《Curse of Corpus》对过程奖励模型评估的质疑，构成了一次对\"评测工业\"的合围。\n- **毒舌/硬核点评**：模型厂商最爱发\"我们超越了 SOTA 0.3 个点\"的新闻稿，而统计学教授看完只想说：你这 0.3 个点连噪声都算不上。榜单是营销素材，不是科学结论——记住这句话，能帮你省下不少智商税。\n- **🔗 传送门**：[点击直达原链接](https://hamel.dev/blog/posts/benchmarks/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"别迷信排行榜，排行榜是给投资人看的；你要看的是你自己的账单和延迟。真正的性能，只在生产环境里说实话。\"",
   "briefing_items": [
     {
-      "title": "CVE-2026-145930 \"Dirty Wrap\"：Linux 内核八年老洞，从 4.20 到 7.4-rc6 全线沦陷",
-      "source": "Lobste.rs",
-      "summary": "又一个能本地提权的 Linux 内核漏洞，影响范围横跨 2018 年的 v4.20 到最新的 v7.4-rc6，覆盖几乎所有还在服役的生产内核。名字致敬 \"Dirty Pipe/Dirty COW\"，说明这大概率是同类逻辑：一个看似无害的边界处理失误，被精心绕过后直接拿到 root。",
-      "commentary": "Linux 内核每隔几年就要交一次\"我们真的会做代码审计\"的学费。八年前埋的雷，今天才被发现，所谓\"开源更安全\"的前提是——有人真的在读代码。运维的兄弟，今晚别睡了。",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214"
+      "title": "NoModem – 用 5 美元的 ESP32-S3 跑 LTE，不要 modem 芯片，不要 SIM 卡",
+      "source": "HackerNews",
+      "summary": "有人用一颗 5 美元的 ESP32-S3 单片机，靠软件定义无线电的思路直接实现了 LTE 接入——没有专用基带芯片，没有实体 SIM 卡。这等于把蜂窝通信的硬件门槛从\"一颗几十美元的基带+运营商授权\"砍到\"一块乐鑫开发板\"，对 IoT 设备、应急通信和边缘部署来说是实打实的成本结构破坏。",
+      "commentary": "运营商看了想报警，高通看了想涨价。当然，先别急着扔掉你的手机——LTE 协议栈的时序和射频前端不是闹着玩的，但\"能跑通\"本身就是对封闭基带生态的一记耳光。",
+      "url": "https://github.com/jonathanmuller/NoModem"
     },
     {
-      "title": "告别 Electron：opencode 把桌面端和 Web 端全迁到自家 Rune 运行时",
-      "source": "Hacker News, 864 分",
-      "summary": "opencode v2.6.0 宣布彻底抛弃 Electron，桌面端与 Web 端统一跑在自研的 Rune 运行时上。直击 Electron 的经典痛点——几百 MB 的 Chromium 壳子、内存黑洞和冷启动龟速，用原生渲染换性能与包体。",
-      "commentary": "每次有人宣布\"干掉 Electron\"，开发者群里都像过年，但最后往往活成了\"又一个 Chromium 壳\"。这次能不能真香，就看 Rune 的生态兼容性能不能撑住——毕竟用户不在乎你用什么运行时，只在乎它别卡。",
-      "url": "https://opencode.ai/changelog/v2.6.0"
+      "title": "Mistral 5 Nano and Flash 发布，HN 冲到 1580 分",
+      "source": "HackerNews",
+      "summary": "Mistral 一次性放出 Nano 和 Flash 两个型号，主打小体积、高吞吐的推理场景。在 Anthropic、Google 轮番轰炸大模型的当口，Mistral 选择把\"便宜、快、能塞进边缘\"这条线焊死，赌的是推理成本才是真正的战场——毕竟企业不会永远为 benchmark 榜单买单。",
+      "commentary": "当所有人都在比谁的模型更\"大\"时，Mistral 在比谁的模型更\"省\"。1580 分的 HN 热度说明一件事：开发者对\"能自部署、能算得清账单\"的渴望，远大于对又一个聊天玩具的期待。",
+      "url": "https://mistral.ai/news/mistral-5/"
     },
     {
-      "title": "Magnolia：欧洲上线免费后量子证书颁发机构",
-      "source": "Hacker News, 213 分",
-      "summary": "Magnolia 在欧洲运营一个免费的后量子 CA，为网站签发抗量子计算攻击的数字证书。在\"先窃取、后解密\"（harvest now, decrypt later）成为现实威胁的当下，这是把后量子密码学从论文搬进真实 TLS 信任链的关键一步。",
-      "commentary": "量子计算机还没造出来，证书先换上了——这波属于给未来买保险，而且是免费送。问题是：证书免费，但你的旧设备、旧浏览器和一堆不认新算法的中间件，谁来买单？",
-      "url": "https://blog.magnolia-ca.eu/hello/"
+      "title": "Lies, Damned Lies, and AI Benchmarks——AI 榜单的统计学骗局",
+      "source": "HackerNews",
+      "summary": "这篇长文系统拆解了当前 AI benchmark 评估里的统计陷阱：样本量不足、置信区间被无视、选择性汇报、以及\"刷榜\"与\"真实能力\"之间的系统性脱节。它指出很多排行榜上的微小分数差异在统计上根本不显著，却被当成产品迭代的卖点。配合同日 ArXiv 上那篇《Curse of Corpus》对过程奖励模型评估的质疑，构成了一次对\"评测工业\"的合围。",
+      "commentary": "模型厂商最爱发\"我们超越了 SOTA 0.3 个点\"的新闻稿，而统计学教授看完只想说：你这 0.3 个点连噪声都算不上。榜单是营销素材，不是科学结论——记住这句话，能帮你省下不少智商税。",
+      "url": "https://hamel.dev/blog/posts/benchmarks/"
+    },
+    {
+      "quote": "\"别迷信排行榜，排行榜是给投资人看的；你要看的是你自己的账单和延迟。真正的性能，只在生产环境里说实话。\""
     }
   ],
   "candidates": [
     {
-      "id": "lob:vimp76",
-      "title": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+      "id": "hn:50953208",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
       "summary": "",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "source": "Lobste.rs",
-      "score": 48,
-      "comments": 20,
-      "tags": [
-        "linux",
-        "security"
-      ]
-    },
-    {
-      "id": "hn:50942394",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News",
-      "score": 313,
-      "comments": 90
+      "score": 160,
+      "comments": 51
     },
     {
-      "id": "hn:50942178",
+      "id": "hn:50948647",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "summary": "",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "score": 336,
+      "comments": 141
+    },
+    {
+      "id": "hn:50947153",
+      "title": "The Hacker News community in your city",
+      "summary": "Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments)",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "score": 691,
+      "comments": 244
+    },
+    {
+      "id": "hn:50947421",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "summary": "",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Hacker News",
+      "score": 519,
+      "comments": 142
+    },
+    {
+      "id": "hn:50950000",
+      "title": "IP address retention by ISPs approved in Germany",
+      "summary": "",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "Hacker News",
+      "score": 375,
+      "comments": 278
+    },
+    {
+      "id": "lob:bkiyn5",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
       "summary": "",
       "url": "https://blog.magnolia-ca.eu/hello/",
-      "source": "Hacker News",
-      "score": 213,
-      "comments": 31
+      "source": "Lobste.rs",
+      "score": 184,
+      "comments": 24,
+      "tags": [
+        "cryptography",
+        "merkle-trees",
+        "web"
+      ]
     },
     {
-      "id": "hn:50936183",
-      "title": "Bill C-22's passage is a generational mistake",
-      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "id": "hn:50950472",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "summary": "meet.hn creator here.<p>With meet.hn trending again (https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was &quot;open to the idea long-term&quot;.<p>This w",
+      "url": "https://news.ycombinator.com/item?id=50950472",
       "source": "Hacker News",
-      "score": 1362,
-      "comments": 375
+      "score": 192,
+      "comments": 96
     },
     {
-      "id": "hn:50936753",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "id": "hn:50951711",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
       "summary": "",
-      "url": "https://opencode.ai/changelog/v2.6.0",
+      "url": "https://chalmovsky.com/posts/contabo",
       "source": "Hacker News",
-      "score": 864,
-      "comments": 500
+      "score": 196,
+      "comments": 44
     },
     {
-      "id": "hn:50939439",
-      "title": "1Password autofill leaked name, email and partial card numbers",
+      "id": "hn:50951237",
+      "title": "Long Live Anna's Archive",
       "summary": "",
-      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "url": "https://murugappan.com/long-live-annas-archive/",
       "source": "Hacker News",
-      "score": 388,
-      "comments": 190
-    },
-    {
-      "id": "hn:50934614",
-      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-      "summary": "",
-      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-      "source": "Hacker News",
-      "score": 312,
-      "comments": 322
-    },
-    {
-      "id": "hn:50928360",
-      "title": "Google Search now forcing login after 30 results",
-      "summary": "",
-      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-      "source": "Hacker News",
-      "score": 419,
-      "comments": 239
+      "score": 675,
+      "comments": 194
     },
     {
       "id": "hn:50940325",
@@ -109,83 +122,26 @@
       "summary": "",
       "url": "https://mistral.ai/news/mistral-5/",
       "source": "Hacker News",
-      "score": 1112,
-      "comments": 307
+      "score": 1580,
+      "comments": 374
     },
     {
-      "id": "hn:50924121",
-      "title": "Internet Friends",
-      "summary": "Related: <i>Reflections on xkcd&#x27;s “Internet Friends”</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374</a>",
-      "url": "https://xkcd.com/3338/",
+      "id": "hn:50953587",
+      "title": "Gemini Helium",
+      "summary": "",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
-      "score": 2232,
-      "comments": 450
+      "score": 188,
+      "comments": 138
     },
     {
-      "id": "hn:50938868",
-      "title": "Claude Conjectures",
+      "id": "hn:50953345",
+      "title": "Anthropic's Rattle Language",
       "summary": "",
-      "url": "https://www.anthropic.com/conjectures",
+      "url": "https://github.com/anthropics/rattle",
       "source": "Hacker News",
-      "score": 536,
-      "comments": 316
-    },
-    {
-      "id": "hn:50930817",
-      "title": "Unshredding the Epstein Files",
-      "summary": "<a href=\"https:&#x2F;&#x2F;jmail.world&#x2F;jshred\" rel=\"nofollow\">https:&#x2F;&#x2F;jmail.world&#x2F;jshred</a>",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "source": "Hacker News",
-      "score": 515,
-      "comments": 191
-    },
-    {
-      "id": "lob:0tev1o",
-      "title": "Feed readers have design issues",
-      "summary": "",
-      "url": "https://dynomight.net/feed-readers/",
-      "source": "Lobste.rs",
-      "score": 64,
-      "comments": 30,
-      "tags": [
-        "design"
-      ]
-    },
-    {
-      "id": "hn:50931799",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "summary": "",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "source": "Hacker News",
-      "score": 140,
-      "comments": 64
-    },
-    {
-      "id": "lob:mpr6jg",
-      "title": "The end of Anna's Archive",
-      "summary": "",
-      "url": "https://annas-archive.gl/",
-      "source": "Lobste.rs",
-      "score": 197,
-      "comments": 24,
-      "tags": [
-        "culture"
-      ]
-    },
-    {
-      "id": "lob:m1joiz",
-      "title": "Own Your Phone initiative",
-      "summary": "",
-      "url": "https://www.ownyourphone.org/",
-      "source": "Lobste.rs",
-      "score": 115,
-      "comments": 10,
-      "tags": [
-        "android",
-        "hardware",
-        "law",
-        "security"
-      ]
+      "score": 176,
+      "comments": 111
     },
     {
       "id": "lob:356p4z",
@@ -193,29 +149,72 @@
       "summary": "",
       "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
       "source": "Lobste.rs",
-      "score": 36,
-      "comments": 7,
+      "score": 55,
+      "comments": 14,
       "tags": [
         "linux",
         "virtualization"
       ]
     },
     {
-      "id": "hn:50945279",
-      "title": "Mathocalypse Tracker",
+      "id": "lob:q7ksw3",
+      "title": "Offpunk, an offline-first command-line browser",
       "summary": "",
-      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-      "source": "Hacker News",
-      "score": 93,
-      "comments": 76
+      "url": "https://offpunk.net/index.html",
+      "source": "Lobste.rs",
+      "score": 45,
+      "comments": 11,
+      "tags": [
+        "browsers"
+      ]
     },
     {
-      "id": "rss:5fc6fc4bdc",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were release",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "arxiv:2612.29424v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
+      "url": "https://arxiv.org/abs/2612.29424v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.29424v1"
+    },
+    {
+      "id": "lob:2epvs0",
+      "title": "The ADHD simulator",
+      "summary": "",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "source": "Lobste.rs",
+      "score": 33,
+      "comments": 12,
+      "tags": [
+        "cogsci"
+      ]
+    },
+    {
+      "id": "lob:xqvw36",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "summary": "",
+      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "source": "Lobste.rs",
+      "score": 28,
+      "comments": 11,
+      "tags": [
+        "systemd"
+      ]
+    },
+    {
+      "id": "lob:qfliod",
+      "title": "macOS securityd hands the System keychain master key to any process",
+      "summary": "",
+      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "source": "Lobste.rs",
+      "score": 30,
+      "comments": 3,
+      "tags": [
+        "mac",
+        "security"
+      ]
     },
     {
       "id": "lob:epyska",
@@ -223,11 +222,23 @@
       "summary": "",
       "url": "https://artingh.com/posts/introducing-htc/index.html",
       "source": "Lobste.rs",
-      "score": 61,
-      "comments": 0,
+      "score": 79,
+      "comments": 1,
       "tags": [
         "haskell"
       ]
+    },
+    {
+      "id": "arxiv:2612.29403v1",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a ste",
+      "url": "https://arxiv.org/abs/2612.29403v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.29403v1"
     }
   ],
   "ai_curated": true
