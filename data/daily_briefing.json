@@ -1,29 +1,29 @@
 {
   "date": "2026-12-18",
-  "update_time": "2026-12-17 17:45:36",
+  "update_time": "2026-12-18 04:41:16",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-18\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Linux 内核史诗级提权漏洞 \"Dirty Wrap\" (来源: Lobste.rs / The Hacker News)\n- **核心干货**：CVE-2026-145930，一个藏在 kTLS 子系统里的本地提权漏洞，影响从 2018 年的 v4.20 到 v7.4-rc6 的几乎所有内核版本，覆盖各大主流发行版。未授权本地用户可直接拿 root，特定条件下还能从 Docker 容器逃逸到宿主机。跨度八年、全版本沦陷，这不是补丁能救的，是内核代码审计的一记响亮耳光。\n- **毒舌/硬核点评**：八年了，kTLS 躺在内核里没人细看，现在一次性把所有人的 root 权限和容器隔离信仰一起打碎。建议运维今晚别睡了，补丁打完再谈\"零信任\"。\n- **🔗 传送门**：[点击直达原链接](https://seclists.org/oss-sec/2026/q4/1214)\n\n---\n\n### 2. 📌 OpenCode 抛弃 Electron 转投原生 Rust：快 100 倍，内存 40MB (来源: Hacker News)\n- **核心干货**：OpenCode v2.6.0 彻底砍掉 Electron，用原生 Rust 重写，宣称性能提升最高 100 倍、内存占用压到 40MB。对一个开发者工具来说，这是把\"网页套壳\"的懒政直接扔进垃圾桶——启动快、内存省、体验回到桌面应用该有的样子。\n- **毒舌/硬核点评**：Electron 的\"一次编写、到处卡顿\"终于又少了一个信徒。100 倍这个数字大概只在某个微基准里成立，但方向对了：桌面软件就该是桌面软件，不是塞进浏览器的网页。\n- **🔗 传送门**：[点击直达原链接](https://opencode.ai/changelog/v2.6.0)\n\n---\n\n### 3. 📌 加拿大通过 C-22 隐私毁灭法案，企业开始用脚投票 (来源: Hacker News)\n- **核心干货**：Bill C-22 已在加拿大通过，据加拿大公民自由协会说法，政府可下令任何数字服务——聊天软件、智能家居、笔记本、手机——在无司法授权的情况下内置监控工具，企业还可能被强制持续追踪用户。HN 上 2336 分、941 条评论，讨论热度说明这不只是加拿大人的事，而是全球隐私与合规格局的一次震荡。\n- **毒舌/硬核点评**：把\"后门合法化\"写进法律，还指望科技公司留下？企业离开不是因为爱国情怀，是因为合规成本和用户信任一起归零。加拿大这波操作，堪称给本国科技业写了一封分手信。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=50927980)\n\n---\n\n### 🗣️ 今日顶男金句\n技术债不会消失，它只会像 Dirty Wrap 一样，在第八年的某个深夜连本带利找上门——所以要么今天还债，要么明天被 root。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-18\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 CVE-2026-145930 \"Dirty Wrap\"：Linux 内核八年老洞，从 4.20 到 7.4-rc6 全线沦陷 (来源: Lobste.rs)\n- **核心干货**：又一个能本地提权的 Linux 内核漏洞，影响范围横跨 2018 年的 v4.20 到最新的 v7.4-rc6，覆盖几乎所有还在服役的生产内核。名字致敬 \"Dirty Pipe/Dirty COW\"，说明这大概率是同类逻辑：一个看似无害的边界处理失误，被精心绕过后直接拿到 root。\n- **毒舌/硬核点评**：Linux 内核每隔几年就要交一次\"我们真的会做代码审计\"的学费。八年前埋的雷，今天才被发现，所谓\"开源更安全\"的前提是——有人真的在读代码。运维的兄弟，今晚别睡了。\n- **🔗 传送门**：[点击直达原链接](https://seclists.org/oss-sec/2026/q4/1214)\n\n---\n\n### 2. 📌 告别 Electron：opencode 把桌面端和 Web 端全迁到自家 Rune 运行时 (来源: Hacker News, 864 分)\n- **核心干货**：opencode v2.6.0 宣布彻底抛弃 Electron，桌面端与 Web 端统一跑在自研的 Rune 运行时上。直击 Electron 的经典痛点——几百 MB 的 Chromium 壳子、内存黑洞和冷启动龟速，用原生渲染换性能与包体。\n- **毒舌/硬核点评**：每次有人宣布\"干掉 Electron\"，开发者群里都像过年，但最后往往活成了\"又一个 Chromium 壳\"。这次能不能真香，就看 Rune 的生态兼容性能不能撑住——毕竟用户不在乎你用什么运行时，只在乎它别卡。\n- **🔗 传送门**：[点击直达原链接](https://opencode.ai/changelog/v2.6.0)\n\n---\n\n### 3. 📌 Magnolia：欧洲上线免费后量子证书颁发机构 (来源: Hacker News, 213 分)\n- **核心干货**：Magnolia 在欧洲运营一个免费的后量子 CA，为网站签发抗量子计算攻击的数字证书。在\"先窃取、后解密\"（harvest now, decrypt later）成为现实威胁的当下，这是把后量子密码学从论文搬进真实 TLS 信任链的关键一步。\n- **毒舌/硬核点评**：量子计算机还没造出来，证书先换上了——这波属于给未来买保险，而且是免费送。问题是：证书免费，但你的旧设备、旧浏览器和一堆不认新算法的中间件，谁来买单？\n- **🔗 传送门**：[点击直达原链接](https://blog.magnolia-ca.eu/hello/)\n\n---\n\n### 🗣️ 今日顶男金句\n\n> \"安全漏洞从不等你准备好，它只等你偷懒。八年的内核老洞告诉我们：技术债不会消失，它只会挑最贵的那天来收账。\"",
   "briefing_items": [
     {
-      "title": "Linux 内核史诗级提权漏洞 \"Dirty Wrap\"",
-      "source": "Lobste.rs / The Hacker News",
-      "summary": "CVE-2026-145930，一个藏在 kTLS 子系统里的本地提权漏洞，影响从 2018 年的 v4.20 到 v7.4-rc6 的几乎所有内核版本，覆盖各大主流发行版。未授权本地用户可直接拿 root，特定条件下还能从 Docker 容器逃逸到宿主机。跨度八年、全版本沦陷，这不是补丁能救的，是内核代码审计的一记响亮耳光。",
-      "commentary": "八年了，kTLS 躺在内核里没人细看，现在一次性把所有人的 root 权限和容器隔离信仰一起打碎。建议运维今晚别睡了，补丁打完再谈\"零信任\"。",
+      "title": "CVE-2026-145930 \"Dirty Wrap\"：Linux 内核八年老洞，从 4.20 到 7.4-rc6 全线沦陷",
+      "source": "Lobste.rs",
+      "summary": "又一个能本地提权的 Linux 内核漏洞，影响范围横跨 2018 年的 v4.20 到最新的 v7.4-rc6，覆盖几乎所有还在服役的生产内核。名字致敬 \"Dirty Pipe/Dirty COW\"，说明这大概率是同类逻辑：一个看似无害的边界处理失误，被精心绕过后直接拿到 root。",
+      "commentary": "Linux 内核每隔几年就要交一次\"我们真的会做代码审计\"的学费。八年前埋的雷，今天才被发现，所谓\"开源更安全\"的前提是——有人真的在读代码。运维的兄弟，今晚别睡了。",
       "url": "https://seclists.org/oss-sec/2026/q4/1214"
     },
     {
-      "title": "OpenCode 抛弃 Electron 转投原生 Rust：快 100 倍，内存 40MB",
-      "source": "Hacker News",
-      "summary": "OpenCode v2.6.0 彻底砍掉 Electron，用原生 Rust 重写，宣称性能提升最高 100 倍、内存占用压到 40MB。对一个开发者工具来说，这是把\"网页套壳\"的懒政直接扔进垃圾桶——启动快、内存省、体验回到桌面应用该有的样子。",
-      "commentary": "Electron 的\"一次编写、到处卡顿\"终于又少了一个信徒。100 倍这个数字大概只在某个微基准里成立，但方向对了：桌面软件就该是桌面软件，不是塞进浏览器的网页。",
+      "title": "告别 Electron：opencode 把桌面端和 Web 端全迁到自家 Rune 运行时",
+      "source": "Hacker News, 864 分",
+      "summary": "opencode v2.6.0 宣布彻底抛弃 Electron，桌面端与 Web 端统一跑在自研的 Rune 运行时上。直击 Electron 的经典痛点——几百 MB 的 Chromium 壳子、内存黑洞和冷启动龟速，用原生渲染换性能与包体。",
+      "commentary": "每次有人宣布\"干掉 Electron\"，开发者群里都像过年，但最后往往活成了\"又一个 Chromium 壳\"。这次能不能真香，就看 Rune 的生态兼容性能不能撑住——毕竟用户不在乎你用什么运行时，只在乎它别卡。",
       "url": "https://opencode.ai/changelog/v2.6.0"
     },
     {
-      "title": "加拿大通过 C-22 隐私毁灭法案，企业开始用脚投票",
-      "source": "Hacker News",
-      "summary": "Bill C-22 已在加拿大通过，据加拿大公民自由协会说法，政府可下令任何数字服务——聊天软件、智能家居、笔记本、手机——在无司法授权的情况下内置监控工具，企业还可能被强制持续追踪用户。HN 上 2336 分、941 条评论，讨论热度说明这不只是加拿大人的事，而是全球隐私与合规格局的一次震荡。",
-      "commentary": "把\"后门合法化\"写进法律，还指望科技公司留下？企业离开不是因为爱国情怀，是因为合规成本和用户信任一起归零。加拿大这波操作，堪称给本国科技业写了一封分手信。",
-      "url": "https://news.ycombinator.com/item?id=50927980"
+      "title": "Magnolia：欧洲上线免费后量子证书颁发机构",
+      "source": "Hacker News, 213 分",
+      "summary": "Magnolia 在欧洲运营一个免费的后量子 CA，为网站签发抗量子计算攻击的数字证书。在\"先窃取、后解密\"（harvest now, decrypt later）成为现实威胁的当下，这是把后量子密码学从论文搬进真实 TLS 信任链的关键一步。",
+      "commentary": "量子计算机还没造出来，证书先换上了——这波属于给未来买保险，而且是免费送。问题是：证书免费，但你的旧设备、旧浏览器和一堆不认新算法的中间件，谁来买单？",
+      "url": "https://blog.magnolia-ca.eu/hello/"
     }
   ],
   "candidates": [
@@ -33,84 +33,111 @@
       "summary": "",
       "url": "https://seclists.org/oss-sec/2026/q4/1214",
       "source": "Lobste.rs",
-      "score": 43,
-      "comments": 14,
+      "score": 48,
+      "comments": 20,
       "tags": [
         "linux",
         "security"
       ]
     },
     {
-      "id": "hn:50936753",
-      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "summary": "",
-      "url": "https://opencode.ai/changelog/v2.6.0",
+      "id": "hn:50942394",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "summary": "<a href=\"https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026-029\" rel=\"nofollow\">https:&#x2F;&#x2F;cert.europa.eu&#x2F;publications&#x2F;security-advisories&#x2F;2026...</a>",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
       "source": "Hacker News",
-      "score": 405,
-      "comments": 211
+      "score": 313,
+      "comments": 90
+    },
+    {
+      "id": "hn:50942178",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "summary": "",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "source": "Hacker News",
+      "score": 213,
+      "comments": 31
     },
     {
       "id": "hn:50936183",
       "title": "Bill C-22's passage is a generational mistake",
-      "summary": "",
+      "summary": "See also <a href=\"https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.michaelgeist.ca&#x2F;2026&#x2F;12&#x2F;lawful-access-vs-c",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "source": "Hacker News",
-      "score": 678,
-      "comments": 156
+      "score": 1362,
+      "comments": 375
     },
     {
-      "id": "hn:50936177",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary": "Hey,<p>Long time lurker here.<p>I simply don&#x27;t know where to ask for advice.\nMy company&#x27;s billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can&#x27;t login because of the broken SMS loop so I can&#x27;t appeal. Called google one from my recov",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "source": "Hacker News",
-      "score": 367,
-      "comments": 139
-    },
-    {
-      "id": "hn:50927980",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track ever",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "source": "Hacker News",
-      "score": 2336,
-      "comments": 941
-    },
-    {
-      "id": "hn:50936130",
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "id": "hn:50936753",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
       "summary": "",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News",
-      "score": 148,
-      "comments": 53
+      "score": 864,
+      "comments": 500
     },
     {
-      "id": "hn:50937919",
-      "title": "Mistral 5 Flash and Nano",
+      "id": "hn:50939439",
+      "title": "1Password autofill leaked name, email and partial card numbers",
       "summary": "",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "source": "Hacker News",
-      "score": 205,
-      "comments": 55
+      "score": 388,
+      "comments": 190
     },
     {
-      "id": "hn:50924202",
-      "title": "The end of Anna's Archive",
+      "id": "hn:50934614",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
       "summary": "",
-      "url": "https://annas-archive.gl/",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
       "source": "Hacker News",
-      "score": 3748,
-      "comments": 992
+      "score": 312,
+      "comments": 322
     },
     {
-      "id": "hn:50937717",
-      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
+      "id": "hn:50928360",
+      "title": "Google Search now forcing login after 30 results",
       "summary": "",
-      "url": "https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
       "source": "Hacker News",
-      "score": 163,
-      "comments": 52
+      "score": 419,
+      "comments": 239
+    },
+    {
+      "id": "hn:50940325",
+      "title": "Mistral 5 Nano and Flash",
+      "summary": "",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "score": 1112,
+      "comments": 307
+    },
+    {
+      "id": "hn:50924121",
+      "title": "Internet Friends",
+      "summary": "Related: <i>Reflections on xkcd&#x27;s “Internet Friends”</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50931374</a>",
+      "url": "https://xkcd.com/3338/",
+      "source": "Hacker News",
+      "score": 2232,
+      "comments": 450
+    },
+    {
+      "id": "hn:50938868",
+      "title": "Claude Conjectures",
+      "summary": "",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "score": 536,
+      "comments": 316
+    },
+    {
+      "id": "hn:50930817",
+      "title": "Unshredding the Epstein Files",
+      "summary": "<a href=\"https:&#x2F;&#x2F;jmail.world&#x2F;jshred\" rel=\"nofollow\">https:&#x2F;&#x2F;jmail.world&#x2F;jshred</a>",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "source": "Hacker News",
+      "score": 515,
+      "comments": 191
     },
     {
       "id": "lob:0tev1o",
@@ -118,79 +145,31 @@
       "summary": "",
       "url": "https://dynomight.net/feed-readers/",
       "source": "Lobste.rs",
-      "score": 52,
-      "comments": 27,
+      "score": 64,
+      "comments": 30,
       "tags": [
         "design"
       ]
     },
     {
-      "id": "lob:bxzaiy",
-      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+      "id": "hn:50931799",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
       "summary": "",
-      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/",
-      "source": "Lobste.rs",
-      "score": 58,
-      "comments": 30,
-      "tags": [
-        "cryptography"
-      ]
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "score": 140,
+      "comments": 64
     },
     {
-      "id": "arxiv:2612.27189v1",
-      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly underst",
-      "url": "https://arxiv.org/abs/2612.27189v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.27189v1"
-    },
-    {
-      "id": "rss:31b5a25ce9",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions.\n\nThe flaw is tracked as CVE-2026-145930 and sits in kTLS,",
-      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:zxir67",
-      "title": "Internet Friends",
+      "id": "lob:mpr6jg",
+      "title": "The end of Anna's Archive",
       "summary": "",
-      "url": "https://xkcd.com/3338/",
+      "url": "https://annas-archive.gl/",
       "source": "Lobste.rs",
-      "score": 533,
-      "comments": 88,
+      "score": 197,
+      "comments": 24,
       "tags": [
         "culture"
-      ]
-    },
-    {
-      "id": "lob:magmwz",
-      "title": "X.Org Server 26.1 Released (First Major In Five Years)",
-      "summary": "",
-      "url": "https://www.phoronix.com/news/X.Org-Server-26.1",
-      "source": "Lobste.rs",
-      "score": 36,
-      "comments": 2,
-      "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "lob:hsidpk",
-      "title": "Some final thoughts for the students in my grad PL class",
-      "summary": "",
-      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/",
-      "source": "Lobste.rs",
-      "score": 86,
-      "comments": 7,
-      "tags": [
-        "plt"
       ]
     },
     {
@@ -199,8 +178,8 @@
       "summary": "",
       "url": "https://www.ownyourphone.org/",
       "source": "Lobste.rs",
-      "score": 97,
-      "comments": 9,
+      "score": 115,
+      "comments": 10,
       "tags": [
         "android",
         "hardware",
@@ -209,45 +188,46 @@
       ]
     },
     {
-      "id": "lob:csoobw",
-      "title": "Faster Program Loading on Linux",
-      "summary": "<p>Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It bu",
-      "url": "https://arxiv.org/abs/2612.23814",
+      "id": "lob:356p4z",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "summary": "",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
       "source": "Lobste.rs",
-      "score": 23,
+      "score": 36,
       "comments": 7,
       "tags": [
         "linux",
-        "performance"
+        "virtualization"
       ]
     },
     {
-      "id": "arxiv:2612.27214v1",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices insi",
-      "url": "https://arxiv.org/abs/2612.27214v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL",
-        "cs.CY"
-      ],
-      "arxiv_id": "2612.27214v1"
+      "id": "hn:50945279",
+      "title": "Mathocalypse Tracker",
+      "summary": "",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "source": "Hacker News",
+      "score": 93,
+      "comments": 76
     },
     {
-      "id": "arxiv:2612.27143v1",
-      "title": "Prior Beliefs about Causal Structure: On the Consequences of Assuming Exchangeability",
-      "summary": "In Bayesian nonparametric inference, an agent may choose a prior over causal graphs on the grounds of symmetry and full support without having considered what probabilities she wishes to assign to particular causal claims. To what extent are these probabilities already determined by such requirement",
-      "url": "https://arxiv.org/abs/2612.27143v1",
-      "source": "ArXiv",
-      "categories": [
-        "math.ST",
-        "cs.AI",
-        "stat.ME",
-        "stat.ML"
-      ],
-      "arxiv_id": "2612.27143v1"
+      "id": "rss:5fc6fc4bdc",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.\n\nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were release",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:epyska",
+      "title": "Introducing HTC, The Haskell Typechecker",
+      "summary": "",
+      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "source": "Lobste.rs",
+      "score": 61,
+      "comments": 0,
+      "tags": [
+        "haskell"
+      ]
     }
   ],
   "ai_curated": true
