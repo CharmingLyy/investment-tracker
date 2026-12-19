@@ -1,79 +1,94 @@
 {
   "date": "2026-12-19",
-  "update_time": "2026-12-18 17:29:23",
+  "update_time": "2026-12-19 04:33:03",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-19\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 NoModem – 用 5 美元的 ESP32-S3 跑 LTE，不要 modem 芯片，不要 SIM 卡 (来源: HackerNews)\n- **核心干货**：有人用一颗 5 美元的 ESP32-S3 单片机，靠软件定义无线电的思路直接实现了 LTE 接入——没有专用基带芯片，没有实体 SIM 卡。这等于把蜂窝通信的硬件门槛从\"一颗几十美元的基带+运营商授权\"砍到\"一块乐鑫开发板\"，对 IoT 设备、应急通信和边缘部署来说是实打实的成本结构破坏。\n- **毒舌/硬核点评**：运营商看了想报警，高通看了想涨价。当然，先别急着扔掉你的手机——LTE 协议栈的时序和射频前端不是闹着玩的，但\"能跑通\"本身就是对封闭基带生态的一记耳光。\n- **🔗 传送门**：[点击直达原链接](https://github.com/jonathanmuller/NoModem)\n\n---\n\n### 2. 📌 Mistral 5 Nano and Flash 发布，HN 冲到 1580 分 (来源: HackerNews)\n- **核心干货**：Mistral 一次性放出 Nano 和 Flash 两个型号，主打小体积、高吞吐的推理场景。在 Anthropic、Google 轮番轰炸大模型的当口，Mistral 选择把\"便宜、快、能塞进边缘\"这条线焊死，赌的是推理成本才是真正的战场——毕竟企业不会永远为 benchmark 榜单买单。\n- **毒舌/硬核点评**：当所有人都在比谁的模型更\"大\"时，Mistral 在比谁的模型更\"省\"。1580 分的 HN 热度说明一件事：开发者对\"能自部署、能算得清账单\"的渴望，远大于对又一个聊天玩具的期待。\n- **🔗 传送门**：[点击直达原链接](https://mistral.ai/news/mistral-5/)\n\n---\n\n### 3. 📌 Lies, Damned Lies, and AI Benchmarks——AI 榜单的统计学骗局 (来源: HackerNews)\n- **核心干货**：这篇长文系统拆解了当前 AI benchmark 评估里的统计陷阱：样本量不足、置信区间被无视、选择性汇报、以及\"刷榜\"与\"真实能力\"之间的系统性脱节。它指出很多排行榜上的微小分数差异在统计上根本不显著，却被当成产品迭代的卖点。配合同日 ArXiv 上那篇《Curse of Corpus》对过程奖励模型评估的质疑，构成了一次对\"评测工业\"的合围。\n- **毒舌/硬核点评**：模型厂商最爱发\"我们超越了 SOTA 0.3 个点\"的新闻稿，而统计学教授看完只想说：你这 0.3 个点连噪声都算不上。榜单是营销素材，不是科学结论——记住这句话，能帮你省下不少智商税。\n- **🔗 传送门**：[点击直达原链接](https://hamel.dev/blog/posts/benchmarks/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"别迷信排行榜，排行榜是给投资人看的；你要看的是你自己的账单和延迟。真正的性能，只在生产环境里说实话。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-19\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 CockroachDB 新版本将闭源 (来源: HackerNews)\n- **核心干货**：CockroachDB 官方宣布新版本将不再开源，社区版与商业版正式分家。这意味着曾经靠\"开源分布式数据库\"招牌吸引开发者的它，转头把源码保护写进了商业计划书。对依赖它做架构选型的团队来说，迁移窗口已经打开。\n- **毒舌/硬核点评**：又一个\"先开源养鱼、再收网捞钱\"的经典剧本。开源是获客手段，闭源是商业终点，中间只差一个董事会决议。\n- **🔗 传送门**：[点击直达原链接](https://www.cockroachlabs.com/blog/source-code-protection/)\n\n---\n\n### 2. 📌 GPT‑Live‑1.2 支持全双工视频 (来源: HackerNews | 418 分)\n- **核心干货**：OpenAI 发布 GPT‑Live‑1.2，首次实现全双工视频交互——模型能边看边听边说，不再等你讲完才响应。这是把实时多模态从\"演示视频\"推进到\"可用产品\"的关键一步，对客服、远程协作、实时翻译类应用是直接降维打击。\n- **毒舌/硬核点评**：AI 终于学会\"插话\"了，可惜人类还没学会在它插话时闭嘴。真正的全双工不是技术问题，是社交礼仪问题。\n- **🔗 传送门**：[点击直达原链接](https://openai.com/index/introducing-gpt-live-1-2/)\n\n---\n\n### 3. 📌 Redis 确认 GitHub 遭入侵：被劫持账号命中签名密钥 (来源: HackerNews)\n- **核心干货**：Redis 官方确认其 GitHub 仓库遭入侵，攻击者通过被劫持的账号接触到了软件包签名密钥。这不是普通的仓库被改，而是签名链被污染——意味着下游用户拿到\"看似合法\"的恶意包的风险实打实存在。供应链安全的教科书级反面案例。\n- **毒舌/硬核点评**：签名密钥本该是最后一道防线，结果它自己先破防了。供应链安全喊了这么多年，最大的漏洞永远是\"有权限的那个人\"。\n- **🔗 传送门**：[点击直达原链接](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)\n\n---\n\n### 🗣️ 今日顶男金句\n开源是情怀，闭源是生意，被黑是常态——搞技术的人，永远别把信任当配置项。",
   "briefing_items": [
     {
-      "title": "NoModem – 用 5 美元的 ESP32-S3 跑 LTE，不要 modem 芯片，不要 SIM 卡",
+      "title": "CockroachDB 新版本将闭源",
       "source": "HackerNews",
-      "summary": "有人用一颗 5 美元的 ESP32-S3 单片机，靠软件定义无线电的思路直接实现了 LTE 接入——没有专用基带芯片，没有实体 SIM 卡。这等于把蜂窝通信的硬件门槛从\"一颗几十美元的基带+运营商授权\"砍到\"一块乐鑫开发板\"，对 IoT 设备、应急通信和边缘部署来说是实打实的成本结构破坏。",
-      "commentary": "运营商看了想报警，高通看了想涨价。当然，先别急着扔掉你的手机——LTE 协议栈的时序和射频前端不是闹着玩的，但\"能跑通\"本身就是对封闭基带生态的一记耳光。",
-      "url": "https://github.com/jonathanmuller/NoModem"
+      "summary": "CockroachDB 官方宣布新版本将不再开源，社区版与商业版正式分家。这意味着曾经靠\"开源分布式数据库\"招牌吸引开发者的它，转头把源码保护写进了商业计划书。对依赖它做架构选型的团队来说，迁移窗口已经打开。",
+      "commentary": "又一个\"先开源养鱼、再收网捞钱\"的经典剧本。开源是获客手段，闭源是商业终点，中间只差一个董事会决议。",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
     },
     {
-      "title": "Mistral 5 Nano and Flash 发布，HN 冲到 1580 分",
-      "source": "HackerNews",
-      "summary": "Mistral 一次性放出 Nano 和 Flash 两个型号，主打小体积、高吞吐的推理场景。在 Anthropic、Google 轮番轰炸大模型的当口，Mistral 选择把\"便宜、快、能塞进边缘\"这条线焊死，赌的是推理成本才是真正的战场——毕竟企业不会永远为 benchmark 榜单买单。",
-      "commentary": "当所有人都在比谁的模型更\"大\"时，Mistral 在比谁的模型更\"省\"。1580 分的 HN 热度说明一件事：开发者对\"能自部署、能算得清账单\"的渴望，远大于对又一个聊天玩具的期待。",
-      "url": "https://mistral.ai/news/mistral-5/"
+      "title": "GPT‑Live‑1.2 支持全双工视频",
+      "source": "HackerNews | 418 分",
+      "summary": "OpenAI 发布 GPT‑Live‑1.2，首次实现全双工视频交互——模型能边看边听边说，不再等你讲完才响应。这是把实时多模态从\"演示视频\"推进到\"可用产品\"的关键一步，对客服、远程协作、实时翻译类应用是直接降维打击。",
+      "commentary": "AI 终于学会\"插话\"了，可惜人类还没学会在它插话时闭嘴。真正的全双工不是技术问题，是社交礼仪问题。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks——AI 榜单的统计学骗局",
+      "title": "Redis 确认 GitHub 遭入侵：被劫持账号命中签名密钥",
       "source": "HackerNews",
-      "summary": "这篇长文系统拆解了当前 AI benchmark 评估里的统计陷阱：样本量不足、置信区间被无视、选择性汇报、以及\"刷榜\"与\"真实能力\"之间的系统性脱节。它指出很多排行榜上的微小分数差异在统计上根本不显著，却被当成产品迭代的卖点。配合同日 ArXiv 上那篇《Curse of Corpus》对过程奖励模型评估的质疑，构成了一次对\"评测工业\"的合围。",
-      "commentary": "模型厂商最爱发\"我们超越了 SOTA 0.3 个点\"的新闻稿，而统计学教授看完只想说：你这 0.3 个点连噪声都算不上。榜单是营销素材，不是科学结论——记住这句话，能帮你省下不少智商税。",
-      "url": "https://hamel.dev/blog/posts/benchmarks/"
-    },
-    {
-      "quote": "\"别迷信排行榜，排行榜是给投资人看的；你要看的是你自己的账单和延迟。真正的性能，只在生产环境里说实话。\""
+      "summary": "Redis 官方确认其 GitHub 仓库遭入侵，攻击者通过被劫持的账号接触到了软件包签名密钥。这不是普通的仓库被改，而是签名链被污染——意味着下游用户拿到\"看似合法\"的恶意包的风险实打实存在。供应链安全的教科书级反面案例。",
+      "commentary": "签名密钥本该是最后一道防线，结果它自己先破防了。供应链安全喊了这么多年，最大的漏洞永远是\"有权限的那个人\"。",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
     }
   ],
   "candidates": [
+    {
+      "id": "hn:50957204",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "summary": "",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "Hacker News",
+      "score": 214,
+      "comments": 83
+    },
+    {
+      "id": "hn:50957123",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "summary": "",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "Hacker News",
+      "score": 268,
+      "comments": 176
+    },
     {
       "id": "hn:50953208",
       "title": "GPT‑Live‑1.2 with full-duplex video",
       "summary": "",
       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
       "source": "Hacker News",
-      "score": 160,
-      "comments": 51
+      "score": 418,
+      "comments": 190
     },
     {
-      "id": "hn:50948647",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "id": "hn:50954980",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "summary": "<i>&quot;Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it n",
+      "url": "https://github.com/emberian/swarmholler",
+      "source": "Hacker News",
+      "score": 247,
+      "comments": 18
+    },
+    {
+      "id": "hn:50958822",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
       "summary": "",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Hacker News",
-      "score": 336,
-      "comments": 141
+      "score": 366,
+      "comments": 88
     },
     {
-      "id": "hn:50947153",
-      "title": "The Hacker News community in your city",
-      "summary": "Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=41539125</a> - Sept 2024 (372 comments)",
-      "url": "https://meet.hn",
-      "source": "Hacker News",
-      "score": 691,
-      "comments": 244
-    },
-    {
-      "id": "hn:50947421",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "id": "hn:50955002",
+      "title": "Anna's Archive Torrent Swarm Triage",
       "summary": "",
-      "url": "https://github.com/jonathanmuller/NoModem",
+      "url": "https://project-elyx.github.io/ATor/",
       "source": "Hacker News",
-      "score": 519,
-      "comments": 142
+      "score": 965,
+      "comments": 288
     },
     {
-      "id": "hn:50950000",
-      "title": "IP address retention by ISPs approved in Germany",
+      "id": "hn:50956530",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "summary": "",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "url": "https://github.com/V3sr/chonk.cpp",
       "source": "Hacker News",
-      "score": 375,
-      "comments": 278
+      "score": 245,
+      "comments": 81
     },
     {
       "id": "lob:bkiyn5",
@@ -81,8 +96,8 @@
       "summary": "",
       "url": "https://blog.magnolia-ca.eu/hello/",
       "source": "Lobste.rs",
-      "score": 184,
-      "comments": 24,
+      "score": 201,
+      "comments": 25,
       "tags": [
         "cryptography",
         "merkle-trees",
@@ -90,70 +105,24 @@
       ]
     },
     {
-      "id": "hn:50950472",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "summary": "meet.hn creator here.<p>With meet.hn trending again (https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50947153), I&#x27;d like to discuss adding &#x2F;meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was &quot;open to the idea long-term&quot;.<p>This w",
-      "url": "https://news.ycombinator.com/item?id=50950472",
+      "id": "hn:50957517",
+      "title": "Muse Glimmer 1.5",
+      "summary": "<a href=\"https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https:&#x2F;&#x2F;huggingface.co&#x2F;meta-models&#x2F;Muse-Glimmer-1.5-30B</a>",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
       "source": "Hacker News",
-      "score": 192,
-      "comments": 96
+      "score": 400,
+      "comments": 121
     },
     {
-      "id": "hn:50951711",
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "id": "lob:iqgmqg",
+      "title": "The irony behind Anna's Archive shutdown",
       "summary": "",
-      "url": "https://chalmovsky.com/posts/contabo",
-      "source": "Hacker News",
-      "score": 196,
-      "comments": 44
-    },
-    {
-      "id": "hn:50951237",
-      "title": "Long Live Anna's Archive",
-      "summary": "",
-      "url": "https://murugappan.com/long-live-annas-archive/",
-      "source": "Hacker News",
-      "score": 675,
-      "comments": 194
-    },
-    {
-      "id": "hn:50940325",
-      "title": "Mistral 5 Nano and Flash",
-      "summary": "",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "source": "Hacker News",
-      "score": 1580,
-      "comments": 374
-    },
-    {
-      "id": "hn:50953587",
-      "title": "Gemini Helium",
-      "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Hacker News",
-      "score": 188,
-      "comments": 138
-    },
-    {
-      "id": "hn:50953345",
-      "title": "Anthropic's Rattle Language",
-      "summary": "",
-      "url": "https://github.com/anthropics/rattle",
-      "source": "Hacker News",
-      "score": 176,
-      "comments": 111
-    },
-    {
-      "id": "lob:356p4z",
-      "title": "Former VirtualBox Developers Looking At Creating A Fork",
-      "summary": "",
-      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "url": "https://carette.xyz/posts/money_vs_justice/",
       "source": "Lobste.rs",
-      "score": 55,
-      "comments": 14,
+      "score": 147,
+      "comments": 17,
       "tags": [
-        "linux",
-        "virtualization"
+        "culture"
       ]
     },
     {
@@ -162,33 +131,23 @@
       "summary": "",
       "url": "https://offpunk.net/index.html",
       "source": "Lobste.rs",
-      "score": 45,
-      "comments": 11,
+      "score": 56,
+      "comments": 23,
       "tags": [
         "browsers"
       ]
     },
     {
-      "id": "arxiv:2612.29424v1",
-      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
-      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
-      "url": "https://arxiv.org/abs/2612.29424v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.29424v1"
-    },
-    {
-      "id": "lob:2epvs0",
-      "title": "The ADHD simulator",
+      "id": "lob:356p4z",
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
       "summary": "",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
       "source": "Lobste.rs",
-      "score": 33,
-      "comments": 12,
+      "score": 60,
+      "comments": 14,
       "tags": [
-        "cogsci"
+        "linux",
+        "virtualization"
       ]
     },
     {
@@ -197,48 +156,82 @@
       "summary": "",
       "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
       "source": "Lobste.rs",
-      "score": 28,
-      "comments": 11,
+      "score": 38,
+      "comments": 20,
       "tags": [
         "systemd"
       ]
     },
     {
-      "id": "lob:qfliod",
-      "title": "macOS securityd hands the System keychain master key to any process",
+      "id": "lob:2epvs0",
+      "title": "The ADHD simulator",
       "summary": "",
-      "url": "https://seriot.ch/security/macos_securityd_system.html",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
       "source": "Lobste.rs",
-      "score": 30,
-      "comments": 3,
+      "score": 55,
+      "comments": 22,
       "tags": [
-        "mac",
-        "security"
+        "cogsci"
       ]
     },
     {
-      "id": "lob:epyska",
-      "title": "Introducing HTC, The Haskell Typechecker",
+      "id": "hn:50960211",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
       "summary": "",
-      "url": "https://artingh.com/posts/introducing-htc/index.html",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News",
+      "score": 96,
+      "comments": 61
+    },
+    {
+      "id": "hn:50956647",
+      "title": "Bongo Cat",
+      "summary": "",
+      "url": "https://bongo.cat/",
+      "source": "Hacker News",
+      "score": 199,
+      "comments": 28
+    },
+    {
+      "id": "lob:irw4qu",
+      "title": "Git prepares for its 3.0 release",
+      "summary": "",
+      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
       "source": "Lobste.rs",
-      "score": 79,
-      "comments": 1,
+      "score": 24,
+      "comments": 13,
       "tags": [
-        "haskell"
+        "vcs"
       ]
     },
     {
-      "id": "arxiv:2612.29403v1",
-      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
-      "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a ste",
-      "url": "https://arxiv.org/abs/2612.29403v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.29403v1"
+      "id": "lob:rdx7ps",
+      "title": "What are you doing this weekend?",
+      "summary": "<p>Feel free to tell what you plan on doing this weekend and even ask for help or feedback.</p>\n<p>Please keep in mind it’s more than OK to do nothing at all too!</p>\n",
+      "url": "https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend",
+      "source": "Lobste.rs",
+      "score": 17,
+      "comments": 26,
+      "tags": [
+        "ask",
+        "programming"
+      ]
+    },
+    {
+      "id": "rss:1711999c4b",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:86e421a0a4",
+      "title": "Enterprises eye PostgreSQL escape route from Oracle",
+      "summary": "Survey finds strong interest in open source database, but skills gaps and application compatibility complicate the move",
+      "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
+      "source": "Tech RSS",
+      "score": 0
     }
   ],
   "ai_curated": true
