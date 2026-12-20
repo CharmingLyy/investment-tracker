@@ -1,118 +1,91 @@
 {
-  "date": "2026-12-20",
-  "update_time": "2026-12-20 04:19:52",
+  "date": "2026-12-21",
+  "update_time": "2026-12-20 16:58:57",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-20\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 的\"科研审查\"正在扼杀科学自由 (来源: HackerNews)\n- **核心干货**：一位生物医学博士后爆料，Claude Opus 5.5 拒绝处理任何\"沾生物\"的代码，哪怕只是分析人类血细胞的常规深度学习训练。HN 上 2165 分、752 条评论炸锅，Yann LeCun 也下场转发。核心矛盾：AI 安全护栏从\"防恶意\"滑向了\"一刀切封锁合法科研\"。\n- **毒舌/硬核点评**：安全团队把\"怕出事\"包装成\"负责任\"，结果科研人员成了被误伤的炮灰。当模型开始替科学家决定什么能研究，这不叫对齐，叫学术审查外包。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/mark_k/status/2134189805395120497)\n\n---\n\n### 2. 📌 1Password 因一场假面试被入侵，直接放弃公司 Linux 设备 (来源: HackerNews)\n- **核心干货**：攻击者伪装成求职者，在\"面试\"环节把恶意软件送进了 1Password 的内部环境。事后公司的反应不是打补丁，而是干脆把企业级 Linux 设备全撤了。一家密码管理公司，被一场招聘钓鱼攻破——连锁反应直指\"BYOD + 远程面试\"这套流程的结构性漏洞。\n- **毒舌/硬核点评**：卖锁的把自己家门钥匙递给了\"面试官\"，然后决定以后不住这栋楼。安全公司的安全策略，往往是最响亮的反面教材。\n- **🔗 传送门**：[点击直达原链接](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662)\n\n---\n\n### 3. 📌 OpenAI 放出 BSD 秩猜想的预印本，千禧级数论难题疑似被 AI 啃下 (来源: HackerNews / alphaXiv)\n- **核心干货**：OpenAI 在 GitHub 上挂出《Q 上椭圆曲线的 Birch and Swinnerton-Dyer 秩猜想》预印本。BSD 猜想是克雷数学研究所七大千禧难题之一，悬赏百万美元，直接关联椭圆曲线密码学与 L 函数。若证明成立，这是 AI 首次真正意义上推进顶级纯数学难题。\n- **毒舌/硬核点评**：以前 AI 做数学是\"解应用题\"，这次是直接掀了数论的天花板。当然，预印本不等于同行评审通过——数学家们现在大概正拿着红笔，逐行找那个藏起来的\"显然可得\"。\n- **🔗 传送门**：[点击直达原链接](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"AI 能证明千禧难题，却证明不了自己该不该碰你的血细胞代码——护栏的智商，永远追不上模型的智商。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-21\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 全网封杀 Anthropic 爬虫：网站主们开始\"物理隔离\"AI 训练数据 (来源: Hacker News)\n- **核心干货**：一个开源项目提供了一键屏蔽 Anthropic 爬虫流量的方案，HN 上近千分、近 400 条评论炸锅。核心矛盾在于：AI 公司靠抓取全网内容训练模型，转头又用模型产品把内容创作者的价值吸干，网站主们终于忍无可忍，从 robots.txt 的\"君子协定\"升级到硬核流量拦截。\n- **毒舌/硬核点评**：robots.txt 是写给绅士看的，但显然某些 AI 公司既不看 robots.txt，也不当绅士。现在好了，网站主直接上防火墙——\"你不体面，我帮你体面。\"\n- **🔗 传送门**：[点击直达原链接](https://github.com/LEXUGE/robotic)\n\n---\n\n### 2. 📌 TypeScript 新 Content Mapper API：类型系统要\"越界\"了 (来源: Hacker News)\n- **核心干货**：TypeScript 引入 Content Mapper API，让类型检查器能理解文件内容与类型之间的映射关系——不只是代码结构，连文件内容本身都能参与类型推导。这意味着 TS 正在从\"JavaScript 的类型层\"进化为\"任意内容管道的类型基础设施\"，对构建工具、框架作者和全栈类型安全是结构性利好。\n- **毒舌/硬核点评**：TypeScript 的野心从来没小过——先是给 JS 套类型，现在连文件内容都要管。前端圈的终极梦想大概是：写一行代码，编译器帮你把产品经理的需求文档也类型检查了。\n- **🔗 传送门**：[点击直达原链接](https://colinhacks.com/essays/typescript-content-mappers)\n\n---\n\n### 3. 📌 SonicWall SMA 1000 爆 9.8 分认证绕过漏洞，疑似已被野外利用 (来源: Tech RSS)\n- **核心干货**：SonicWall 紧急修复 SMA 1000 系列设备的高危认证绕过漏洞（CVE-2026-152654，CVSS 9.8），已观察到疑似在野利用尝试。SMA 1000 是企业远程访问网关的\"大门钥匙\"，认证绕过等于门锁形同虚设——如果你的运维团队还没打补丁，今晚就别睡了。\n- **毒舌/硬核点评**：CVSS 9.8 的认证绕过，翻译成人话就是\"门没锁，欢迎光临\"。企业安全采购花大钱买网关，结果败在一个补丁没打上——安全预算的 ROI 从来不取决于你买了什么，而取决于你多久没更新。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"AI 公司说数据是新时代的石油，但油田主们刚刚学会了关阀门。\"",
   "briefing_items": [
     {
-      "title": "Anthropic 的\"科研审查\"正在扼杀科学自由",
-      "source": "HackerNews",
-      "summary": "一位生物医学博士后爆料，Claude Opus 5.5 拒绝处理任何\"沾生物\"的代码，哪怕只是分析人类血细胞的常规深度学习训练。HN 上 2165 分、752 条评论炸锅，Yann LeCun 也下场转发。核心矛盾：AI 安全护栏从\"防恶意\"滑向了\"一刀切封锁合法科研\"。",
-      "commentary": "安全团队把\"怕出事\"包装成\"负责任\"，结果科研人员成了被误伤的炮灰。当模型开始替科学家决定什么能研究，这不叫对齐，叫学术审查外包。",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+      "title": "全网封杀 Anthropic 爬虫：网站主们开始\"物理隔离\"AI 训练数据",
+      "source": "Hacker News",
+      "summary": "一个开源项目提供了一键屏蔽 Anthropic 爬虫流量的方案，HN 上近千分、近 400 条评论炸锅。核心矛盾在于：AI 公司靠抓取全网内容训练模型，转头又用模型产品把内容创作者的价值吸干，网站主们终于忍无可忍，从 robots.txt 的\"君子协定\"升级到硬核流量拦截。",
+      "commentary": "robots.txt 是写给绅士看的，但显然某些 AI 公司既不看 robots.txt，也不当绅士。现在好了，网站主直接上防火墙——\"你不体面，我帮你体面。\"",
+      "url": "https://github.com/LEXUGE/robotic"
     },
     {
-      "title": "1Password 因一场假面试被入侵，直接放弃公司 Linux 设备",
-      "source": "HackerNews",
-      "summary": "攻击者伪装成求职者，在\"面试\"环节把恶意软件送进了 1Password 的内部环境。事后公司的反应不是打补丁，而是干脆把企业级 Linux 设备全撤了。一家密码管理公司，被一场招聘钓鱼攻破——连锁反应直指\"BYOD + 远程面试\"这套流程的结构性漏洞。",
-      "commentary": "卖锁的把自己家门钥匙递给了\"面试官\"，然后决定以后不住这栋楼。安全公司的安全策略，往往是最响亮的反面教材。",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+      "title": "TypeScript 新 Content Mapper API：类型系统要\"越界\"了",
+      "source": "Hacker News",
+      "summary": "TypeScript 引入 Content Mapper API，让类型检查器能理解文件内容与类型之间的映射关系——不只是代码结构，连文件内容本身都能参与类型推导。这意味着 TS 正在从\"JavaScript 的类型层\"进化为\"任意内容管道的类型基础设施\"，对构建工具、框架作者和全栈类型安全是结构性利好。",
+      "commentary": "TypeScript 的野心从来没小过——先是给 JS 套类型，现在连文件内容都要管。前端圈的终极梦想大概是：写一行代码，编译器帮你把产品经理的需求文档也类型检查了。",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers"
     },
     {
-      "title": "OpenAI 放出 BSD 秩猜想的预印本，千禧级数论难题疑似被 AI 啃下",
-      "source": "HackerNews / alphaXiv",
-      "summary": "OpenAI 在 GitHub 上挂出《Q 上椭圆曲线的 Birch and Swinnerton-Dyer 秩猜想》预印本。BSD 猜想是克雷数学研究所七大千禧难题之一，悬赏百万美元，直接关联椭圆曲线密码学与 L 函数。若证明成立，这是 AI 首次真正意义上推进顶级纯数学难题。",
-      "commentary": "以前 AI 做数学是\"解应用题\"，这次是直接掀了数论的天花板。当然，预印本不等于同行评审通过——数学家们现在大概正拿着红笔，逐行找那个藏起来的\"显然可得\"。",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture"
+      "title": "SonicWall SMA 1000 爆 9.8 分认证绕过漏洞，疑似已被野外利用",
+      "source": "Tech RSS",
+      "summary": "SonicWall 紧急修复 SMA 1000 系列设备的高危认证绕过漏洞（CVE-2026-152654，CVSS 9.8），已观察到疑似在野利用尝试。SMA 1000 是企业远程访问网关的\"大门钥匙\"，认证绕过等于门锁形同虚设——如果你的运维团队还没打补丁，今晚就别睡了。",
+      "commentary": "CVSS 9.8 的认证绕过，翻译成人话就是\"门没锁，欢迎光临\"。企业安全采购花大钱买网关，结果败在一个补丁没打上——安全预算的 ROI 从来不取决于你买了什么，而取决于你多久没更新。",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
     },
     {
-      "quote": "\"AI 能证明千禧难题，却证明不了自己该不该碰你的血细胞代码——护栏的智商，永远追不上模型的智商。\""
+      "quote": "\"AI 公司说数据是新时代的石油，但油田主们刚刚学会了关阀门。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50968353",
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "summary": "I&#x27;m a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I&#x27;ve been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where ",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
-      "score": 1216,
-      "comments": 400
-    },
-    {
-      "id": "hn:50965782",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "id": "hn:50976255",
+      "title": "Block Anthropic traffic from your websites",
       "summary": "",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "url": "https://github.com/LEXUGE/robotic",
       "source": "Hacker News",
-      "score": 307,
-      "comments": 276
+      "score": 915,
+      "comments": 393
     },
     {
-      "id": "hn:50955613",
-      "title": "City Wikis could make the internet kinda fun again",
+      "id": "hn:50975131",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "summary": "Hey HN! I&#x27;m John, the solo dev behind Canvas Browser.<p>I&#x27;ve been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I&#x27;m sharing my little experiment: <a href=\"https:&#x2F;&#x2F;canv",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "Hacker News",
+      "score": 248,
+      "comments": 126
+    },
+    {
+      "id": "hn:50974454",
+      "title": "TypeScript's new Content Mapper API is a big deal",
       "summary": "",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "source": "Hacker News",
-      "score": 222,
-      "comments": 63
+      "score": 391,
+      "comments": 101
     },
     {
-      "id": "hn:50961166",
-      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "id": "hn:50975635",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
       "summary": "",
-      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
       "source": "Hacker News",
-      "score": 237,
-      "comments": 124
+      "score": 388,
+      "comments": 217
     },
     {
-      "id": "hn:50965083",
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "See also <a href=\"https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256\" rel=\"nofollow\">https:&#x2F;&#x2F;twitter.com&#x2F;ylecun&#x2F;status&#x2F;2134295429923676256</a>",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "source": "Hacker News",
-      "score": 2165,
-      "comments": 752
-    },
-    {
-      "id": "lob:irw4qu",
-      "title": "Git prepares for its 3.0 release",
+      "id": "hn:50945257",
+      "title": "We Still Need to Memorise",
       "summary": "",
-      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
-      "source": "Lobste.rs",
-      "score": 50,
-      "comments": 23,
-      "tags": [
-        "vcs"
-      ]
-    },
-    {
-      "id": "hn:50951469",
-      "title": "Notes from atop the A.I. summit",
-      "summary": "",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
       "source": "Hacker News",
-      "score": 197,
-      "comments": 107
+      "score": 186,
+      "comments": 72
     },
     {
-      "id": "hn:50971112",
-      "title": "Don't pay Claude API rates",
-      "summary": "",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "Hacker News",
-      "score": 558,
-      "comments": 260
-    },
-    {
-      "id": "hn:50965110",
+      "id": "lob:tqjdmp",
       "title": "What code looks like when you're blind",
       "summary": "",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "source": "Hacker News",
-      "score": 264,
-      "comments": 38
+      "source": "Lobste.rs",
+      "score": 189,
+      "comments": 42,
+      "tags": [
+        "a11y"
+      ]
     },
     {
       "id": "lob:22yiyc",
@@ -120,63 +93,12 @@
       "summary": "",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
       "source": "Lobste.rs",
-      "score": 92,
-      "comments": 36,
+      "score": 103,
+      "comments": 39,
       "tags": [
         "compilers",
         "formalmethods"
       ]
-    },
-    {
-      "id": "lob:iqgmqg",
-      "title": "The irony behind Anna's Archive shutdown",
-      "summary": "",
-      "url": "https://carette.xyz/posts/money_vs_justice/",
-      "source": "Lobste.rs",
-      "score": 186,
-      "comments": 24,
-      "tags": [
-        "culture"
-      ]
-    },
-    {
-      "id": "hn:50945868",
-      "title": "FLAME: Modified LAME MP3 encoder",
-      "summary": "<a href=\"https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057\" rel=\"nofollow\">https:&#x2F;&#x2F;mastodon.social&#x2F;@marcoarment&#x2F;117804529493248057</a>",
-      "url": "https://github.com/marcoarment/flame",
-      "source": "Hacker News",
-      "score": 150,
-      "comments": 58
-    },
-    {
-      "id": "lob:2epvs0",
-      "title": "The ADHD simulator",
-      "summary": "",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "source": "Lobste.rs",
-      "score": 77,
-      "comments": 29,
-      "tags": [
-        "cogsci"
-      ]
-    },
-    {
-      "id": "hn:50972693",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "summary": "",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "source": "Hacker News",
-      "score": 165,
-      "comments": 30
-    },
-    {
-      "id": "hn:50972208",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F;tree&#x2F;82134501e62799757b9ca899d24403885c3dd1bf&#x2F;preprints&#x2F;The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;math&#x2F",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "source": "Hacker News",
-      "score": 122,
-      "comments": 98
     },
     {
       "id": "lob:pxroda",
@@ -184,8 +106,8 @@
       "summary": "",
       "url": "https://areweoverelectronyet.com",
       "source": "Lobste.rs",
-      "score": 29,
-      "comments": 21,
+      "score": 41,
+      "comments": 39,
       "tags": [
         "javascript",
         "web"
@@ -197,11 +119,57 @@
       "summary": "",
       "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
       "source": "Lobste.rs",
-      "score": 28,
-      "comments": 9,
+      "score": 33,
+      "comments": 14,
       "tags": [
         "linux"
       ]
+    },
+    {
+      "id": "lob:r0swnt",
+      "title": "Adobe Must Die",
+      "summary": "",
+      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "source": "Lobste.rs",
+      "score": 62,
+      "comments": 11,
+      "tags": [
+        "finance",
+        "law",
+        "video"
+      ]
+    },
+    {
+      "id": "arxiv:2612.29424v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
+      "url": "https://arxiv.org/abs/2612.29424v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.29424v1"
+    },
+    {
+      "id": "hn:50939404",
+      "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+      "summary": "",
+      "url": "https://mightycamera.com/pro",
+      "source": "Hacker News",
+      "score": 126,
+      "comments": 34
+    },
+    {
+      "id": "arxiv:2612.29403v1",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a ste",
+      "url": "https://arxiv.org/abs/2612.29403v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.29403v1"
     },
     {
       "id": "rss:1711999c4b",
@@ -220,13 +188,60 @@
       "score": 0
     },
     {
-      "id": "hn:50972876",
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "summary": "",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "id": "hn:50929628",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "summary": "This year I gained access to the minutes of the Simula Standards Group. I&#x27;m doing a study on the evolution of the language.<p>As a side effect and to my surprise, the document assumed to be the 1986 standard so far turned out to actually be an incomplete draft. The 1986 SSG minutes not only con",
+      "url": "https://news.ycombinator.com/item?id=50929628",
       "source": "Hacker News",
-      "score": 52,
-      "comments": 18
+      "score": 127,
+      "comments": 15
+    },
+    {
+      "id": "lob:rzpbu5",
+      "title": "Semantic Versioning is Dead",
+      "summary": "",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "source": "Lobste.rs",
+      "score": 19,
+      "comments": 24,
+      "tags": [
+        "programming",
+        "vcs"
+      ]
+    },
+    {
+      "id": "lob:scp6wz",
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "summary": "",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "source": "Lobste.rs",
+      "score": 16,
+      "comments": 7,
+      "tags": [
+        "ruby"
+      ]
+    },
+    {
+      "id": "arxiv:2612.29437v1",
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a",
+      "url": "https://arxiv.org/abs/2612.29437v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.29437v1"
+    },
+    {
+      "id": "hn:50975293",
+      "title": "40C3 – Schedule Calendar",
+      "summary": "",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "source": "Hacker News",
+      "score": 127,
+      "comments": 11
     }
   ],
   "ai_curated": true
