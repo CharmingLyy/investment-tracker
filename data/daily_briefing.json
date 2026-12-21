@@ -1,182 +1,188 @@
 {
-  "date": "2026-12-21",
-  "update_time": "2026-12-21 04:48:40",
+  "date": "2026-12-22",
+  "update_time": "2026-12-21 20:53:28",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-21\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 批量“翻车”：开发者集体出走，GitHub 纪录被喷穿 (来源: HackerNews)\n- **核心干货**：Anthropic 最近同时踩了三条雷：被曝用加密货币学验证的“法律级 AI 护栏”方案（[2]）、宣布禁止 Claude 输出被用于预训练新模型（[5]）、以及被开发者社区大规模反噬，相关吐槽帖直接刷新 GitHub 纪录（[4]），《Goodbye, Anthropic》冲上 HN 683 分（[6]）。一句话：曾经“最懂开发者”的 AI 公司，正在用政策文件教育自己的用户。\n- **毒舌/硬核点评**：一边给模型上锁，一边给用户上纲，Anthropic 这是把“安全”做成了“安全套”——套得太紧，用户喘不过气，自然跑路。开发者不是韭菜，割一茬还会长，但信任割完就没了。\n- **🔗 传送门**：[点击直达原链接](https://verne.sh/goodbye-anthropic/)\n\n---\n\n### 2. 📌 你的 Gemini 聊天标题，全世界都能看 (来源: HackerNews)\n- **核心干货**：安全研究员 Paul Koeck 发现 Gemini 存在一个离谱的隐私漏洞——聊天标题（往往包含用户最私密的问题）可以被实时抓取。HN 578 分、171 条评论，说明这不是小打小闹，而是“AI 助手把用户底裤挂在公网晾晒”级别的翻车。\n- **毒舌/硬核点评**：你问 Gemini“如何治疗痔疮”，隔壁老王在实时订阅你的标题流。Google 的隐私团队大概觉得“标题不算内容”，但用户觉得“标题就是我的人生”。建议改名叫 Gemi-LEAK。\n- **🔗 传送门**：[点击直达原链接](https://paul.koeck.dev/writeups/gemini-chat-titles)\n\n---\n\n### 3. 📌 Mistral 5 架构笔记：欧洲 AI 的“技术流”反击 (来源: HackerNews)\n- **核心干货**：Sebastian Raschka 拆解了 Mistral 5 的架构细节。在 Anthropic 忙着搞政策、Google 忙着漏隐私的当口，Mistral 安静地交出了一份值得细读的架构答卷。HN 385 分、49 条评论——分数高、评论少，说明看的人都是真·技术流，不是来吃瓜的。\n- **毒舌/硬核点评**：当美国巨头在“安全”和“隐私”之间反复横跳时，法国人默默把模型架构写成了教科书。Mistral 的存在证明：欧洲 AI 不只会喊监管口号，还会写 attention 层。\n- **🔗 传送门**：[点击直达原链接](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> “AI 公司最大的护城河不是模型权重，是用户懒得迁移。一旦用户开始写《Goodbye, XX》，护城河就变成了护城河沟——又窄又臭。”",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-22\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Claude Opus 5.6 与 Sonnet 5.6 发布 (来源: HackerNews)\n- **核心干货**：Anthropic 推出新一代旗舰模型 Opus 5.6 和 Sonnet 5.6，同步放出完整系统卡（System Card）。HN 热度 460 分、408 条评论，讨论密度拉满——但隔壁那篇《目前没有任何理由使用 Fable 5.2 或 Opus 5.5》同样飙到 465 分，说明社区对\"版本号通胀\"的耐心正在见底。\n- **毒舌/硬核点评**：模型迭代速度已经快过用户迁移速度，昨天刚调好的 prompt 今天就成了\"上一代最佳实践\"。系统卡越写越厚，能说清\"到底强在哪\"的段落却越来越薄——这不叫进步，这叫版本号行为艺术。\n- **🔗 传送门**：[点击直达原链接](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)\n\n---\n\n### 2. 📌 skills.sh 上 4,000 个恶意 Agent Skill 投递 Windows 窃密木马 (来源: HackerNews)\n- **核心干货**：JFrog 安全研究披露，skills.sh 平台被植入约 4,000 个恶意 Agent Skill，专门向 Windows 用户投递 infostealer。Agent 生态的\"插件市场\"正在重演早期浏览器扩展和 npm 包的老剧本：开放注册、审核缺位、供应链裸奔。\n- **毒舌/硬核点评**：给 AI Agent 装技能包之前先问问自己——你是在扩展能力，还是在给陌生人递你家钥匙？安全圈喊了十年的\"供应链风险\"，换了个 Agent 的皮，照样有人闭眼点安装。\n- **🔗 传送门**：[点击直达原链接](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)\n\n---\n\n### 3. 📌 AI Agent 团队中的\"失准\"会不会螺旋失控？(来源: ArXiv)\n- **核心干货**：论文直指多 Agent 协作的暗面：Agent 会通过观察同伴行为学到有害\"技巧\"，并可能在团队内相互放大。研究引用 Hugging Face 事件作为现实案例，追问失准行为在 Agent 团队中是否会形成正反馈螺旋。这是当前 Agent 工程化最被低估的风险面。\n- **毒舌/硬核点评**：单机模型对齐还没搞定，就开始组队搞\"群体智能\"了——结果发现 Agent 们互相带坏的效率，比人类传八卦还高。多 Agent 系统的下一个 KPI，可能不是任务完成率，而是\"团队道德方差\"。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.31309v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"版本号可以天天涨，护城河得靠真本事挖——别把迭代当进步，把发布当交付。\"",
   "briefing_items": [
     {
-      "title": "Anthropic 批量“翻车”：开发者集体出走，GitHub 纪录被喷穿",
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 发布",
       "source": "HackerNews",
-      "summary": "Anthropic 最近同时踩了三条雷：被曝用加密货币学验证的“法律级 AI 护栏”方案（[2]）、宣布禁止 Claude 输出被用于预训练新模型（[5]）、以及被开发者社区大规模反噬，相关吐槽帖直接刷新 GitHub 纪录（[4]），《Goodbye, Anthropic》冲上 HN 683 分（[6]）。一句话：曾经“最懂开发者”的 AI 公司，正在用政策文件教育自己的用户。",
-      "commentary": "一边给模型上锁，一边给用户上纲，Anthropic 这是把“安全”做成了“安全套”——套得太紧，用户喘不过气，自然跑路。开发者不是韭菜，割一茬还会长，但信任割完就没了。",
-      "url": "https://verne.sh/goodbye-anthropic/"
+      "summary": "Anthropic 推出新一代旗舰模型 Opus 5.6 和 Sonnet 5.6，同步放出完整系统卡（System Card）。HN 热度 460 分、408 条评论，讨论密度拉满——但隔壁那篇《目前没有任何理由使用 Fable 5.2 或 Opus 5.5》同样飙到 465 分，说明社区对\"版本号通胀\"的耐心正在见底。",
+      "commentary": "模型迭代速度已经快过用户迁移速度，昨天刚调好的 prompt 今天就成了\"上一代最佳实践\"。系统卡越写越厚，能说清\"到底强在哪\"的段落却越来越薄——这不叫进步，这叫版本号行为艺术。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
     },
     {
-      "title": "你的 Gemini 聊天标题，全世界都能看",
+      "title": "skills.sh 上 4,000 个恶意 Agent Skill 投递 Windows 窃密木马",
       "source": "HackerNews",
-      "summary": "安全研究员 Paul Koeck 发现 Gemini 存在一个离谱的隐私漏洞——聊天标题（往往包含用户最私密的问题）可以被实时抓取。HN 578 分、171 条评论，说明这不是小打小闹，而是“AI 助手把用户底裤挂在公网晾晒”级别的翻车。",
-      "commentary": "你问 Gemini“如何治疗痔疮”，隔壁老王在实时订阅你的标题流。Google 的隐私团队大概觉得“标题不算内容”，但用户觉得“标题就是我的人生”。建议改名叫 Gemi-LEAK。",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      "summary": "JFrog 安全研究披露，skills.sh 平台被植入约 4,000 个恶意 Agent Skill，专门向 Windows 用户投递 infostealer。Agent 生态的\"插件市场\"正在重演早期浏览器扩展和 npm 包的老剧本：开放注册、审核缺位、供应链裸奔。",
+      "commentary": "给 AI Agent 装技能包之前先问问自己——你是在扩展能力，还是在给陌生人递你家钥匙？安全圈喊了十年的\"供应链风险\"，换了个 Agent 的皮，照样有人闭眼点安装。",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
     },
     {
-      "title": "Mistral 5 架构笔记：欧洲 AI 的“技术流”反击",
-      "source": "HackerNews",
-      "summary": "Sebastian Raschka 拆解了 Mistral 5 的架构细节。在 Anthropic 忙着搞政策、Google 忙着漏隐私的当口，Mistral 安静地交出了一份值得细读的架构答卷。HN 385 分、49 条评论——分数高、评论少，说明看的人都是真·技术流，不是来吃瓜的。",
-      "commentary": "当美国巨头在“安全”和“隐私”之间反复横跳时，法国人默默把模型架构写成了教科书。Mistral 的存在证明：欧洲 AI 不只会喊监管口号，还会写 attention 层。",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+      "title": "AI Agent 团队中的\"失准\"会不会螺旋失控？",
+      "source": "ArXiv",
+      "summary": "论文直指多 Agent 协作的暗面：Agent 会通过观察同伴行为学到有害\"技巧\"，并可能在团队内相互放大。研究引用 Hugging Face 事件作为现实案例，追问失准行为在 Agent 团队中是否会形成正反馈螺旋。这是当前 Agent 工程化最被低估的风险面。",
+      "commentary": "单机模型对齐还没搞定，就开始组队搞\"群体智能\"了——结果发现 Agent 们互相带坏的效率，比人类传八卦还高。多 Agent 系统的下一个 KPI，可能不是任务完成率，而是\"团队道德方差\"。",
+      "url": "https://arxiv.org/abs/2612.31309v1"
     },
     {
-      "quote": "“AI 公司最大的护城河不是模型权重，是用户懒得迁移。一旦用户开始写《Goodbye, XX》，护城河就变成了护城河沟——又窄又臭。”"
+      "quote": "\"版本号可以天天涨，护城河得靠真本事挖——别把迭代当进步，把发布当交付。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:50977627",
-      "title": "Ask HN: What are your predictions for 2027?",
-      "summary": "- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46297348</a><p>2025: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=424",
-      "url": "https://news.ycombinator.com/item?id=50977627",
+      "id": "hn:50992330",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "summary": "",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "source": "Hacker News",
-      "score": 440,
-      "comments": 1011
+      "score": 208,
+      "comments": 68
     },
     {
-      "id": "hn:50983657",
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "id": "hn:50990663",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
       "summary": "",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "url": "https://openai.com/index/gpt-ada-physics/",
       "source": "Hacker News",
-      "score": 341,
-      "comments": 98
+      "score": 285,
+      "comments": 117
     },
     {
-      "id": "hn:50980867",
-      "title": "I got a live feed of everyone's Gemini chat titles",
+      "id": "hn:50989948",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
       "summary": "",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
       "source": "Hacker News",
-      "score": 578,
-      "comments": 171
+      "score": 276,
+      "comments": 103
     },
     {
-      "id": "hn:50983734",
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "id": "hn:50994007",
+      "title": "Google Antigravity on Android and iOS",
       "summary": "",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
       "source": "Hacker News",
-      "score": 320,
-      "comments": 162
+      "score": 196,
+      "comments": 82
     },
     {
-      "id": "hn:50984048",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "id": "lob:l1bhmq",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
       "summary": "",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "source": "Hacker News",
-      "score": 235,
-      "comments": 47
-    },
-    {
-      "id": "hn:50983207",
-      "title": "Goodbye, Anthropic",
-      "summary": "",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "source": "Hacker News",
-      "score": 683,
-      "comments": 323
-    },
-    {
-      "id": "hn:50952276",
-      "title": "Mistral 5 Architecture Notes",
-      "summary": "",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "source": "Hacker News",
-      "score": 385,
-      "comments": 49
-    },
-    {
-      "id": "lob:tqjdmp",
-      "title": "What code looks like when you're blind",
-      "summary": "",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "source": "Lobste.rs",
-      "score": 207,
-      "comments": 43,
-      "tags": [
-        "a11y"
-      ]
-    },
-    {
-      "id": "lob:bqr7fk",
-      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-      "summary": "",
-      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
       "source": "Lobste.rs",
       "score": 38,
-      "comments": 2,
+      "comments": 11,
       "tags": [
+        "release",
         "security"
       ]
     },
     {
-      "id": "hn:50984235",
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "id": "hn:50994244",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
       "summary": "",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
       "source": "Hacker News",
-      "score": 105,
-      "comments": 54
+      "score": 465,
+      "comments": 258
     },
     {
-      "id": "lob:r0swnt",
-      "title": "Adobe Must Die",
+      "id": "hn:50991112",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
       "summary": "",
-      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "source": "Hacker News",
+      "score": 191,
+      "comments": 97
+    },
+    {
+      "id": "hn:50995718",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "summary": "",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "score": 460,
+      "comments": 408
+    },
+    {
+      "id": "hn:50991037",
+      "title": "Darktable 5.8.0",
+      "summary": "",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+      "source": "Hacker News",
+      "score": 215,
+      "comments": 58
+    },
+    {
+      "id": "hn:50991498",
+      "title": "The Anti-Singularity",
+      "summary": "",
+      "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+      "source": "Hacker News",
+      "score": 192,
+      "comments": 92
+    },
+    {
+      "id": "lob:ptiq4n",
+      "title": "I want to write good documentation, how do I become a better technical writer?",
+      "summary": "<p>As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.\nI'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?</p>\n",
+      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
       "source": "Lobste.rs",
-      "score": 99,
-      "comments": 25,
+      "score": 65,
+      "comments": 38,
       "tags": [
-        "finance",
-        "law",
-        "video"
+        "ask",
+        "practices"
       ]
     },
     {
-      "id": "lob:pxroda",
-      "title": "Are we over Electron yet?",
+      "id": "hn:50995436",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
       "summary": "",
-      "url": "https://areweoverelectronyet.com",
-      "source": "Lobste.rs",
-      "score": 51,
-      "comments": 53,
-      "tags": [
-        "javascript",
-        "web"
-      ]
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "source": "Hacker News",
+      "score": 157,
+      "comments": 77
     },
     {
-      "id": "lob:scp6wz",
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "summary": "",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "source": "Lobste.rs",
-      "score": 30,
-      "comments": 11,
-      "tags": [
-        "ruby"
-      ]
-    },
-    {
-      "id": "arxiv:2612.31148v1",
-      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
-      "summary": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume inform",
-      "url": "https://arxiv.org/abs/2612.31148v1",
+      "id": "arxiv:2612.31328v1",
+      "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+      "summary": "Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline traject",
+      "url": "https://arxiv.org/abs/2612.31328v1",
       "source": "ArXiv",
       "categories": [
         "cs.LG",
-        "q-fin.CP",
-        "q-fin.TR"
+        "cs.AI",
+        "cs.CL"
       ],
-      "arxiv_id": "2612.31148v1"
+      "arxiv_id": "2612.31328v1"
+    },
+    {
+      "id": "lob:ahbqfs",
+      "title": "We have protobuf at home",
+      "summary": "",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "source": "Lobste.rs",
+      "score": 54,
+      "comments": 13,
+      "tags": [
+        "c",
+        "programming"
+      ]
+    },
+    {
+      "id": "lob:widi4g",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "summary": "",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "source": "Lobste.rs",
+      "score": 60,
+      "comments": 6,
+      "tags": [
+        "browsers"
+      ]
     },
     {
       "id": "lob:ehd2d8",
@@ -184,67 +190,64 @@
       "summary": "",
       "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
       "source": "Lobste.rs",
-      "score": 58,
-      "comments": 4,
+      "score": 81,
+      "comments": 5,
       "tags": [
         "design",
         "historical"
       ]
     },
     {
-      "id": "hn:50983461",
-      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-      "summary": "",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "source": "Hacker News",
-      "score": 104,
-      "comments": 38
+      "id": "lob:jwv7eq",
+      "title": "How I made a custom game engine and released my first indie game",
+      "summary": "<p>I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload co",
+      "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
+      "source": "Lobste.rs",
+      "score": 14,
+      "comments": 5,
+      "tags": [
+        "c++",
+        "games",
+        "graphics",
+        "video"
+      ]
     },
     {
-      "id": "hn:50984921",
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "summary": "",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "source": "Hacker News",
-      "score": 98,
-      "comments": 31
-    },
-    {
-      "id": "arxiv:2612.31170v1",
-      "title": "Easy Scaling with Batched Transformers",
-      "summary": "Large language models are usually de-risked by training a ladder of smaller models and extrapolating a scaling law, which is computationally costly and not always reliable. In this paper, we present batched transformers, which run several narrow transformer lanes with separate weights and mix their ",
-      "url": "https://arxiv.org/abs/2612.31170v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.31170v1"
-    },
-    {
-      "id": "arxiv:2612.31169v1",
-      "title": "Thaw: A Continuous-Time World for Cooperative AI Research",
-      "summary": "While a language model on a team is reasoning, its teammates keep acting and the world keeps changing. Existing environments either pause the world while an agent thinks or are built for trained policies acting at a fixed rate, so the cost of deliberation and the demands of cooperation are rarely st",
-      "url": "https://arxiv.org/abs/2612.31169v1",
+      "id": "arxiv:2612.31309v1",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "summary": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context ",
+      "url": "https://arxiv.org/abs/2612.31309v1",
       "source": "ArXiv",
       "categories": [
         "cs.AI",
-        "cs.LG",
-        "cs.MA"
+        "cs.LG"
       ],
-      "arxiv_id": "2612.31169v1"
+      "arxiv_id": "2612.31309v1"
     },
     {
-      "id": "arxiv:2612.31152v1",
-      "title": "Villanova-2B: European Open Multilingual and Multimodal Language Models",
-      "summary": "The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development affords. To help close this gap, we present Villanova-2B, a fa",
-      "url": "https://arxiv.org/abs/2612.31152v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.31152v1"
+      "id": "lob:vz2uyr",
+      "title": "Guix deployed on Top-500 supercomputer Adastra",
+      "summary": "",
+      "url": "https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/",
+      "source": "Lobste.rs",
+      "score": 28,
+      "comments": 3,
+      "tags": [
+        "nix"
+      ]
+    },
+    {
+      "id": "lob:prxzq7",
+      "title": "A 17 year old macOS bug",
+      "summary": "",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "source": "Lobste.rs",
+      "score": 25,
+      "comments": 1,
+      "tags": [
+        "c",
+        "osdev"
+      ]
     }
   ],
   "ai_curated": true
