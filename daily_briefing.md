@@ -1,29 +1,29 @@
-# 🗞️ 每日硬核情报简报 | 2026-12-22
+# 🗞️ 每日硬核情报简报 | 2026-12-23
 
 > 💡 *"用最毒舌的视角，看最前沿的科技。"*
 
 ---
 
-### 1. 📌 Anthropic 发布 Opus 5.6 与 Sonnet 5.6，但护城河修到了你家祖坟 (来源: HackerNews)
-- **核心干货**：Anthropic 正式推出 Claude Opus 5.6 和 Sonnet 5.6，HN 热度炸到 1100 分、1241 条评论。但真正的好戏在评论区——有用户拿 Opus 5.6 查自家族谱，被安全护栏直接拦下，提示" safeguards stopped the response"。模型能力上去了，可用边界却开始由 Anthropic 单方面定义。
-- **毒舌/硬核点评**：性能提升是明牌，但"你的 AI 能不能帮你查家谱"由厂商说了算，这才是 2026 年最黑色幽默的订阅条款。买的是模型，租的是权限。
-- **🔗 传送门**：[点击直达原链接](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+### 1. 📌 Claude 信任危机集中爆发：XSS 审计被拒、默认数据留存、用户集体出走 (来源: HackerNews)
+- **核心干货**：三条高热度帖子指向同一件事——Anthropic 收紧 Claude 的安全护栏后，模型拒绝在用户自有网站上完成 XSS 审计（除非授予"Defense Access"），同时 Opus 5.6 改为默认留存用户数据。Ask HN 上 439 条评论在讨论"你从 Claude Code 迁移到哪了"，付费最高档的用户正在用脚投票。对每天靠 agentic coding 吃饭的开发者来说，这是关于"工具主权"的一次公开摊牌。
+- **毒舌/硬核点评**：护栏拦的是黑客，结果先拦住了付钱的正主。当你的代码审计工具开始审查你，是时候重新算算订阅费和信任的性价比了。
+- **🔗 传送门**：[点击直达原讨论](https://news.ycombinator.com/item?id=51002896) ｜ [Opus 5.6 数据留存变更](https://claude.com/changelog/claude-opus-5-6-data-retention) ｜ [XSS 审计被拒案例](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
 
 ---
 
-### 2. 📌 DeepSeek 低价把 Anthropic 逼到去华盛顿告状？(来源: HackerNews)
-- **核心干货**：一篇分析文章直指 DeepSeek 的激进定价正在挤压 Anthropic 的商业空间，后者被指通过游说影响政府监管来对冲价格战。配套的还有一条独立调查：多名现任国会议员与 Anthropic 存在资金往来。价格战打不赢，就换赛道打规则战——这套路数科技圈熟得很。
-- **毒舌/硬核点评**：当一家 AI 公司的核心竞争力从"模型更强"变成"议员更多"，说明它自己也清楚：开源价格屠夫面前，护城河只剩 K 街（K Street，华盛顿游说街）了。
-- **🔗 传送门**：[点击直达原链接](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
+### 2. 📌 Mistral Discovery：把前沿 AI 交到科学家手里 (来源: HackerNews)
+- **核心干货**：Mistral 发布面向科研场景的 Discovery 产品，主打"frontier AI in the hands of scientists"。在 OpenAI/Anthropic 卷通用助手和编程 agent 的当下，Mistral 选择在科研工作流里找差异化切口——数据、文献、实验设计的垂直整合。133 条评论说明这不是营销号级别的发布会，而是行业在认真掂量"欧洲队"能不能在垂直赛道扳回一城。
+- **毒舌/硬核点评**：别人卷谁的 agent 更能写代码，Mistral 去帮科学家读论文——这赛道冷门，但冷门往往意味着没人跟你抢。前提是它真能跑通科研的脏活，而不是又一个"AI for Science"的 PPT。
+- **🔗 传送门**：[点击直达官网](https://mistral.ai/news/mistral-discovery/)
 
 ---
 
-### 3. 📌 Common Traces：把你的 Agent 日志捐出来，喂饱开源 LLM (来源: HackerNews)
-- **核心干货**：Common Traces 项目号召开发者上传真实 Agent 运行日志（traces），用于加速开源大模型研究。HN 607 分、232 条评论，说明社区对"高质量 Agent 轨迹数据"的饥渴程度。闭源巨头靠私有数据筑墙，开源阵营开始众筹数据燃料。
-- **毒舌/硬核点评**：数据是新时代的石油，只不过这次是让你自己把油井捐出来。前提是——你得先确认日志里没夹带 API Key 和客户隐私，否则捐的不是燃料，是事故。
-- **🔗 传送门**：[点击直达原链接](https://commontraces.org/)
+### 3. 📌 PyMilvus 发布管线遭劫持：向量数据库 SDK 成供应链攻击新靶点 (来源: Tech RSS)
+- **核心干货**：PyMilvus 3.0.6 被曝发布管线遭滥用，攻击者借官方 Python SDK 的更新通道窃取云端与 AI 开发者的凭证。多家安全厂商（Aikido、Socket、JFrog 等）同时披露，说明这不是误报。AI 基础设施的供应链正在成为高价值目标——因为一个开发者的云凭证，背后往往是一整个算力集群和数据集。
+- **毒舌/硬核点评**：AI 时代最值钱的不是模型权重，是你那串能开算力集群的 API Key。版本号从 3.0.5 跳到 3.0.6 的瞬间，你的凭证可能已经在别人手里了。
+- **🔗 传送门**：[点击直达报道](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
 
 ---
 
 ### 🗣️ 今日顶男金句
-> 模型会过时，价格会跳水，唯有你亲手攒下的数据和判断力，永远不会被厂商的护栏拦下。
+> "工具可以替你写代码，但没法替你承担后果——当护栏开始怀疑你，先别急着换工具，先想想你的凭证还姓不姓你。"
