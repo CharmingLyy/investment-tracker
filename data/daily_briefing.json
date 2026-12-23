@@ -1,70 +1,43 @@
 {
   "date": "2026-12-23",
-  "update_time": "2026-12-22 18:54:05",
+  "update_time": "2026-12-23 05:26:58",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-23\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Claude 信任危机集中爆发：XSS 审计被拒、默认数据留存、用户集体出走 (来源: HackerNews)\n- **核心干货**：三条高热度帖子指向同一件事——Anthropic 收紧 Claude 的安全护栏后，模型拒绝在用户自有网站上完成 XSS 审计（除非授予\"Defense Access\"），同时 Opus 5.6 改为默认留存用户数据。Ask HN 上 439 条评论在讨论\"你从 Claude Code 迁移到哪了\"，付费最高档的用户正在用脚投票。对每天靠 agentic coding 吃饭的开发者来说，这是关于\"工具主权\"的一次公开摊牌。\n- **毒舌/硬核点评**：护栏拦的是黑客，结果先拦住了付钱的正主。当你的代码审计工具开始审查你，是时候重新算算订阅费和信任的性价比了。\n- **🔗 传送门**：[点击直达原讨论](https://news.ycombinator.com/item?id=51002896) ｜ [Opus 5.6 数据留存变更](https://claude.com/changelog/claude-opus-5-6-data-retention) ｜ [XSS 审计被拒案例](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)\n\n---\n\n### 2. 📌 Mistral Discovery：把前沿 AI 交到科学家手里 (来源: HackerNews)\n- **核心干货**：Mistral 发布面向科研场景的 Discovery 产品，主打\"frontier AI in the hands of scientists\"。在 OpenAI/Anthropic 卷通用助手和编程 agent 的当下，Mistral 选择在科研工作流里找差异化切口——数据、文献、实验设计的垂直整合。133 条评论说明这不是营销号级别的发布会，而是行业在认真掂量\"欧洲队\"能不能在垂直赛道扳回一城。\n- **毒舌/硬核点评**：别人卷谁的 agent 更能写代码，Mistral 去帮科学家读论文——这赛道冷门，但冷门往往意味着没人跟你抢。前提是它真能跑通科研的脏活，而不是又一个\"AI for Science\"的 PPT。\n- **🔗 传送门**：[点击直达官网](https://mistral.ai/news/mistral-discovery/)\n\n---\n\n### 3. 📌 PyMilvus 发布管线遭劫持：向量数据库 SDK 成供应链攻击新靶点 (来源: Tech RSS)\n- **核心干货**：PyMilvus 3.0.6 被曝发布管线遭滥用，攻击者借官方 Python SDK 的更新通道窃取云端与 AI 开发者的凭证。多家安全厂商（Aikido、Socket、JFrog 等）同时披露，说明这不是误报。AI 基础设施的供应链正在成为高价值目标——因为一个开发者的云凭证，背后往往是一整个算力集群和数据集。\n- **毒舌/硬核点评**：AI 时代最值钱的不是模型权重，是你那串能开算力集群的 API Key。版本号从 3.0.5 跳到 3.0.6 的瞬间，你的凭证可能已经在别人手里了。\n- **🔗 传送门**：[点击直达报道](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"工具可以替你写代码，但没法替你承担后果——当护栏开始怀疑你，先别急着换工具，先想想你的凭证还姓不姓你。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-23\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Mistral Discovery：把前沿 AI 塞进科学家手里 (来源: HackerNews)\n- **核心干货**：Mistral 发布 Discovery，定位\"面向科学家的前沿 AI\"，试图在 OpenAI/Google 的通用模型叙事之外，切出科研垂直场景。配合同日发布的 Max 档定价（$1.8k 的\"Vibe 用量\"），Mistral 正在用\"科学+高端订阅\"双线证明自己不只是欧洲版套壳选手。\n- **毒舌/硬核点评**：一边喊\"科学家的 AI\"，一边挂出 $1.8k 的价签——这波是把\"科研情怀\"和\"钱包厚度\"打包卖了。 Discovery 能不能打，取决于它是真懂蛋白质折叠，还是只会写论文摘要。\n- **🔗 传送门**：[点击直达原链接](https://mistral.ai/news/mistral-discovery/)\n\n---\n\n### 2. 📌 Starship 双着陆成功：筷子夹住了，然后呢？ (来源: HackerNews)\n- **核心干货**：SpaceX Starship Flight 16 完成双着陆尝试，HN 直接炸到 1280 分、675 条评论。这是重型可复用火箭从\"能飞\"迈向\"能反复飞\"的关键节点，直接决定星链二代部署和深空任务的经济性天花板。\n- **毒舌/硬核点评**：火箭回收已经不算新闻了，现在连\"双着陆\"都成了常规操作——马斯克把航天干成了物流。真正的问题是：发射成本降到这个份上，还有几家火箭公司能靠\"便宜\"讲故事？\n- **🔗 传送门**：[点击直达原链接](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)\n\n---\n\n### 3. 📌 Cloudflare 悄悄删掉\"不训练你的数据\"承诺 (来源: HackerNews)\n- **核心干货**：Cloudflare 的 Responsible AI 页面在 12 月 8 日还写着\"我们不自己训练 LLM，客户无需担心数据被用于训练\"，如今这句话被删了。配合 OpenRouter 同日推出\"Verified ZDR\"（零数据留存验证），AI 数据隐私正在从\"口头承诺\"变成\"可审计合约\"。\n- **毒舌/硬核点评**：删一句话比发一篇公关稿诚实多了——至少它没撒谎，只是不再承诺。当\"我们不训练你的数据\"从卖点变成免责声明，整个 AI 基础设施行业的数据伦理，基本靠第三方审计和用户自己盯着了。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51016411)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术圈最贵的不是算力，是那句'我们不会用你的数据'——因为它随时可以被删掉。\"",
   "briefing_items": [
     {
-      "title": "Claude 信任危机集中爆发：XSS 审计被拒、默认数据留存、用户集体出走",
+      "title": "Mistral Discovery：把前沿 AI 塞进科学家手里",
       "source": "HackerNews",
-      "summary": "三条高热度帖子指向同一件事——Anthropic 收紧 Claude 的安全护栏后，模型拒绝在用户自有网站上完成 XSS 审计（除非授予\"Defense Access\"），同时 Opus 5.6 改为默认留存用户数据。Ask HN 上 439 条评论在讨论\"你从 Claude Code 迁移到哪了\"，付费最高档的用户正在用脚投票。对每天靠 agentic coding 吃饭的开发者来说，这是关于\"工具主权\"的一次公开摊牌。",
-      "commentary": "护栏拦的是黑客，结果先拦住了付钱的正主。当你的代码审计工具开始审查你，是时候重新算算订阅费和信任的性价比了。",
-      "url": ""
+      "summary": "Mistral 发布 Discovery，定位\"面向科学家的前沿 AI\"，试图在 OpenAI/Google 的通用模型叙事之外，切出科研垂直场景。配合同日发布的 Max 档定价（$1.8k 的\"Vibe 用量\"），Mistral 正在用\"科学+高端订阅\"双线证明自己不只是欧洲版套壳选手。",
+      "commentary": "一边喊\"科学家的 AI\"，一边挂出 $1.8k 的价签——这波是把\"科研情怀\"和\"钱包厚度\"打包卖了。 Discovery 能不能打，取决于它是真懂蛋白质折叠，还是只会写论文摘要。",
+      "url": "https://mistral.ai/news/mistral-discovery/"
     },
     {
-      "title": "Mistral Discovery：把前沿 AI 交到科学家手里",
+      "title": "Starship 双着陆成功：筷子夹住了，然后呢？",
       "source": "HackerNews",
-      "summary": "Mistral 发布面向科研场景的 Discovery 产品，主打\"frontier AI in the hands of scientists\"。在 OpenAI/Anthropic 卷通用助手和编程 agent 的当下，Mistral 选择在科研工作流里找差异化切口——数据、文献、实验设计的垂直整合。133 条评论说明这不是营销号级别的发布会，而是行业在认真掂量\"欧洲队\"能不能在垂直赛道扳回一城。",
-      "commentary": "别人卷谁的 agent 更能写代码，Mistral 去帮科学家读论文——这赛道冷门，但冷门往往意味着没人跟你抢。前提是它真能跑通科研的脏活，而不是又一个\"AI for Science\"的 PPT。",
-      "url": ""
+      "summary": "SpaceX Starship Flight 16 完成双着陆尝试，HN 直接炸到 1280 分、675 条评论。这是重型可复用火箭从\"能飞\"迈向\"能反复飞\"的关键节点，直接决定星链二代部署和深空任务的经济性天花板。",
+      "commentary": "火箭回收已经不算新闻了，现在连\"双着陆\"都成了常规操作——马斯克把航天干成了物流。真正的问题是：发射成本降到这个份上，还有几家火箭公司能靠\"便宜\"讲故事？",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
     },
     {
-      "title": "PyMilvus 发布管线遭劫持：向量数据库 SDK 成供应链攻击新靶点",
-      "source": "Tech RSS",
-      "summary": "PyMilvus 3.0.6 被曝发布管线遭滥用，攻击者借官方 Python SDK 的更新通道窃取云端与 AI 开发者的凭证。多家安全厂商（Aikido、Socket、JFrog 等）同时披露，说明这不是误报。AI 基础设施的供应链正在成为高价值目标——因为一个开发者的云凭证，背后往往是一整个算力集群和数据集。",
-      "commentary": "AI 时代最值钱的不是模型权重，是你那串能开算力集群的 API Key。版本号从 3.0.5 跳到 3.0.6 的瞬间，你的凭证可能已经在别人手里了。",
-      "url": ""
+      "title": "Cloudflare 悄悄删掉\"不训练你的数据\"承诺",
+      "source": "HackerNews",
+      "summary": "Cloudflare 的 Responsible AI 页面在 12 月 8 日还写着\"我们不自己训练 LLM，客户无需担心数据被用于训练\"，如今这句话被删了。配合 OpenRouter 同日推出\"Verified ZDR\"（零数据留存验证），AI 数据隐私正在从\"口头承诺\"变成\"可审计合约\"。",
+      "commentary": "删一句话比发一篇公关稿诚实多了——至少它没撒谎，只是不再承诺。当\"我们不训练你的数据\"从卖点变成免责声明，整个 AI 基础设施行业的数据伦理，基本靠第三方审计和用户自己盯着了。",
+      "url": "https://news.ycombinator.com/item?id=51016411"
     },
     {
-      "quote": "\"工具可以替你写代码，但没法替你承担后果——当护栏开始怀疑你，先别急着换工具，先想想你的凭证还姓不姓你。\""
+      "quote": "\"技术圈最贵的不是算力，是那句'我们不会用你的数据'——因为它随时可以被删掉。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51002896",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.<p>With the recent guardrails changes, I no longer trust the model to write secure code.<p>Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "id": "hn:51008888",
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "summary": "Friendly reminder: You can influence what appears on the HN frontpage.<p>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the best place to catch stories early.<p>[0] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest\">https:&#x2F;&#",
+      "url": "https://news.ycombinator.com/item?id=51008888",
       "source": "Hacker News",
-      "score": 1013,
-      "comments": 439
-    },
-    {
-      "id": "hn:51006911",
-      "title": "Endometriosis: A cancer-like phenomenon",
-      "summary": "",
-      "url": "https://www.intechopen.com/chapters/1241764",
-      "source": "Hacker News",
-      "score": 370,
-      "comments": 102
-    },
-    {
-      "id": "hn:51005157",
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "summary": "",
-      "url": "https://developer.bosch-homecomfortgroup.com/",
-      "source": "Hacker News",
-      "score": 360,
-      "comments": 190
-    },
-    {
-      "id": "hn:51006486",
-      "title": "Linux on Apple Silicon M1-M6",
-      "summary": "",
-      "url": "https://aurorasilicon.org/",
-      "source": "Hacker News",
-      "score": 536,
-      "comments": 413
+      "score": 657,
+      "comments": 76
     },
     {
       "id": "hn:51008586",
@@ -72,44 +45,98 @@
       "summary": "",
       "url": "https://mistral.ai/news/mistral-discovery/",
       "source": "Hacker News",
-      "score": 680,
-      "comments": 133
+      "score": 1407,
+      "comments": 274
     },
     {
-      "id": "hn:51002442",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "id": "hn:51012951",
+      "title": "OpenRouter Introduces \"Verified ZDR\"",
       "summary": "",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
       "source": "Hacker News",
-      "score": 1523,
-      "comments": 459
+      "score": 419,
+      "comments": 187
     },
     {
-      "id": "hn:51009951",
-      "title": "Claude Opus 5.6 requires data retention by default",
-      "summary": "",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "id": "hn:50998293",
+      "title": "New York governor vetoes threat to the open web",
+      "summary": "See also <a href=\"https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcome...</a>",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
       "source": "Hacker News",
-      "score": 356,
-      "comments": 186
+      "score": 383,
+      "comments": 97
     },
     {
-      "id": "hn:50975459",
-      "title": "Ruby 4.1 is the most memory efficient version of Ruby",
+      "id": "hn:51012173",
+      "title": "Google got Gemini back to the frontier",
       "summary": "",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
-      "score": 136,
-      "comments": 66
+      "score": 335,
+      "comments": 142
     },
     {
-      "id": "hn:51010508",
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "id": "lob:pejtxv",
+      "title": "The Rising Cost of Securing hyper",
       "summary": "",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
+      "source": "Lobste.rs",
+      "score": 69,
+      "comments": 16,
+      "tags": [
+        "rust",
+        "security"
+      ]
+    },
+    {
+      "id": "lob:azcrgi",
+      "title": "AI in programming languages theory: a position paper",
+      "summary": "",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "source": "Lobste.rs",
+      "score": 45,
+      "comments": 23,
+      "tags": [
+        "ai",
+        "pdf",
+        "plt"
+      ]
+    },
+    {
+      "id": "hn:51014479",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "summary": "",
+      "url": "https://mistral.ai/pricing/",
       "source": "Hacker News",
-      "score": 123,
+      "score": 222,
       "comments": 49
+    },
+    {
+      "id": "hn:51012156",
+      "title": "Starship Caught",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News",
+      "score": 1280,
+      "comments": 675
+    },
+    {
+      "id": "hn:51017091",
+      "title": "Clint Eastwood has died",
+      "summary": "",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "source": "Hacker News",
+      "score": 415,
+      "comments": 107
+    },
+    {
+      "id": "hn:51016411",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "score": 305,
+      "comments": 30
     },
     {
       "id": "lob:xl2iuk",
@@ -117,45 +144,23 @@
       "summary": "",
       "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
       "source": "Lobste.rs",
-      "score": 73,
-      "comments": 20,
+      "score": 83,
+      "comments": 22,
       "tags": [
         "css"
       ]
     },
     {
-      "id": "lob:ptiq4n",
-      "title": "I want to write good documentation, how do I become a better technical writer?",
-      "summary": "<p>As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.\nI'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?</p>\n",
-      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-      "source": "Lobste.rs",
-      "score": 88,
-      "comments": 50,
-      "tags": [
-        "ask",
-        "practices"
-      ]
-    },
-    {
-      "id": "lob:widi4g",
-      "title": "Working on Servo and improving the web platform for everyone",
+      "id": "lob:efuanp",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
       "summary": "",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
       "source": "Lobste.rs",
-      "score": 95,
-      "comments": 18,
+      "score": 38,
+      "comments": 9,
       "tags": [
-        "browsers"
+        "ai"
       ]
-    },
-    {
-      "id": "hn:51006467",
-      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-      "summary": "",
-      "url": "https://lwn.net/Articles/1115634/",
-      "source": "Hacker News",
-      "score": 117,
-      "comments": 52
     },
     {
       "id": "rss:85af27237d",
@@ -171,37 +176,49 @@
       "summary": "",
       "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
       "source": "Lobste.rs",
-      "score": 44,
-      "comments": 22,
+      "score": 53,
+      "comments": 31,
       "tags": [
         "web"
       ]
     },
     {
-      "id": "lob:azcrgi",
-      "title": "AI in programming languages theory: a position paper",
+      "id": "lob:pvn3lv",
+      "title": "The Small Website Discoverability Crisis (2021)",
       "summary": "",
-      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
       "source": "Lobste.rs",
-      "score": 31,
-      "comments": 10,
+      "score": 43,
+      "comments": 12,
       "tags": [
-        "ai",
-        "pdf",
-        "plt"
+        "culture"
       ]
     },
     {
-      "id": "lob:fi3g6k",
-      "title": "How well does your favorite database simplify a WHERE filter?",
+      "id": "lob:givqzm",
+      "title": "The Joy of Missing Out",
       "summary": "",
-      "url": "https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1",
+      "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
       "source": "Lobste.rs",
-      "score": 27,
-      "comments": 8,
+      "score": 39,
+      "comments": 11,
       "tags": [
-        "databases"
+        "philosophy"
       ]
+    },
+    {
+      "id": "arxiv:2612.37731v1",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x",
+      "url": "https://arxiv.org/abs/2612.37731v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.PL",
+        "cs.AI",
+        "cs.CR",
+        "cs.SE"
+      ],
+      "arxiv_id": "2612.37731v1"
     },
     {
       "id": "rss:d7c2fef827",
@@ -212,30 +229,16 @@
       "score": 0
     },
     {
-      "id": "lob:raco1t",
-      "title": "Lockfree Programming: A Mental Model (2023)",
+      "id": "lob:mywfba",
+      "title": "2027 will be a pivotal year for Rust",
       "summary": "",
-      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
       "source": "Lobste.rs",
-      "score": 35,
-      "comments": 7,
+      "score": 12,
+      "comments": 18,
       "tags": [
-        "compsci",
-        "performance"
+        "rust"
       ]
-    },
-    {
-      "id": "arxiv:2612.35527v1",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retr",
-      "url": "https://arxiv.org/abs/2612.35527v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.35527v1"
     }
   ],
   "ai_curated": true
