@@ -1,29 +1,29 @@
-# 🗞️ 每日硬核情报简报 | 2026-12-23
+# 🗞️ 每日硬核情报简报 | 2026-12-24
 
 > 💡 *"用最毒舌的视角，看最前沿的科技。"*
 
 ---
 
-### 1. 📌 Mistral Discovery：把前沿 AI 塞进科学家手里 (来源: HackerNews)
-- **核心干货**：Mistral 发布 Discovery，定位"面向科学家的前沿 AI"，试图在 OpenAI/Google 的通用模型叙事之外，切出科研垂直场景。配合同日发布的 Max 档定价（$1.8k 的"Vibe 用量"），Mistral 正在用"科学+高端订阅"双线证明自己不只是欧洲版套壳选手。
-- **毒舌/硬核点评**：一边喊"科学家的 AI"，一边挂出 $1.8k 的价签——这波是把"科研情怀"和"钱包厚度"打包卖了。 Discovery 能不能打，取决于它是真懂蛋白质折叠，还是只会写论文摘要。
-- **🔗 传送门**：[点击直达原链接](https://mistral.ai/news/mistral-discovery/)
+### 1. 📌 Inferrax：Rust + Metal 4.1 把 95B MoE 塞进 23 GiB 显存 (来源: HackerNews)
+- **核心干货**：一个纯 Rust 编写的 LLM 推理引擎，直接吃 Metal 4.1，在 23 GiB 统一内存里跑起 95B 参数的 MoE 模型。这意味着 Apple Silicon 用户终于不用对着 128GB 的 Mac Studio 流口水，也能在本地撬动准旗舰级模型——对"云端 API 依赖症"是一记实打实的耳光。
+- **毒舌/硬核点评**：CUDA 生态护城河被 Rust + Metal 从侧面凿了个洞。英伟达看了会沉默，苹果看了会流泪——终于有人认真榨干那颗 M 系列芯片了，而不是拿它剪视频。
+- **🔗 传送门**：[点击直达原链接](https://github.com/erfanzar/inferrex)
 
 ---
 
-### 2. 📌 Starship 双着陆成功：筷子夹住了，然后呢？ (来源: HackerNews)
-- **核心干货**：SpaceX Starship Flight 16 完成双着陆尝试，HN 直接炸到 1280 分、675 条评论。这是重型可复用火箭从"能飞"迈向"能反复飞"的关键节点，直接决定星链二代部署和深空任务的经济性天花板。
-- **毒舌/硬核点评**：火箭回收已经不算新闻了，现在连"双着陆"都成了常规操作——马斯克把航天干成了物流。真正的问题是：发射成本降到这个份上，还有几家火箭公司能靠"便宜"讲故事？
-- **🔗 传送门**：[点击直达原链接](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)
+### 2. 📌 Claude 5.6 砍掉 JSON 输出保证，还照常收费 (来源: HackerNews)
+- **核心干货**：Anthropic 在新版本中取消了"保证输出合法 JSON"的承诺，但模型输出失败时账单照付。叠加同期限制预训练用例的争议，HN 上"脱离 Claude"（de-claude）的情绪彻底引爆，用户开始认真评估开源权重模型作为替代。
+- **毒舌/硬核点评**：结构化输出本是厂商自己画的饼，现在饼没了，碗还得你洗。API 的可靠性承诺一旦变成"尽力而为"，那定价权就该跟着贬值——市场迟早会教它做人。
+- **🔗 传送门**：[点击直达原链接](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)
 
 ---
 
-### 3. 📌 Cloudflare 悄悄删掉"不训练你的数据"承诺 (来源: HackerNews)
-- **核心干货**：Cloudflare 的 Responsible AI 页面在 12 月 8 日还写着"我们不自己训练 LLM，客户无需担心数据被用于训练"，如今这句话被删了。配合 OpenRouter 同日推出"Verified ZDR"（零数据留存验证），AI 数据隐私正在从"口头承诺"变成"可审计合约"。
-- **毒舌/硬核点评**：删一句话比发一篇公关稿诚实多了——至少它没撒谎，只是不再承诺。当"我们不训练你的数据"从卖点变成免责声明，整个 AI 基础设施行业的数据伦理，基本靠第三方审计和用户自己盯着了。
-- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51016411)
+### 3. 📌 PyMilvus 发布流水线遭劫持，云与 AI 开发者凭证成靶心 (来源: Tech RSS)
+- **核心干货**：官方 Python SDK PyMilvus 的 PyPI 版本 3.0.6 被曝遭供应链攻击，攻击者滥用发布流水线，目标直指云服务与 AI 开发者的凭证。多家安全厂商（Socket、JFrog、Endor Labs 等）同时披露，波及范围覆盖向量数据库生态。
+- **毒舌/硬核点评**：AI 热潮里最赚钱的不是模型公司，是扒凭证的黑客。你训练数据没偷到，人家的私钥先到手了——发布流水线的权限管理，比你的 prompt 工程重要一万倍。
+- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
 
 ---
 
 ### 🗣️ 今日顶男金句
-> "技术圈最贵的不是算力，是那句'我们不会用你的数据'——因为它随时可以被删掉。"
+"技术圈最大的幻觉，是以为厂商的承诺会像代码一样可回滚——它只会像账单一样不可撤销。"

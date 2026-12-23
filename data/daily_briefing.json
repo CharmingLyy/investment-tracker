@@ -1,79 +1,94 @@
 {
-  "date": "2026-12-23",
-  "update_time": "2026-12-23 05:26:58",
+  "date": "2026-12-24",
+  "update_time": "2026-12-23 18:46:50",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-23\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Mistral Discovery：把前沿 AI 塞进科学家手里 (来源: HackerNews)\n- **核心干货**：Mistral 发布 Discovery，定位\"面向科学家的前沿 AI\"，试图在 OpenAI/Google 的通用模型叙事之外，切出科研垂直场景。配合同日发布的 Max 档定价（$1.8k 的\"Vibe 用量\"），Mistral 正在用\"科学+高端订阅\"双线证明自己不只是欧洲版套壳选手。\n- **毒舌/硬核点评**：一边喊\"科学家的 AI\"，一边挂出 $1.8k 的价签——这波是把\"科研情怀\"和\"钱包厚度\"打包卖了。 Discovery 能不能打，取决于它是真懂蛋白质折叠，还是只会写论文摘要。\n- **🔗 传送门**：[点击直达原链接](https://mistral.ai/news/mistral-discovery/)\n\n---\n\n### 2. 📌 Starship 双着陆成功：筷子夹住了，然后呢？ (来源: HackerNews)\n- **核心干货**：SpaceX Starship Flight 16 完成双着陆尝试，HN 直接炸到 1280 分、675 条评论。这是重型可复用火箭从\"能飞\"迈向\"能反复飞\"的关键节点，直接决定星链二代部署和深空任务的经济性天花板。\n- **毒舌/硬核点评**：火箭回收已经不算新闻了，现在连\"双着陆\"都成了常规操作——马斯克把航天干成了物流。真正的问题是：发射成本降到这个份上，还有几家火箭公司能靠\"便宜\"讲故事？\n- **🔗 传送门**：[点击直达原链接](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)\n\n---\n\n### 3. 📌 Cloudflare 悄悄删掉\"不训练你的数据\"承诺 (来源: HackerNews)\n- **核心干货**：Cloudflare 的 Responsible AI 页面在 12 月 8 日还写着\"我们不自己训练 LLM，客户无需担心数据被用于训练\"，如今这句话被删了。配合 OpenRouter 同日推出\"Verified ZDR\"（零数据留存验证），AI 数据隐私正在从\"口头承诺\"变成\"可审计合约\"。\n- **毒舌/硬核点评**：删一句话比发一篇公关稿诚实多了——至少它没撒谎，只是不再承诺。当\"我们不训练你的数据\"从卖点变成免责声明，整个 AI 基础设施行业的数据伦理，基本靠第三方审计和用户自己盯着了。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51016411)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术圈最贵的不是算力，是那句'我们不会用你的数据'——因为它随时可以被删掉。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-24\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Inferrax：Rust + Metal 4.1 把 95B MoE 塞进 23 GiB 显存 (来源: HackerNews)\n- **核心干货**：一个纯 Rust 编写的 LLM 推理引擎，直接吃 Metal 4.1，在 23 GiB 统一内存里跑起 95B 参数的 MoE 模型。这意味着 Apple Silicon 用户终于不用对着 128GB 的 Mac Studio 流口水，也能在本地撬动准旗舰级模型——对\"云端 API 依赖症\"是一记实打实的耳光。\n- **毒舌/硬核点评**：CUDA 生态护城河被 Rust + Metal 从侧面凿了个洞。英伟达看了会沉默，苹果看了会流泪——终于有人认真榨干那颗 M 系列芯片了，而不是拿它剪视频。\n- **🔗 传送门**：[点击直达原链接](https://github.com/erfanzar/inferrex)\n\n---\n\n### 2. 📌 Claude 5.6 砍掉 JSON 输出保证，还照常收费 (来源: HackerNews)\n- **核心干货**：Anthropic 在新版本中取消了\"保证输出合法 JSON\"的承诺，但模型输出失败时账单照付。叠加同期限制预训练用例的争议，HN 上\"脱离 Claude\"（de-claude）的情绪彻底引爆，用户开始认真评估开源权重模型作为替代。\n- **毒舌/硬核点评**：结构化输出本是厂商自己画的饼，现在饼没了，碗还得你洗。API 的可靠性承诺一旦变成\"尽力而为\"，那定价权就该跟着贬值——市场迟早会教它做人。\n- **🔗 传送门**：[点击直达原链接](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)\n\n---\n\n### 3. 📌 PyMilvus 发布流水线遭劫持，云与 AI 开发者凭证成靶心 (来源: Tech RSS)\n- **核心干货**：官方 Python SDK PyMilvus 的 PyPI 版本 3.0.6 被曝遭供应链攻击，攻击者滥用发布流水线，目标直指云服务与 AI 开发者的凭证。多家安全厂商（Socket、JFrog、Endor Labs 等）同时披露，波及范围覆盖向量数据库生态。\n- **毒舌/硬核点评**：AI 热潮里最赚钱的不是模型公司，是扒凭证的黑客。你训练数据没偷到，人家的私钥先到手了——发布流水线的权限管理，比你的 prompt 工程重要一万倍。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)\n\n---\n\n### 🗣️ 今日顶男金句\n\"技术圈最大的幻觉，是以为厂商的承诺会像代码一样可回滚——它只会像账单一样不可撤销。\"",
   "briefing_items": [
     {
-      "title": "Mistral Discovery：把前沿 AI 塞进科学家手里",
+      "title": "Inferrax：Rust + Metal 4.1 把 95B MoE 塞进 23 GiB 显存",
       "source": "HackerNews",
-      "summary": "Mistral 发布 Discovery，定位\"面向科学家的前沿 AI\"，试图在 OpenAI/Google 的通用模型叙事之外，切出科研垂直场景。配合同日发布的 Max 档定价（$1.8k 的\"Vibe 用量\"），Mistral 正在用\"科学+高端订阅\"双线证明自己不只是欧洲版套壳选手。",
-      "commentary": "一边喊\"科学家的 AI\"，一边挂出 $1.8k 的价签——这波是把\"科研情怀\"和\"钱包厚度\"打包卖了。 Discovery 能不能打，取决于它是真懂蛋白质折叠，还是只会写论文摘要。",
-      "url": "https://mistral.ai/news/mistral-discovery/"
+      "summary": "一个纯 Rust 编写的 LLM 推理引擎，直接吃 Metal 4.1，在 23 GiB 统一内存里跑起 95B 参数的 MoE 模型。这意味着 Apple Silicon 用户终于不用对着 128GB 的 Mac Studio 流口水，也能在本地撬动准旗舰级模型——对\"云端 API 依赖症\"是一记实打实的耳光。",
+      "commentary": "CUDA 生态护城河被 Rust + Metal 从侧面凿了个洞。英伟达看了会沉默，苹果看了会流泪——终于有人认真榨干那颗 M 系列芯片了，而不是拿它剪视频。",
+      "url": "https://github.com/erfanzar/inferrex"
     },
     {
-      "title": "Starship 双着陆成功：筷子夹住了，然后呢？",
+      "title": "Claude 5.6 砍掉 JSON 输出保证，还照常收费",
       "source": "HackerNews",
-      "summary": "SpaceX Starship Flight 16 完成双着陆尝试，HN 直接炸到 1280 分、675 条评论。这是重型可复用火箭从\"能飞\"迈向\"能反复飞\"的关键节点，直接决定星链二代部署和深空任务的经济性天花板。",
-      "commentary": "火箭回收已经不算新闻了，现在连\"双着陆\"都成了常规操作——马斯克把航天干成了物流。真正的问题是：发射成本降到这个份上，还有几家火箭公司能靠\"便宜\"讲故事？",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+      "summary": "Anthropic 在新版本中取消了\"保证输出合法 JSON\"的承诺，但模型输出失败时账单照付。叠加同期限制预训练用例的争议，HN 上\"脱离 Claude\"（de-claude）的情绪彻底引爆，用户开始认真评估开源权重模型作为替代。",
+      "commentary": "结构化输出本是厂商自己画的饼，现在饼没了，碗还得你洗。API 的可靠性承诺一旦变成\"尽力而为\"，那定价权就该跟着贬值——市场迟早会教它做人。",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
     },
     {
-      "title": "Cloudflare 悄悄删掉\"不训练你的数据\"承诺",
-      "source": "HackerNews",
-      "summary": "Cloudflare 的 Responsible AI 页面在 12 月 8 日还写着\"我们不自己训练 LLM，客户无需担心数据被用于训练\"，如今这句话被删了。配合 OpenRouter 同日推出\"Verified ZDR\"（零数据留存验证），AI 数据隐私正在从\"口头承诺\"变成\"可审计合约\"。",
-      "commentary": "删一句话比发一篇公关稿诚实多了——至少它没撒谎，只是不再承诺。当\"我们不训练你的数据\"从卖点变成免责声明，整个 AI 基础设施行业的数据伦理，基本靠第三方审计和用户自己盯着了。",
-      "url": "https://news.ycombinator.com/item?id=51016411"
-    },
-    {
-      "quote": "\"技术圈最贵的不是算力，是那句'我们不会用你的数据'——因为它随时可以被删掉。\""
+      "title": "PyMilvus 发布流水线遭劫持，云与 AI 开发者凭证成靶心",
+      "source": "Tech RSS",
+      "summary": "官方 Python SDK PyMilvus 的 PyPI 版本 3.0.6 被曝遭供应链攻击，攻击者滥用发布流水线，目标直指云服务与 AI 开发者的凭证。多家安全厂商（Socket、JFrog、Endor Labs 等）同时披露，波及范围覆盖向量数据库生态。",
+      "commentary": "AI 热潮里最赚钱的不是模型公司，是扒凭证的黑客。你训练数据没偷到，人家的私钥先到手了——发布流水线的权限管理，比你的 prompt 工程重要一万倍。",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
     }
   ],
   "candidates": [
     {
-      "id": "hn:51008888",
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "summary": "Friendly reminder: You can influence what appears on the HN frontpage.<p>Use the &quot;upvote&quot; triangle button next to any story to boost its points. The &#x2F;newest page is the best place to catch stories early.<p>[0] <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;newest\">https:&#x2F;&#",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "source": "Hacker News",
-      "score": 657,
-      "comments": 76
-    },
-    {
-      "id": "hn:51008586",
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "id": "hn:51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "summary": "",
-      "url": "https://mistral.ai/news/mistral-discovery/",
+      "url": "https://github.com/erfanzar/inferrex",
       "source": "Hacker News",
-      "score": 1407,
-      "comments": 274
+      "score": 236,
+      "comments": 59
     },
     {
-      "id": "hn:51012951",
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
+      "id": "hn:51020354",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks mach",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "score": 471,
+      "comments": 359
+    },
+    {
+      "id": "hn:51019176",
+      "title": "Moonshot Kimi 3.2 Flash",
       "summary": "",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "source": "Hacker News",
-      "score": 419,
-      "comments": 187
+      "score": 394,
+      "comments": 128
     },
     {
-      "id": "hn:50998293",
-      "title": "New York governor vetoes threat to the open web",
-      "summary": "See also <a href=\"https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcomes-governor-hochuls-veto-of-stealth-crawler-legislation&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcome...</a>",
-      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
-      "source": "Hacker News",
-      "score": 383,
-      "comments": 97
-    },
-    {
-      "id": "hn:51012173",
-      "title": "Google got Gemini back to the frontier",
+      "id": "hn:51025260",
+      "title": "Beating optimized CUDA with ordinary Rust",
       "summary": "",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
       "source": "Hacker News",
-      "score": 335,
-      "comments": 142
+      "score": 138,
+      "comments": 58
+    },
+    {
+      "id": "hn:51019938",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I&#x27;m kind of aggravated by the track. I&#x27;m annoyed enough to now explore open weight models, which I wasn&#x27;t doing earlier.<p>I have a protocol that I&#x27;ve developed. I have a board that I&#x27;ve dev",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "score": 1488,
+      "comments": 641
+    },
+    {
+      "id": "hn:51022703",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "summary": "",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "Hacker News",
+      "score": 504,
+      "comments": 151
+    },
+    {
+      "id": "hn:51022690",
+      "title": "Undocumented Hacker News Features",
+      "summary": "",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News",
+      "score": 409,
+      "comments": 127
     },
     {
       "id": "lob:pejtxv",
@@ -81,8 +96,8 @@
       "summary": "",
       "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
       "source": "Lobste.rs",
-      "score": 69,
-      "comments": 16,
+      "score": 106,
+      "comments": 43,
       "tags": [
         "rust",
         "security"
@@ -94,8 +109,8 @@
       "summary": "",
       "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
       "source": "Lobste.rs",
-      "score": 45,
-      "comments": 23,
+      "score": 51,
+      "comments": 32,
       "tags": [
         "ai",
         "pdf",
@@ -103,52 +118,13 @@
       ]
     },
     {
-      "id": "hn:51014479",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "id": "hn:51025885",
+      "title": "Shellvetica",
       "summary": "",
-      "url": "https://mistral.ai/pricing/",
+      "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
-      "score": 222,
-      "comments": 49
-    },
-    {
-      "id": "hn:51012156",
-      "title": "Starship Caught",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bbc.com&#x2F;news&#x2F;live&#x2F;c6y9948vyq7xt</a><p><a href=\"https:&#x2F;&#x2F;www.cnn.com&#x2F;2026&#x2F;12&#x2F;21&#x2F;science&#x2F;live-news&#x2F;spacex-starship-flight-16-double-",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "source": "Hacker News",
-      "score": 1280,
-      "comments": 675
-    },
-    {
-      "id": "hn:51017091",
-      "title": "Clint Eastwood has died",
-      "summary": "",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "source": "Hacker News",
-      "score": 415,
-      "comments": 107
-    },
-    {
-      "id": "hn:51016411",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "On December 8, the page said:<p>&gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261208220914&#x2F;https:&#x2F;&#x2F;www.cloudflare.c",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "score": 305,
-      "comments": 30
-    },
-    {
-      "id": "lob:xl2iuk",
-      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
-      "summary": "",
-      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
-      "source": "Lobste.rs",
-      "score": 83,
-      "comments": 22,
-      "tags": [
-        "css"
-      ]
+      "score": 307,
+      "comments": 66
     },
     {
       "id": "lob:efuanp",
@@ -156,43 +132,45 @@
       "summary": "",
       "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 9,
+      "score": 45,
+      "comments": 11,
       "tags": [
         "ai"
       ]
     },
     {
-      "id": "rss:85af27237d",
-      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-      "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks.\n\nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a malicio",
-      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:e5wpnr",
-      "title": "The Death of Flash",
-      "summary": "",
-      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/",
+      "id": "lob:u6lrzv",
+      "title": "Please just email me security reports",
+      "summary": "<p>Quick reminder. <a href=\"https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security\" rel=\"ugc\">My profile</a> and our repo's <a href=\"https://github.com/lobsters/lobsters/blob/main/SECURITY.md\" rel=\"ugc\">SECURITY.txt</a> have said for years to email me",
+      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
       "source": "Lobste.rs",
-      "score": 53,
-      "comments": 31,
+      "score": 72,
+      "comments": 18,
       "tags": [
-        "web"
+        "meta",
+        "security"
       ]
     },
     {
-      "id": "lob:pvn3lv",
-      "title": "The Small Website Discoverability Crisis (2021)",
+      "id": "lob:xl2iuk",
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
       "summary": "",
-      "url": "https://www.marginalia.nu/log/19-website-discoverability-crisis",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/",
       "source": "Lobste.rs",
-      "score": 43,
-      "comments": 12,
+      "score": 89,
+      "comments": 23,
       "tags": [
-        "culture"
+        "css"
       ]
+    },
+    {
+      "id": "hn:51025030",
+      "title": "Anthropic doesn't need you forever",
+      "summary": "Over the past week there&#x27;s been a significant amount of outrage over Anthropic&#x27;s decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to &quot;de-claude&quot;, forsaking their subscription and turning to competitors in hopes of ma",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "source": "Hacker News",
+      "score": 116,
+      "comments": 123
     },
     {
       "id": "lob:givqzm",
@@ -200,8 +178,8 @@
       "summary": "",
       "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
       "source": "Lobste.rs",
-      "score": 39,
-      "comments": 11,
+      "score": 51,
+      "comments": 14,
       "tags": [
         "philosophy"
       ]
@@ -223,22 +201,42 @@
     {
       "id": "rss:d7c2fef827",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has be",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI p",
       "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "source": "Tech RSS",
       "score": 0
     },
     {
-      "id": "lob:mywfba",
-      "title": "2027 will be a pivotal year for Rust",
+      "id": "lob:ykqvgb",
+      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
       "summary": "",
-      "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/",
+      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
       "source": "Lobste.rs",
-      "score": 12,
-      "comments": 18,
+      "score": 51,
+      "comments": 6,
       "tags": [
-        "rust"
+        "networking"
       ]
+    },
+    {
+      "id": "hn:51022222",
+      "title": "Companies Race to Make Their Cochlear Implants Invisible",
+      "summary": "",
+      "url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "source": "Hacker News",
+      "score": 83,
+      "comments": 48
+    },
+    {
+      "id": "arxiv:2612.37670v1",
+      "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
+      "summary": "Task vectors encode task-specific adaptations as layer-wise differences between fine-tuned and pre-trained model weights. Existing re-basin methods transfer task vectors from a source to a target architecture by aligning layer representations, but rely on predefined layer correspondences when model ",
+      "url": "https://arxiv.org/abs/2612.37670v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.37670v1"
     }
   ],
   "ai_curated": true
