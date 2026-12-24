@@ -1,7 +1,66 @@
 {
-  "update_time": "2026-12-24 15:12:40",
+  "update_time": "2026-12-24 18:35:09",
   "stocks": {
-    "a_stocks": [],
+    "a_stocks": [
+      {
+        "market": "A股",
+        "code": "002050",
+        "name": "三花智控",
+        "symbol": "sz.002050",
+        "industry": null,
+        "business": "冷热转换、智能控制的环境热管理解决方案开发，建筑暖通、电器设备和汽车热管理领域的专业化经营。",
+        "price": 36.04,
+        "open": 34.5,
+        "high": 36.66,
+        "low": 34.39,
+        "change_pct": 5.01,
+        "volume": 119321963,
+        "turnover": 42.85,
+        "market_cap": null,
+        "pe": 39.0,
+        "cash_flow": null,
+        "macd": 0.4208,
+        "macd_signal": 0.2327,
+        "macd_histogram": 0.3764,
+        "rsi": 57.09,
+        "ma": {
+          "MA5": 35.05,
+          "MA10": 34.82,
+          "MA20": 34.33,
+          "MA60": 33.87
+        },
+        "main_net_flow": null
+      },
+      {
+        "market": "A股",
+        "code": "601727",
+        "name": "上海电气",
+        "symbol": "sh.601727",
+        "industry": null,
+        "business": "新能源及环保设备、高效清洁能源设备、工业装备、现代服务业。",
+        "price": 6.11,
+        "open": 6.18,
+        "high": 6.19,
+        "low": 6.09,
+        "change_pct": -1.29,
+        "volume": 38402519,
+        "turnover": 2.35,
+        "market_cap": null,
+        "pe": 68.6,
+        "cash_flow": null,
+        "macd": 0.0306,
+        "macd_signal": 0.035,
+        "macd_histogram": -0.0088,
+        "rsi": 48.3,
+        "ma": {
+          "MA5": 6.18,
+          "MA10": 6.2,
+          "MA20": 6.18,
+          "MA60": 6.14
+        },
+        "main_net_flow": null
+      }
+    ],
     "hk_stocks": [
       {
         "market": "港股",
@@ -10,25 +69,25 @@
         "symbol": "01810",
         "industry": "Consumer Electronics",
         "business": "Xiaomi Corporation, an investment holding company, engages in the development an...",
-        "price": 25.28,
-        "open": 24.5,
-        "high": 25.46,
-        "low": 24.48,
-        "change_pct": 2.35,
+        "price": NaN,
+        "open": null,
+        "high": null,
+        "low": null,
+        "change_pct": NaN,
         "volume": 65660182,
         "turnover": null,
         "market_cap": 6499.19,
-        "pe": 18.19,
+        "pe": 18.59,
         "cash_flow": 360.82,
-        "macd": -0.6083,
-        "macd_signal": -0.738,
-        "macd_histogram": 0.2594,
-        "rsi": 48.42,
+        "macd": -0.7026,
+        "macd_signal": -0.7569,
+        "macd_histogram": 0.1086,
+        "rsi": 43.59,
         "ma": {
-          "MA5": 24.67,
-          "MA10": 24.66,
-          "MA20": 24.91,
-          "MA60": 26.41
+          "MA5": null,
+          "MA10": null,
+          "MA20": null,
+          "MA60": null
         },
         "main_net_flow": null
       }
@@ -41,25 +100,25 @@
         "symbol": "NVDA",
         "industry": "Semiconductors",
         "business": "NVIDIA Corporation operates as a data center scale AI infrastructure company in ...",
-        "price": 142.65,
+        "price": 141.83,
         "open": 140.03,
-        "high": 143.35,
+        "high": 143.57,
         "low": 139.88,
-        "change_pct": 1.31,
-        "volume": 39425167,
+        "change_pct": 0.72,
+        "volume": 113462924,
         "turnover": null,
-        "market_cap": 34231.2,
-        "pe": 15.32,
+        "market_cap": 34039.2,
+        "pe": 15.23,
         "cash_flow": 773.38,
-        "macd": -7.5263,
-        "macd_signal": -11.0536,
-        "macd_histogram": 7.0545,
-        "rsi": 48.0,
+        "macd": -7.5915,
+        "macd_signal": -11.0664,
+        "macd_histogram": 6.9497,
+        "rsi": 47.44,
         "ma": {
-          "MA5": 140.21,
-          "MA10": 133.25,
-          "MA20": 137.58,
-          "MA60": 177.74
+          "MA5": 140.05,
+          "MA10": 133.17,
+          "MA20": 137.54,
+          "MA60": 177.72
         },
         "main_net_flow": null
       },
@@ -70,25 +129,25 @@
         "symbol": "GOOG",
         "industry": "Internet Content & Information",
         "business": "Alphabet Inc. offers various products and platforms in the United States, Europe...",
-        "price": 288.33,
+        "price": 289.2,
         "open": 287.38,
-        "high": 289.1,
+        "high": 289.38,
         "low": 286.98,
-        "change_pct": 0.99,
-        "volume": 1624956,
+        "change_pct": 1.3,
+        "volume": 7217312,
         "turnover": null,
-        "market_cap": 35446.68,
-        "pe": 15.05,
+        "market_cap": 35554.25,
+        "pe": 14.92,
         "cash_flow": 11.62,
-        "macd": -1.612,
-        "macd_signal": -4.6104,
-        "macd_histogram": 5.9968,
-        "rsi": 55.51,
+        "macd": -1.5421,
+        "macd_signal": -4.5962,
+        "macd_histogram": 6.1083,
+        "rsi": 56.09,
         "ma": {
-          "MA5": 284.86,
-          "MA10": 274.83,
-          "MA20": 278.84,
-          "MA60": 298.55
+          "MA5": 285.04,
+          "MA10": 274.92,
+          "MA20": 278.88,
+          "MA60": 298.56
         },
         "main_net_flow": null
       },
@@ -99,25 +158,25 @@
         "symbol": "CRCL",
         "industry": "Capital Markets",
         "business": "Circle Internet Group, Inc. operates as a platform, network, and market infrastr...",
-        "price": 48.61,
+        "price": 47.85,
         "open": 48.45,
-        "high": 48.68,
+        "high": 48.69,
         "low": 47.18,
-        "change_pct": 3.82,
-        "volume": 2699589,
+        "change_pct": 2.2,
+        "volume": 6183836,
         "turnover": null,
-        "market_cap": 124.7,
-        "pe": 29.28,
+        "market_cap": 122.76,
+        "pe": 28.83,
         "cash_flow": 2.62,
-        "macd": -3.4662,
-        "macd_signal": -4.9199,
-        "macd_histogram": 2.9074,
-        "rsi": 46.75,
+        "macd": -3.5264,
+        "macd_signal": -4.9318,
+        "macd_histogram": 2.8106,
+        "rsi": 45.0,
         "ma": {
-          "MA5": 46.76,
-          "MA10": 44.75,
-          "MA20": 46.1,
-          "MA60": 64.01
+          "MA5": 46.6,
+          "MA10": 44.68,
+          "MA20": 46.06,
+          "MA60": 64.0
         },
         "main_net_flow": null
       },
@@ -128,25 +187,25 @@
         "symbol": "MP",
         "industry": "Other Industrial Metals & Mining",
         "business": "MP Materials Corp., together with its subsidiaries, produces rare earth material...",
-        "price": 39.17,
+        "price": 40.85,
         "open": 37.65,
-        "high": 39.22,
+        "high": 41.9,
         "low": 36.8,
-        "change_pct": -2.28,
-        "volume": 7085023,
+        "change_pct": 1.92,
+        "volume": 21195598,
         "turnover": null,
-        "market_cap": 69.82,
-        "pe": 141.41,
+        "market_cap": 72.82,
+        "pe": 147.49,
         "cash_flow": 4.1,
-        "macd": -0.0002,
-        "macd_signal": -0.5863,
-        "macd_histogram": 1.1721,
-        "rsi": 55.1,
+        "macd": 0.1342,
+        "macd_signal": -0.5594,
+        "macd_histogram": 1.3871,
+        "rsi": 59.24,
         "ma": {
-          "MA5": 38.2,
-          "MA10": 35.91,
-          "MA20": 37.12,
-          "MA60": 38.74
+          "MA5": 38.54,
+          "MA10": 36.08,
+          "MA20": 37.21,
+          "MA60": 38.77
         },
         "main_net_flow": null
       },
@@ -157,24 +216,24 @@
         "symbol": "PLTR",
         "industry": "Software - Infrastructure",
         "business": "Palantir Technologies Inc. builds and deploys software platforms for the intelli...",
-        "price": 208.58,
+        "price": 208.16,
         "open": 207.58,
         "high": 209.55,
         "low": 206.94,
-        "change_pct": 0.36,
-        "volume": 2169718,
+        "change_pct": 0.16,
+        "volume": 6059408,
         "turnover": null,
-        "market_cap": 5025.73,
-        "pe": 137.22,
+        "market_cap": 5015.61,
+        "pe": 139.7,
         "cash_flow": 26.52,
-        "macd": 8.6694,
-        "macd_signal": 5.4343,
-        "macd_histogram": 6.4701,
-        "rsi": 68.95,
+        "macd": 8.6362,
+        "macd_signal": 5.4281,
+        "macd_histogram": 6.4162,
+        "rsi": 68.74,
         "ma": {
-          "MA5": 206.69,
-          "MA10": 194.49,
-          "MA20": 187.04,
+          "MA5": 206.61,
+          "MA10": 194.45,
+          "MA20": 187.02,
           "MA60": 183.5
         },
         "main_net_flow": null
@@ -186,25 +245,25 @@
         "symbol": "NOW",
         "industry": "Software - Application",
         "business": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...",
-        "price": 79.6,
+        "price": 80.16,
         "open": 78.5,
-        "high": 80.12,
+        "high": 80.27,
         "low": 78.5,
-        "change_pct": 1.95,
-        "volume": 1847237,
+        "change_pct": 2.66,
+        "volume": 6777561,
         "turnover": null,
-        "market_cap": 826.18,
-        "pe": 57.27,
+        "market_cap": 831.99,
+        "pe": 57.67,
         "cash_flow": 57.54,
-        "macd": -6.2654,
-        "macd_signal": -7.4733,
-        "macd_histogram": 2.4159,
-        "rsi": 35.85,
+        "macd": -6.2205,
+        "macd_signal": -7.464,
+        "macd_histogram": 2.4871,
+        "rsi": 37.12,
         "ma": {
-          "MA5": 78.93,
-          "MA10": 78.05,
-          "MA20": 82.52,
-          "MA60": 108.96
+          "MA5": 79.04,
+          "MA10": 78.11,
+          "MA20": 82.55,
+          "MA60": 108.97
         },
         "main_net_flow": null
       },
@@ -215,25 +274,25 @@
         "symbol": "DDOG",
         "industry": "Software - Application",
         "business": "Datadog, Inc. operates an observability and security platform for cloud applicat...",
-        "price": 196.05,
+        "price": 196.83,
         "open": 194.68,
         "high": 198.0,
         "low": 194.68,
-        "change_pct": 0.44,
-        "volume": 149893,
+        "change_pct": 0.84,
+        "volume": 869916,
         "turnover": null,
-        "market_cap": 707.82,
-        "pe": 268.56,
+        "market_cap": 710.64,
+        "pe": 269.63,
         "cash_flow": 10.66,
-        "macd": 1.0923,
-        "macd_signal": -2.4006,
-        "macd_histogram": 6.9859,
-        "rsi": 53.03,
+        "macd": 1.1547,
+        "macd_signal": -2.388,
+        "macd_histogram": 7.0853,
+        "rsi": 53.43,
         "ma": {
-          "MA5": 198.99,
-          "MA10": 191.09,
-          "MA20": 186.01,
-          "MA60": 214.83
+          "MA5": 199.15,
+          "MA10": 191.16,
+          "MA20": 186.05,
+          "MA60": 214.84
         },
         "main_net_flow": null
       }
@@ -245,14 +304,14 @@
         "name": "Bitcoin",
         "symbol": "BTC",
         "industry": "Smart Contract Platform",
-        "price": 49361,
+        "price": 48825,
         "open": null,
-        "high": 49098,
-        "low": 46613,
-        "change_pct": 6.41,
-        "volume": 28693070845,
+        "high": 49866,
+        "low": 46836,
+        "change_pct": 3.98,
+        "volume": 32633646796,
         "turnover": null,
-        "market_cap": 9935.34,
+        "market_cap": 9825.64,
         "market_cap_rank": 1,
         "pe": null,
         "funding_rate": null,
@@ -260,24 +319,24 @@
         "etf_inflow": null,
         "etf_outflow": null,
         "etf_net_flow": null,
-        "macd": -2722.8386,
-        "macd_signal": -3816.6493,
-        "macd_histogram": 2187.6215,
-        "rsi": 48.47,
+        "macd": -2788.5753,
+        "macd_signal": -3829.7967,
+        "macd_histogram": 2082.4427,
+        "rsi": 46.42,
         "ma": {
-          "MA5": 47215.0,
-          "MA10": 46185.72,
-          "MA20": 46559.72,
-          "MA60": 60754.29
+          "MA5": 47050.19,
+          "MA10": 46103.31,
+          "MA20": 46518.52,
+          "MA60": 60740.56
         },
         "main_net_flow": null,
         "onchain": {
           "circulating_supply": 20124390.625,
           "total_supply": 20124390.625,
           "circ_ratio": 100.0,
-          "price_change_7d": 7.84253,
-          "price_change_30d": -17.85259,
-          "ath_pct": -60.85,
+          "price_change_7d": 5.56311,
+          "price_change_30d": -18.68403,
+          "ath_pct": -61.27,
           "ath_date": null,
           "categories": [
             "Smart Contract Platform",
@@ -297,15 +356,15 @@
         "code": "ethereum",
         "name": "Ethereum",
         "symbol": "ETH",
-        "industry": null,
-        "price": 1583.82,
+        "industry": "Smart Contract Platform",
+        "price": 1555.25,
         "open": null,
-        "high": 1576.74,
-        "low": 1497.71,
-        "change_pct": 6.13,
-        "volume": 9765510295,
+        "high": 1598.88,
+        "low": 1510.37,
+        "change_pct": 2.85,
+        "volume": 10897450543,
         "turnover": null,
-        "market_cap": 1938.02,
+        "market_cap": 1902.57,
         "market_cap_rank": 2,
         "pe": null,
         "funding_rate": null,
@@ -313,26 +372,30 @@
         "etf_inflow": null,
         "etf_outflow": null,
         "etf_net_flow": null,
-        "macd": -34.7874,
-        "macd_signal": -68.1321,
-        "macd_histogram": 66.6893,
-        "rsi": 53.41,
+        "macd": -37.8029,
+        "macd_signal": -68.7352,
+        "macd_histogram": 61.8646,
+        "rsi": 50.47,
         "ma": {
-          "MA5": 1537.91,
-          "MA10": 1494.17,
-          "MA20": 1464.6,
-          "MA60": 1780.51
+          "MA5": 1530.35,
+          "MA10": 1490.39,
+          "MA20": 1462.71,
+          "MA60": 1779.88
         },
         "main_net_flow": null,
         "onchain": {
           "circulating_supply": 122332152.42829268,
           "total_supply": 122332152.42829268,
-          "circ_ratio": null,
-          "price_change_7d": null,
-          "price_change_30d": null,
-          "ath_pct": null,
+          "circ_ratio": 100.0,
+          "price_change_7d": 4.2598,
+          "price_change_30d": -7.63513,
+          "ath_pct": -68.56,
           "ath_date": null,
-          "categories": [],
+          "categories": [
+            "Smart Contract Platform",
+            "Layer 1 (L1)",
+            "Ethereum Ecosystem"
+          ],
           "hash_rate": null,
           "active_addresses": null,
           "tx_fee_usd": null,
@@ -353,60 +416,12 @@
       "published": ""
     },
     {
-      "id": "fcdcfea061",
-      "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-      "summary": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "id": "d06ab75dc9",
+      "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+      "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
       "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 15:08:00 GMT"
-    },
-    {
-      "id": "099ad46478",
-      "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-      "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 15:01:00 GMT"
-    },
-    {
-      "id": "e00ccf88cb",
-      "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-      "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
-      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-      "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 15:01:00 GMT"
-    },
-    {
-      "id": "a41139124a",
-      "title": "Is it fair to ask a family member for a loan right before Christmas?",
-      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT"
-    },
-    {
-      "id": "6763abc238",
-      "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-      "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-      "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-      "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT"
-    },
-    {
-      "id": "a262b395b0",
-      "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-      "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 13:15:00 GMT"
-    },
-    {
-      "id": "299688608c",
-      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-      "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
-      "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-      "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 13:05:00 GMT"
+      "published": "Thu, 24 Dec 2026 18:24:00 GMT"
     },
     {
       "id": "3ad944aa7e",
@@ -414,154 +429,220 @@
       "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
       "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
       "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 12:55:00 GMT"
+      "published": "Thu, 24 Dec 2026 18:08:00 GMT"
     },
     {
-      "id": "34de9b5874",
-      "title": "You could have over $400 in unused perks hiding in your subscriptions",
-      "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
-      "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+      "id": "3fbf55844c",
+      "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+      "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
       "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 12:48:00 GMT"
+      "published": "Thu, 24 Dec 2026 18:00:00 GMT"
     },
     {
-      "id": "9562fefa7c",
-      "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-      "summary": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
-      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+      "id": "91ead54c92",
+      "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "summary": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+      "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
       "source": "feeds.marketwatch.com",
-      "published": "Thu, 24 Dec 2026 12:46:00 GMT"
+      "published": "Thu, 24 Dec 2026 17:59:00 GMT"
     },
     {
-      "id": "2731a20006",
-      "title": "Why is Coinbase stock climbing today?",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-coinbase-stock-climbing-today-93CH-5103914",
-      "source": "www.investing.com",
-      "published": "2026-12-24 15:03:46"
+      "id": "84960378af",
+      "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+      "summary": "Rates have been stuck in a narrow range and above 7% for several months.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Thu, 24 Dec 2026 17:53:00 GMT"
     },
     {
-      "id": "cffc94cfb3",
-      "title": "Why is Shopify stock climbing to a new 52-week high today?",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-shopify-stock-climbing-to-a-new-52week-high-today-93CH-5103913",
-      "source": "www.investing.com",
-      "published": "2026-12-24 15:01:32"
+      "id": "a41139124a",
+      "title": "Is it fair to ask a family member for a loan right before Christmas?",
+      "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Thu, 24 Dec 2026 16:46:00 GMT"
     },
     {
-      "id": "008ff09186",
-      "title": "ePlus stock hits 52-week high at $106.56",
-      "summary": "",
-      "link": "https://www.investing.com/news/company-news/eplus-stock-hits-52week-high-at-10656-93CH-5103912",
-      "source": "www.investing.com",
-      "published": "2026-12-24 15:01:04"
+      "id": "15d3f6b757",
+      "title": "Cyberattacks are driving the next big AI trade",
+      "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
+      "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Thu, 24 Dec 2026 16:45:00 GMT"
     },
     {
-      "id": "16908b7481",
-      "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/private-credit-roundup-as-2026-closes-redemptions-ease-and-loanstress-rises-5103825",
-      "source": "www.investing.com",
-      "published": "2026-12-24 15:00:24"
+      "id": "bde9974003",
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Thu, 24 Dec 2026 16:30:00 GMT"
     },
     {
-      "id": "5c9703c822",
-      "title": "Why is IREN stock climbing today?",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-iren-stock-climbing-today-93CH-5103911",
-      "source": "www.investing.com",
-      "published": "2026-12-24 14:59:51"
+      "id": "04a9c09c3b",
+      "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+      "summary": "“Her employer does not offer any retirement plan.”",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Thu, 24 Dec 2026 16:15:00 GMT"
     },
     {
-      "id": "3e23c5371f",
-      "title": "Why is Anthropic stock climbing to a 52-week high today?",
-      "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-climbing-to-a-52week-high-today-93CH-5103910",
-      "source": "www.investing.com",
-      "published": "2026-12-24 14:57:53"
+      "id": "b28c1ade15",
+      "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+      "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+      "source": "feeds.marketwatch.com",
+      "published": "Thu, 24 Dec 2026 16:04:00 GMT"
     },
     {
-      "id": "4faaad4aac",
-      "title": "Why is SanDisk stock rallying today?",
+      "id": "eae6bba87c",
+      "title": "Trump signs memo seeking ways to prevent offshoring of white-collar jobs",
       "summary": "",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-rallying-today-93CH-5103909",
+      "link": "https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011",
       "source": "www.investing.com",
-      "published": "2026-12-24 14:56:29"
+      "published": "2026-12-24 18:24:38"
     },
     {
-      "id": "9180876189",
-      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+      "id": "77eaf12a14",
+      "title": "Midcap defense stocks: valuations and outlook for 2027",
       "summary": "",
-      "link": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601",
+      "link": "https://www.investing.com/news/stock-market-news/midcap-defense-stocks-valuations-and-outlook-for-2027-93CH-5104009",
       "source": "www.investing.com",
-      "published": "2026-12-24 14:48:36"
+      "published": "2026-12-24 18:20:02"
     },
     {
-      "id": "26903eb3f7",
-      "title": "Five Below stock hits 52-week low at $173.01",
+      "id": "78f3f47d84",
+      "title": "Trump says he will sign law restricting China’s access to US AI chips, NBC News reports",
       "summary": "",
-      "link": "https://www.investing.com/news/company-news/five-below-stock-hits-52week-low-at-17301-93CH-5103907",
+      "link": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996",
       "source": "www.investing.com",
-      "published": "2026-12-24 14:47:08"
+      "published": "2026-12-24 18:18:22"
     },
     {
-      "id": "898146bd5e",
-      "title": "Copa Holdings SA stock hits 52-week high at 161.0 USD",
+      "id": "5691facb49",
+      "title": "Weekly earnings review: Dec 20–24 results and what they signaled",
       "summary": "",
-      "link": "https://www.investing.com/news/company-news/copa-holdings-sa-stock-hits-52week-high-at-1610-usd-93CH-5103906",
+      "link": "https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
       "source": "www.investing.com",
-      "published": "2026-12-24 14:45:58"
+      "published": "2026-12-24 18:14:54"
+    },
+    {
+      "id": "b38bdd754f",
+      "title": "AlfieHoldingsLimited Launches Alfie Secure Intelligence, a New AI-Powered Financial Data Security and Verification System",
+      "summary": "",
+      "link": "https://www.investing.com/news/press-releases/alfieholdingslimited-launches-alfie-secure-intelligence-a-new-aipowered-financial-data-security-and-verification-system-5104006",
+      "source": "www.investing.com",
+      "published": "2026-12-24 18:14:45"
+    },
+    {
+      "id": "c4f1054dfb",
+      "title": "Canadian aerospace valuations, earnings and peer multiples compared",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
+      "source": "www.investing.com",
+      "published": "2026-12-24 18:14:31"
+    },
+    {
+      "id": "ed8e8ef028",
+      "title": "Wall Street rises on Christmas Eve as U.S.-China trade truce lifts sentiment",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
+      "source": "www.investing.com",
+      "published": "2026-12-24 18:10:46"
+    },
+    {
+      "id": "bcee8f1698",
+      "title": "Toyota vs Hyundai: valuation verdict for global auto stocks",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
+      "source": "www.investing.com",
+      "published": "2026-12-24 18:09:54"
+    },
+    {
+      "id": "729f5803aa",
+      "title": "Coinbase, Circle and Block compared amid crypto equity rebound",
+      "summary": "",
+      "link": "https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002",
+      "source": "www.investing.com",
+      "published": "2026-12-24 18:09:42"
+    },
+    {
+      "id": "e037c4d5b2",
+      "title": "Centerspace merger with IRT set for Jan. 4, dividend declared",
+      "summary": "",
+      "link": "https://www.investing.com/news/company-news/centerspace-merger-with-irt-set-for-jan-4-dividend-declared-93CH-5104001",
+      "source": "www.investing.com",
+      "published": "2026-12-24 18:08:35"
     }
   ],
   "briefing": {
-    "date": "2026-12-24",
-    "update_time": "2026-12-24 05:30:49",
+    "date": "2026-12-25",
+    "update_time": "2026-12-24 18:25:44",
     "candidate_count": 20,
-    "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-24\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 用普通 Rust 打败优化过的 CUDA (来源: HackerNews)\n- **核心干货**：VectorWare 团队证明，不写一行 CUDA、不碰 PTX 汇编，纯靠\"普通 Rust\"就能在特定计算负载上反超手工优化的 CUDA 内核。这不是\"Rust 重写一切\"的又一次布道，而是把 GPU 编程从 NVIDIA 的护城河里往外拽了一步——编译器抽象层正在吃掉底层优化的红利。\n- **毒舌/硬核点评**：CUDA 工程师苦熬三个月的手写 kernel 被 rustc 一键超车，建议 NVIDIA 把\"护城河\"三个字从 PPT 里删了，改叫\"收费停车场\"。\n- **🔗 传送门**：[点击直达原链接](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)\n\n---\n\n### 2. 📌 我们正在进入\"软件奇点\" (来源: HackerNews)\n- **核心干货**：Boris Cherny 这篇长文把当下 AI 编码工具的进化曲线拉直了看：当模型能自主完成从需求到部署的完整闭环，软件生产的边际成本趋近于零，整个行业的瓶颈将从\"写代码\"转移到\"定义问题\"和\"验证结果\"。826 条评论的混战说明——没人愿意承认自己可能站在被替代的那一侧。\n- **毒舌/硬核点评**：奇点论每年都有人喊，但这次评论区吵到 826 楼还没散场，说明大家嘴上不信、手上已经在改简历了。\n- **🔗 传送门**：[点击直达原链接](https://borischerny.com/ai/2026/12/21/software-singularity.html)\n\n---\n\n### 3. 📌 旗舰猜想被证伪，计算机科学家集体破防 (来源: Lobste.rs / Quanta)\n- **核心干货**：Quanta 报道了一个长期被视为\"旗舰级\"的理论猜想被正式证伪，整个理论计算机科学圈陷入震荡。这类结果的价值不在\"打脸\"，而在于它拆掉了一块地基——依赖该猜想的算法设计与复杂度结论需要重新审视，可能催生新的下界证明路径。\n- **毒舌/硬核点评**：理论 CS 圈难得上一次头条，方式却是\"我们错了\"。挺好，比某些领域十年不认错强多了。\n- **🔗 传送门**：[点击直达原链接](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"当写代码的成本趋近于零，你唯一还值钱的东西，就是知道该写什么——以及敢不敢为它负责。\"",
+    "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-25\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 英伟达要当\"前沿模型公司\"了 (来源: HackerNews)\n- **核心干货**：黄仁勋公开宣称英伟达不再只是卖铲子的，要亲自下场做前沿 AI 模型。这意味着全球最大算力供应商从\"基础设施层\"直接杀入\"应用层\"，与自己的大客户（OpenAI、Anthropic、Google）正面竞争。\n- **毒舌/硬核点评**：卖铲子的突然说\"我也要挖金矿\"，矿工们的心情大概和当年 AWS 推出自研芯片时一样复杂。黄老板的逻辑没毛病——算力霸权终归要变现成模型霸权，但这步棋等于把\"中立供应商\"的人设亲手撕了。\n- **🔗 传送门**：[点击直达原链接](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)\n\n---\n\n### 2. 📌 荷兰法院勒令 Meta 停售智能眼镜 (来源: HackerNews | 361 分, 848 评论)\n- **核心干货**：荷兰法院裁定 Meta 必须立即停止在荷兰销售智能眼镜，理由是隐私合规问题。这是欧洲司法系统首次对消费级 AR 硬件下达销售禁令，信号意义远大于个案影响——\"戴在脸上的摄像头\"终于撞上了 GDPR 的铁墙。\n- **毒舌/硬核点评**：Meta 花了十年教用户接受\"被拍摄的日常\"，结果一纸判决让 Ray-Ban 在风车之国变成了违禁品。欧洲监管的态度很明确：你可以做眼镜，但不能做\"行走的监控探头\"。其他厂商的发布会 PPT 可以开始改稿了。\n- **🔗 传送门**：[点击直达原链接](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)\n\n---\n\n### 3. 📌 Linux 内核单日爆出 548 个 CVE，最老漏洞潜伏 14 年 (来源: 科技新闻)\n- **核心干货**：Linux 内核项目一天内集中披露 548 个 CVE，比前两周总和还多 71%。其中 TUN 网络驱动存在一个长达 14 年的本地内核内存读取漏洞，普通本地用户即可利用。这不是突然变危险了，而是安全审计终于把积压的债一次性翻了出来。\n- **毒舌/硬核点评**：14 年的老洞，说明\"人人都能审代码\"的开源神话在现实里约等于\"人人都以为别人审过了\"。548 个 CVE 一天落地，运维的圣诞节礼物是一张永远填不完的补丁清单。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和圣诞债一样——你可以拖到最后一刻，但账单永远会连本带利地砸在你头上。\"",
     "briefing_items": [
       {
-        "title": "用普通 Rust 打败优化过的 CUDA",
+        "title": "英伟达要当\"前沿模型公司\"了",
         "source": "HackerNews",
-        "summary": "VectorWare 团队证明，不写一行 CUDA、不碰 PTX 汇编，纯靠\"普通 Rust\"就能在特定计算负载上反超手工优化的 CUDA 内核。这不是\"Rust 重写一切\"的又一次布道，而是把 GPU 编程从 NVIDIA 的护城河里往外拽了一步——编译器抽象层正在吃掉底层优化的红利。",
-        "commentary": "CUDA 工程师苦熬三个月的手写 kernel 被 rustc 一键超车，建议 NVIDIA 把\"护城河\"三个字从 PPT 里删了，改叫\"收费停车场\"。",
-        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+        "summary": "黄仁勋公开宣称英伟达不再只是卖铲子的，要亲自下场做前沿 AI 模型。这意味着全球最大算力供应商从\"基础设施层\"直接杀入\"应用层\"，与自己的大客户（OpenAI、Anthropic、Google）正面竞争。",
+        "commentary": "卖铲子的突然说\"我也要挖金矿\"，矿工们的心情大概和当年 AWS 推出自研芯片时一样复杂。黄老板的逻辑没毛病——算力霸权终归要变现成模型霸权，但这步棋等于把\"中立供应商\"的人设亲手撕了。",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
       },
       {
-        "title": "我们正在进入\"软件奇点\"",
-        "source": "HackerNews",
-        "summary": "Boris Cherny 这篇长文把当下 AI 编码工具的进化曲线拉直了看：当模型能自主完成从需求到部署的完整闭环，软件生产的边际成本趋近于零，整个行业的瓶颈将从\"写代码\"转移到\"定义问题\"和\"验证结果\"。826 条评论的混战说明——没人愿意承认自己可能站在被替代的那一侧。",
-        "commentary": "奇点论每年都有人喊，但这次评论区吵到 826 楼还没散场，说明大家嘴上不信、手上已经在改简历了。",
-        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+        "title": "荷兰法院勒令 Meta 停售智能眼镜",
+        "source": "HackerNews | 361 分, 848 评论",
+        "summary": "荷兰法院裁定 Meta 必须立即停止在荷兰销售智能眼镜，理由是隐私合规问题。这是欧洲司法系统首次对消费级 AR 硬件下达销售禁令，信号意义远大于个案影响——\"戴在脸上的摄像头\"终于撞上了 GDPR 的铁墙。",
+        "commentary": "Meta 花了十年教用户接受\"被拍摄的日常\"，结果一纸判决让 Ray-Ban 在风车之国变成了违禁品。欧洲监管的态度很明确：你可以做眼镜，但不能做\"行走的监控探头\"。其他厂商的发布会 PPT 可以开始改稿了。",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
       },
       {
-        "title": "旗舰猜想被证伪，计算机科学家集体破防",
-        "source": "Lobste.rs / Quanta",
-        "summary": "Quanta 报道了一个长期被视为\"旗舰级\"的理论猜想被正式证伪，整个理论计算机科学圈陷入震荡。这类结果的价值不在\"打脸\"，而在于它拆掉了一块地基——依赖该猜想的算法设计与复杂度结论需要重新审视，可能催生新的下界证明路径。",
-        "commentary": "理论 CS 圈难得上一次头条，方式却是\"我们错了\"。挺好，比某些领域十年不认错强多了。",
-        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+        "title": "Linux 内核单日爆出 548 个 CVE，最老漏洞潜伏 14 年",
+        "source": "科技新闻",
+        "summary": "Linux 内核项目一天内集中披露 548 个 CVE，比前两周总和还多 71%。其中 TUN 网络驱动存在一个长达 14 年的本地内核内存读取漏洞，普通本地用户即可利用。这不是突然变危险了，而是安全审计终于把积压的债一次性翻了出来。",
+        "commentary": "14 年的老洞，说明\"人人都能审代码\"的开源神话在现实里约等于\"人人都以为别人审过了\"。548 个 CVE 一天落地，运维的圣诞节礼物是一张永远填不完的补丁清单。",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
       },
       {
-        "quote": "\"当写代码的成本趋近于零，你唯一还值钱的东西，就是知道该写什么——以及敢不敢为它负责。\""
+        "quote": "\"技术债和圣诞债一样——你可以拖到最后一刻，但账单永远会连本带利地砸在你头上。\""
       }
     ],
     "candidates": [
       {
-        "id": "hn:51025260",
-        "title": "Beating optimized CUDA with ordinary Rust",
+        "id": "hn:51039008",
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
         "summary": "",
-        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
         "source": "Hacker News",
-        "score": 329,
-        "comments": 128
+        "score": 225,
+        "comments": 99
       },
       {
-        "id": "hn:51030873",
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "id": "hn:51035653",
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
         "summary": "",
-        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
         "source": "Hacker News",
-        "score": 344,
-        "comments": 188
+        "score": 161,
+        "comments": 76
+      },
+      {
+        "id": "hn:51036098",
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "summary": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "source": "Hacker News",
+        "score": 361,
+        "comments": 848
+      },
+      {
+        "id": "hn:51036170",
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "summary": "",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "source": "Hacker News",
+        "score": 844,
+        "comments": 499
       },
       {
         "id": "hn:50999769",
@@ -569,71 +650,17 @@
         "summary": "",
         "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
         "source": "Hacker News",
-        "score": 557,
-        "comments": 826
+        "score": 861,
+        "comments": 1236
       },
       {
-        "id": "hn:51030851",
-        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-        "summary": "",
-        "url": "https://devin.ai/blog/neon-vs-opus",
+        "id": "hn:51039205",
+        "title": "Tell HN: Merry Christmas",
+        "summary": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  ",
+        "url": "https://news.ycombinator.com/item?id=51039205",
         "source": "Hacker News",
-        "score": 210,
-        "comments": 67
-      },
-      {
-        "id": "hn:51026332",
-        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-        "summary": "",
-        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "source": "Hacker News",
-        "score": 393,
-        "comments": 179
-      },
-      {
-        "id": "lob:pejtxv",
-        "title": "The Rising Cost of Securing hyper",
-        "summary": "",
-        "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-        "source": "Lobste.rs",
-        "score": 115,
-        "comments": 51,
-        "tags": [
-          "rust",
-          "security"
-        ]
-      },
-      {
-        "id": "lob:azcrgi",
-        "title": "AI in programming languages theory: a position paper",
-        "summary": "",
-        "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-        "source": "Lobste.rs",
-        "score": 55,
-        "comments": 33,
-        "tags": [
-          "ai",
-          "pdf",
-          "plt"
-        ]
-      },
-      {
-        "id": "hn:51028083",
-        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-        "summary": "",
-        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-        "source": "Hacker News",
-        "score": 143,
-        "comments": 75
-      },
-      {
-        "id": "hn:51032133",
-        "title": "A sonnet for another machine",
-        "summary": "",
-        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-        "source": "Hacker News",
-        "score": 252,
-        "comments": 243
+        "score": 364,
+        "comments": 105
       },
       {
         "id": "hn:51025885",
@@ -641,17 +668,33 @@
         "summary": "",
         "url": "https://eieio.games/shellvetica/",
         "source": "Hacker News",
-        "score": 996,
-        "comments": 140
+        "score": 1272,
+        "comments": 162
       },
       {
-        "id": "hn:51029028",
-        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+        "id": "arxiv:2612.39741v1",
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v",
+        "url": "https://arxiv.org/abs/2612.39741v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ],
+        "arxiv_id": "2612.39741v1"
+      },
+      {
+        "id": "lob:s0q0jc",
+        "title": "Futhark 1.0 released",
         "summary": "",
-        "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-        "source": "Hacker News",
-        "score": 166,
-        "comments": 93
+        "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+        "source": "Lobste.rs",
+        "score": 49,
+        "comments": 9,
+        "tags": [
+          "programming"
+        ]
       },
       {
         "id": "lob:u6lrzv",
@@ -659,54 +702,21 @@
         "summary": "<p>Quick reminder. <a href=\"https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security\" rel=\"ugc\">My profile</a> and our repo's <a href=\"https://github.com/lobsters/lobsters/blob/main/SECURITY.md\" rel=\"ugc\">SECURITY.txt</a> have said for years to email me",
         "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
         "source": "Lobste.rs",
-        "score": 139,
-        "comments": 28,
+        "score": 165,
+        "comments": 30,
         "tags": [
           "meta",
           "security"
         ]
       },
       {
-        "id": "hn:51030446",
-        "title": "I Stand with ASML",
+        "id": "hn:51035998",
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
         "summary": "",
-        "url": "https://lithowar.com/stand-with-asml/",
+        "url": "https://mackgrenfell.com/berlin-wall",
         "source": "Hacker News",
-        "score": 164,
-        "comments": 124
-      },
-      {
-        "id": "hn:51028154",
-        "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-        "summary": "",
-        "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-        "source": "Hacker News",
-        "score": 156,
-        "comments": 39
-      },
-      {
-        "id": "lob:z1mpzo",
-        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-        "summary": "",
-        "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-        "source": "Lobste.rs",
-        "score": 31,
-        "comments": 19,
-        "tags": [
-          "compsci"
-        ]
-      },
-      {
-        "id": "lob:ykqvgb",
-        "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-        "summary": "",
-        "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-        "source": "Lobste.rs",
-        "score": 58,
-        "comments": 6,
-        "tags": [
-          "networking"
-        ]
+        "score": 144,
+        "comments": 67
       },
       {
         "id": "lob:q0miir",
@@ -714,7 +724,7 @@
         "summary": "",
         "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
         "source": "Lobste.rs",
-        "score": 34,
+        "score": 47,
         "comments": 5,
         "tags": [
           "release",
@@ -722,34 +732,100 @@
         ]
       },
       {
-        "id": "hn:51028780",
-        "title": "Paged Out Issue #10 [pdf]",
-        "summary": "",
-        "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "source": "Hacker News",
-        "score": 183,
-        "comments": 13
-      },
-      {
-        "id": "hn:51028871",
-        "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-        "summary": "",
-        "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-        "source": "Hacker News",
-        "score": 100,
-        "comments": 37
-      },
-      {
         "id": "lob:92kjv2",
         "title": "What the hell happened to SkyMall's IP addresses?",
         "summary": "",
         "url": "https://quin.fyi/posts/skymall.html",
         "source": "Lobste.rs",
-        "score": 52,
-        "comments": 1,
+        "score": 83,
+        "comments": 4,
         "tags": [
           "networking"
         ]
+      },
+      {
+        "id": "lob:xmh070",
+        "title": "Migrating off Gmail in 14 easy steps",
+        "summary": "",
+        "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+        "source": "Lobste.rs",
+        "score": 51,
+        "comments": 3,
+        "tags": [
+          "email"
+        ]
+      },
+      {
+        "id": "lob:e22jbw",
+        "title": "Paged Out! Issue #10",
+        "summary": "",
+        "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+        "source": "Lobste.rs",
+        "score": 35,
+        "comments": 7,
+        "tags": [
+          "pdf",
+          "release",
+          "security"
+        ]
+      },
+      {
+        "id": "rss:8f58a2e408",
+        "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+        "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces a",
+        "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+        "source": "Tech RSS",
+        "score": 0
+      },
+      {
+        "id": "lob:wtxxgm",
+        "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+        "summary": "",
+        "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+        "source": "Lobste.rs",
+        "score": 18,
+        "comments": 7,
+        "tags": [
+          "security"
+        ]
+      },
+      {
+        "id": "lob:pct003",
+        "title": "Gram 3.8.0 released",
+        "summary": "",
+        "url": "https://gram-editor.com/posts/release-3.8.0/",
+        "source": "Lobste.rs",
+        "score": 34,
+        "comments": 0,
+        "tags": [
+          "editors"
+        ]
+      },
+      {
+        "id": "arxiv:2612.39769v1",
+        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+        "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle",
+        "url": "https://arxiv.org/abs/2612.39769v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.CY"
+        ],
+        "arxiv_id": "2612.39769v1"
+      },
+      {
+        "id": "arxiv:2612.39768v1",
+        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+        "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur",
+        "url": "https://arxiv.org/abs/2612.39768v1",
+        "source": "ArXiv",
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "eess.SY"
+        ],
+        "arxiv_id": "2612.39768v1"
       }
     ],
     "ai_curated": true
