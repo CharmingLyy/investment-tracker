@@ -1,52 +1,70 @@
 {
-  "date": "2026-12-24",
-  "update_time": "2026-12-24 05:30:49",
+  "date": "2026-12-25",
+  "update_time": "2026-12-24 18:25:44",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-24\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 用普通 Rust 打败优化过的 CUDA (来源: HackerNews)\n- **核心干货**：VectorWare 团队证明，不写一行 CUDA、不碰 PTX 汇编，纯靠\"普通 Rust\"就能在特定计算负载上反超手工优化的 CUDA 内核。这不是\"Rust 重写一切\"的又一次布道，而是把 GPU 编程从 NVIDIA 的护城河里往外拽了一步——编译器抽象层正在吃掉底层优化的红利。\n- **毒舌/硬核点评**：CUDA 工程师苦熬三个月的手写 kernel 被 rustc 一键超车，建议 NVIDIA 把\"护城河\"三个字从 PPT 里删了，改叫\"收费停车场\"。\n- **🔗 传送门**：[点击直达原链接](https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/)\n\n---\n\n### 2. 📌 我们正在进入\"软件奇点\" (来源: HackerNews)\n- **核心干货**：Boris Cherny 这篇长文把当下 AI 编码工具的进化曲线拉直了看：当模型能自主完成从需求到部署的完整闭环，软件生产的边际成本趋近于零，整个行业的瓶颈将从\"写代码\"转移到\"定义问题\"和\"验证结果\"。826 条评论的混战说明——没人愿意承认自己可能站在被替代的那一侧。\n- **毒舌/硬核点评**：奇点论每年都有人喊，但这次评论区吵到 826 楼还没散场，说明大家嘴上不信、手上已经在改简历了。\n- **🔗 传送门**：[点击直达原链接](https://borischerny.com/ai/2026/12/21/software-singularity.html)\n\n---\n\n### 3. 📌 旗舰猜想被证伪，计算机科学家集体破防 (来源: Lobste.rs / Quanta)\n- **核心干货**：Quanta 报道了一个长期被视为\"旗舰级\"的理论猜想被正式证伪，整个理论计算机科学圈陷入震荡。这类结果的价值不在\"打脸\"，而在于它拆掉了一块地基——依赖该猜想的算法设计与复杂度结论需要重新审视，可能催生新的下界证明路径。\n- **毒舌/硬核点评**：理论 CS 圈难得上一次头条，方式却是\"我们错了\"。挺好，比某些领域十年不认错强多了。\n- **🔗 传送门**：[点击直达原链接](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"当写代码的成本趋近于零，你唯一还值钱的东西，就是知道该写什么——以及敢不敢为它负责。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-25\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 英伟达要当\"前沿模型公司\"了 (来源: HackerNews)\n- **核心干货**：黄仁勋公开宣称英伟达不再只是卖铲子的，要亲自下场做前沿 AI 模型。这意味着全球最大算力供应商从\"基础设施层\"直接杀入\"应用层\"，与自己的大客户（OpenAI、Anthropic、Google）正面竞争。\n- **毒舌/硬核点评**：卖铲子的突然说\"我也要挖金矿\"，矿工们的心情大概和当年 AWS 推出自研芯片时一样复杂。黄老板的逻辑没毛病——算力霸权终归要变现成模型霸权，但这步棋等于把\"中立供应商\"的人设亲手撕了。\n- **🔗 传送门**：[点击直达原链接](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)\n\n---\n\n### 2. 📌 荷兰法院勒令 Meta 停售智能眼镜 (来源: HackerNews | 361 分, 848 评论)\n- **核心干货**：荷兰法院裁定 Meta 必须立即停止在荷兰销售智能眼镜，理由是隐私合规问题。这是欧洲司法系统首次对消费级 AR 硬件下达销售禁令，信号意义远大于个案影响——\"戴在脸上的摄像头\"终于撞上了 GDPR 的铁墙。\n- **毒舌/硬核点评**：Meta 花了十年教用户接受\"被拍摄的日常\"，结果一纸判决让 Ray-Ban 在风车之国变成了违禁品。欧洲监管的态度很明确：你可以做眼镜，但不能做\"行走的监控探头\"。其他厂商的发布会 PPT 可以开始改稿了。\n- **🔗 传送门**：[点击直达原链接](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)\n\n---\n\n### 3. 📌 Linux 内核单日爆出 548 个 CVE，最老漏洞潜伏 14 年 (来源: 科技新闻)\n- **核心干货**：Linux 内核项目一天内集中披露 548 个 CVE，比前两周总和还多 71%。其中 TUN 网络驱动存在一个长达 14 年的本地内核内存读取漏洞，普通本地用户即可利用。这不是突然变危险了，而是安全审计终于把积压的债一次性翻了出来。\n- **毒舌/硬核点评**：14 年的老洞，说明\"人人都能审代码\"的开源神话在现实里约等于\"人人都以为别人审过了\"。548 个 CVE 一天落地，运维的圣诞节礼物是一张永远填不完的补丁清单。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和圣诞债一样——你可以拖到最后一刻，但账单永远会连本带利地砸在你头上。\"",
   "briefing_items": [
     {
-      "title": "用普通 Rust 打败优化过的 CUDA",
+      "title": "英伟达要当\"前沿模型公司\"了",
       "source": "HackerNews",
-      "summary": "VectorWare 团队证明，不写一行 CUDA、不碰 PTX 汇编，纯靠\"普通 Rust\"就能在特定计算负载上反超手工优化的 CUDA 内核。这不是\"Rust 重写一切\"的又一次布道，而是把 GPU 编程从 NVIDIA 的护城河里往外拽了一步——编译器抽象层正在吃掉底层优化的红利。",
-      "commentary": "CUDA 工程师苦熬三个月的手写 kernel 被 rustc 一键超车，建议 NVIDIA 把\"护城河\"三个字从 PPT 里删了，改叫\"收费停车场\"。",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+      "summary": "黄仁勋公开宣称英伟达不再只是卖铲子的，要亲自下场做前沿 AI 模型。这意味着全球最大算力供应商从\"基础设施层\"直接杀入\"应用层\"，与自己的大客户（OpenAI、Anthropic、Google）正面竞争。",
+      "commentary": "卖铲子的突然说\"我也要挖金矿\"，矿工们的心情大概和当年 AWS 推出自研芯片时一样复杂。黄老板的逻辑没毛病——算力霸权终归要变现成模型霸权，但这步棋等于把\"中立供应商\"的人设亲手撕了。",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
     },
     {
-      "title": "我们正在进入\"软件奇点\"",
-      "source": "HackerNews",
-      "summary": "Boris Cherny 这篇长文把当下 AI 编码工具的进化曲线拉直了看：当模型能自主完成从需求到部署的完整闭环，软件生产的边际成本趋近于零，整个行业的瓶颈将从\"写代码\"转移到\"定义问题\"和\"验证结果\"。826 条评论的混战说明——没人愿意承认自己可能站在被替代的那一侧。",
-      "commentary": "奇点论每年都有人喊，但这次评论区吵到 826 楼还没散场，说明大家嘴上不信、手上已经在改简历了。",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+      "title": "荷兰法院勒令 Meta 停售智能眼镜",
+      "source": "HackerNews | 361 分, 848 评论",
+      "summary": "荷兰法院裁定 Meta 必须立即停止在荷兰销售智能眼镜，理由是隐私合规问题。这是欧洲司法系统首次对消费级 AR 硬件下达销售禁令，信号意义远大于个案影响——\"戴在脸上的摄像头\"终于撞上了 GDPR 的铁墙。",
+      "commentary": "Meta 花了十年教用户接受\"被拍摄的日常\"，结果一纸判决让 Ray-Ban 在风车之国变成了违禁品。欧洲监管的态度很明确：你可以做眼镜，但不能做\"行走的监控探头\"。其他厂商的发布会 PPT 可以开始改稿了。",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
     },
     {
-      "title": "旗舰猜想被证伪，计算机科学家集体破防",
-      "source": "Lobste.rs / Quanta",
-      "summary": "Quanta 报道了一个长期被视为\"旗舰级\"的理论猜想被正式证伪，整个理论计算机科学圈陷入震荡。这类结果的价值不在\"打脸\"，而在于它拆掉了一块地基——依赖该猜想的算法设计与复杂度结论需要重新审视，可能催生新的下界证明路径。",
-      "commentary": "理论 CS 圈难得上一次头条，方式却是\"我们错了\"。挺好，比某些领域十年不认错强多了。",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+      "title": "Linux 内核单日爆出 548 个 CVE，最老漏洞潜伏 14 年",
+      "source": "科技新闻",
+      "summary": "Linux 内核项目一天内集中披露 548 个 CVE，比前两周总和还多 71%。其中 TUN 网络驱动存在一个长达 14 年的本地内核内存读取漏洞，普通本地用户即可利用。这不是突然变危险了，而是安全审计终于把积压的债一次性翻了出来。",
+      "commentary": "14 年的老洞，说明\"人人都能审代码\"的开源神话在现实里约等于\"人人都以为别人审过了\"。548 个 CVE 一天落地，运维的圣诞节礼物是一张永远填不完的补丁清单。",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     },
     {
-      "quote": "\"当写代码的成本趋近于零，你唯一还值钱的东西，就是知道该写什么——以及敢不敢为它负责。\""
+      "quote": "\"技术债和圣诞债一样——你可以拖到最后一刻，但账单永远会连本带利地砸在你头上。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51025260",
-      "title": "Beating optimized CUDA with ordinary Rust",
+      "id": "hn:51039008",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "summary": "",
-      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
-      "score": 329,
-      "comments": 128
+      "score": 225,
+      "comments": 99
     },
     {
-      "id": "hn:51030873",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "id": "hn:51035653",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "summary": "",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
       "source": "Hacker News",
-      "score": 344,
-      "comments": 188
+      "score": 161,
+      "comments": 76
+    },
+    {
+      "id": "hn:51036098",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "source": "Hacker News",
+      "score": 361,
+      "comments": 848
+    },
+    {
+      "id": "hn:51036170",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "summary": "",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "score": 844,
+      "comments": 499
     },
     {
       "id": "hn:50999769",
@@ -54,71 +72,17 @@
       "summary": "",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
       "source": "Hacker News",
-      "score": 557,
-      "comments": 826
+      "score": 861,
+      "comments": 1236
     },
     {
-      "id": "hn:51030851",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "summary": "",
-      "url": "https://devin.ai/blog/neon-vs-opus",
+      "id": "hn:51039205",
+      "title": "Tell HN: Merry Christmas",
+      "summary": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  ",
+      "url": "https://news.ycombinator.com/item?id=51039205",
       "source": "Hacker News",
-      "score": 210,
-      "comments": 67
-    },
-    {
-      "id": "hn:51026332",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "summary": "",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "score": 393,
-      "comments": 179
-    },
-    {
-      "id": "lob:pejtxv",
-      "title": "The Rising Cost of Securing hyper",
-      "summary": "",
-      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security/",
-      "source": "Lobste.rs",
-      "score": 115,
-      "comments": 51,
-      "tags": [
-        "rust",
-        "security"
-      ]
-    },
-    {
-      "id": "lob:azcrgi",
-      "title": "AI in programming languages theory: a position paper",
-      "summary": "",
-      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-      "source": "Lobste.rs",
-      "score": 55,
-      "comments": 33,
-      "tags": [
-        "ai",
-        "pdf",
-        "plt"
-      ]
-    },
-    {
-      "id": "hn:51028083",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "summary": "",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "source": "Hacker News",
-      "score": 143,
-      "comments": 75
-    },
-    {
-      "id": "hn:51032133",
-      "title": "A sonnet for another machine",
-      "summary": "",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "source": "Hacker News",
-      "score": 252,
-      "comments": 243
+      "score": 364,
+      "comments": 105
     },
     {
       "id": "hn:51025885",
@@ -126,17 +90,33 @@
       "summary": "",
       "url": "https://eieio.games/shellvetica/",
       "source": "Hacker News",
-      "score": 996,
-      "comments": 140
+      "score": 1272,
+      "comments": 162
     },
     {
-      "id": "hn:51029028",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "id": "arxiv:2612.39741v1",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v",
+      "url": "https://arxiv.org/abs/2612.39741v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.39741v1"
+    },
+    {
+      "id": "lob:s0q0jc",
+      "title": "Futhark 1.0 released",
       "summary": "",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "source": "Hacker News",
-      "score": 166,
-      "comments": 93
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "source": "Lobste.rs",
+      "score": 49,
+      "comments": 9,
+      "tags": [
+        "programming"
+      ]
     },
     {
       "id": "lob:u6lrzv",
@@ -144,54 +124,21 @@
       "summary": "<p>Quick reminder. <a href=\"https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security\" rel=\"ugc\">My profile</a> and our repo's <a href=\"https://github.com/lobsters/lobsters/blob/main/SECURITY.md\" rel=\"ugc\">SECURITY.txt</a> have said for years to email me",
       "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
       "source": "Lobste.rs",
-      "score": 139,
-      "comments": 28,
+      "score": 165,
+      "comments": 30,
       "tags": [
         "meta",
         "security"
       ]
     },
     {
-      "id": "hn:51030446",
-      "title": "I Stand with ASML",
+      "id": "hn:51035998",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
       "summary": "",
-      "url": "https://lithowar.com/stand-with-asml/",
+      "url": "https://mackgrenfell.com/berlin-wall",
       "source": "Hacker News",
-      "score": 164,
-      "comments": 124
-    },
-    {
-      "id": "hn:51028154",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "summary": "",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "source": "Hacker News",
-      "score": 156,
-      "comments": 39
-    },
-    {
-      "id": "lob:z1mpzo",
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "summary": "",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-      "source": "Lobste.rs",
-      "score": 31,
-      "comments": 19,
-      "tags": [
-        "compsci"
-      ]
-    },
-    {
-      "id": "lob:ykqvgb",
-      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-      "summary": "",
-      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-      "source": "Lobste.rs",
-      "score": 58,
-      "comments": 6,
-      "tags": [
-        "networking"
-      ]
+      "score": 144,
+      "comments": 67
     },
     {
       "id": "lob:q0miir",
@@ -199,7 +146,7 @@
       "summary": "",
       "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
       "source": "Lobste.rs",
-      "score": 34,
+      "score": 47,
       "comments": 5,
       "tags": [
         "release",
@@ -207,34 +154,100 @@
       ]
     },
     {
-      "id": "hn:51028780",
-      "title": "Paged Out Issue #10 [pdf]",
-      "summary": "",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "source": "Hacker News",
-      "score": 183,
-      "comments": 13
-    },
-    {
-      "id": "hn:51028871",
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "summary": "",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "source": "Hacker News",
-      "score": 100,
-      "comments": 37
-    },
-    {
       "id": "lob:92kjv2",
       "title": "What the hell happened to SkyMall's IP addresses?",
       "summary": "",
       "url": "https://quin.fyi/posts/skymall.html",
       "source": "Lobste.rs",
-      "score": 52,
-      "comments": 1,
+      "score": 83,
+      "comments": 4,
       "tags": [
         "networking"
       ]
+    },
+    {
+      "id": "lob:xmh070",
+      "title": "Migrating off Gmail in 14 easy steps",
+      "summary": "",
+      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "source": "Lobste.rs",
+      "score": 51,
+      "comments": 3,
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "lob:e22jbw",
+      "title": "Paged Out! Issue #10",
+      "summary": "",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "source": "Lobste.rs",
+      "score": 35,
+      "comments": 7,
+      "tags": [
+        "pdf",
+        "release",
+        "security"
+      ]
+    },
+    {
+      "id": "rss:8f58a2e408",
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces a",
+      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:wtxxgm",
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "summary": "",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
+      "source": "Lobste.rs",
+      "score": 18,
+      "comments": 7,
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "lob:pct003",
+      "title": "Gram 3.8.0 released",
+      "summary": "",
+      "url": "https://gram-editor.com/posts/release-3.8.0/",
+      "source": "Lobste.rs",
+      "score": 34,
+      "comments": 0,
+      "tags": [
+        "editors"
+      ]
+    },
+    {
+      "id": "arxiv:2612.39769v1",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle",
+      "url": "https://arxiv.org/abs/2612.39769v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY"
+      ],
+      "arxiv_id": "2612.39769v1"
+    },
+    {
+      "id": "arxiv:2612.39768v1",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "eess.SY"
+      ],
+      "arxiv_id": "2612.39768v1"
     }
   ],
   "ai_curated": true
