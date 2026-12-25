@@ -1,52 +1,79 @@
 {
   "date": "2026-12-25",
-  "update_time": "2026-12-24 18:25:44",
+  "update_time": "2026-12-25 05:15:27",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-25\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 英伟达要当\"前沿模型公司\"了 (来源: HackerNews)\n- **核心干货**：黄仁勋公开宣称英伟达不再只是卖铲子的，要亲自下场做前沿 AI 模型。这意味着全球最大算力供应商从\"基础设施层\"直接杀入\"应用层\"，与自己的大客户（OpenAI、Anthropic、Google）正面竞争。\n- **毒舌/硬核点评**：卖铲子的突然说\"我也要挖金矿\"，矿工们的心情大概和当年 AWS 推出自研芯片时一样复杂。黄老板的逻辑没毛病——算力霸权终归要变现成模型霸权，但这步棋等于把\"中立供应商\"的人设亲手撕了。\n- **🔗 传送门**：[点击直达原链接](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)\n\n---\n\n### 2. 📌 荷兰法院勒令 Meta 停售智能眼镜 (来源: HackerNews | 361 分, 848 评论)\n- **核心干货**：荷兰法院裁定 Meta 必须立即停止在荷兰销售智能眼镜，理由是隐私合规问题。这是欧洲司法系统首次对消费级 AR 硬件下达销售禁令，信号意义远大于个案影响——\"戴在脸上的摄像头\"终于撞上了 GDPR 的铁墙。\n- **毒舌/硬核点评**：Meta 花了十年教用户接受\"被拍摄的日常\"，结果一纸判决让 Ray-Ban 在风车之国变成了违禁品。欧洲监管的态度很明确：你可以做眼镜，但不能做\"行走的监控探头\"。其他厂商的发布会 PPT 可以开始改稿了。\n- **🔗 传送门**：[点击直达原链接](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/)\n\n---\n\n### 3. 📌 Linux 内核单日爆出 548 个 CVE，最老漏洞潜伏 14 年 (来源: 科技新闻)\n- **核心干货**：Linux 内核项目一天内集中披露 548 个 CVE，比前两周总和还多 71%。其中 TUN 网络驱动存在一个长达 14 年的本地内核内存读取漏洞，普通本地用户即可利用。这不是突然变危险了，而是安全审计终于把积压的债一次性翻了出来。\n- **毒舌/硬核点评**：14 年的老洞，说明\"人人都能审代码\"的开源神话在现实里约等于\"人人都以为别人审过了\"。548 个 CVE 一天落地，运维的圣诞节礼物是一张永远填不完的补丁清单。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和圣诞债一样——你可以拖到最后一刻，但账单永远会连本带利地砸在你头上。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-25\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 开源 AI 阵营集结，准备在华盛顿打一场硬仗 (来源: HackerNews)\n- **核心干货**：开源 AI 支持者正在组建政治行动联盟，针对即将出台的 AI 监管法案展开游说。这不是技术社区的牢骚，而是真金白银投入的立法博弈——目标是防止\"安全监管\"变成闭源巨头的护城河。\n- **毒舌/硬核点评**：开源派终于意识到，光在 GitHub 上喊\"Free as in Freedom\"没用，得去 K 街砸钱请律师。可惜等你们组织起来，闭源巨头可能已经把\"AI 安全\"写进法案附录了。\n- **🔗 传送门**：[点击直达原链接](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)\n\n---\n\n### 2. 📌 一天爆出 548 个 Linux 内核 CVE，领衔的是潜伏 14 年的内存读取漏洞 (来源: Tech RSS)\n- **核心干货**：Linux 内核项目单日披露 548 个 CVE，比前两周总和还多 71%。最炸裂的是 TUN 网络驱动里一个 14 年没人发现的本地内核内存读取漏洞——拥有命名空间创建权限的普通用户就能利用。\n- **毒舌/硬核点评**：14 年。这漏洞比某些开源项目的寿命还长。所以别再说\"Linux 更安全\"了——它只是更擅长把漏洞藏得久一点。今天请务必检查你的内核版本，别等被读了内存才想起 `apt upgrade`。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html)\n\n---\n\n### 3. 📌 ARM 版 Hackintosh 配上 AMD RDNA3 显卡的 Metal 驱动，真跑起来了 (来源: HackerNews)\n- **核心干货**：Jeff Geerling 折腾出在 ARM 架构上运行 macOS 的 Hackintosh，并且为 AMD RDNA3 GPU 写了可用的 Metal 驱动。这意味着非苹果硬件跑 macOS + 非 Apple Silicon 显卡的可行性被实质推进。\n- **毒舌/硬核点评**：苹果看了沉默，AMD 看了流泪，律师看了已经在起草函件。极客精神的巅峰形态就是：用别人不让你用的硬件，跑别人不让你跑的系统，还开源了驱动。\n- **🔗 传送门**：[点击直达原链接](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"开源不是免费的午餐，是用别人的代码省你的钱——所以请记得回报社区，别只做白嫖党。\"",
   "briefing_items": [
     {
-      "title": "英伟达要当\"前沿模型公司\"了",
+      "title": "开源 AI 阵营集结，准备在华盛顿打一场硬仗",
       "source": "HackerNews",
-      "summary": "黄仁勋公开宣称英伟达不再只是卖铲子的，要亲自下场做前沿 AI 模型。这意味着全球最大算力供应商从\"基础设施层\"直接杀入\"应用层\"，与自己的大客户（OpenAI、Anthropic、Google）正面竞争。",
-      "commentary": "卖铲子的突然说\"我也要挖金矿\"，矿工们的心情大概和当年 AWS 推出自研芯片时一样复杂。黄老板的逻辑没毛病——算力霸权终归要变现成模型霸权，但这步棋等于把\"中立供应商\"的人设亲手撕了。",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      "summary": "开源 AI 支持者正在组建政治行动联盟，针对即将出台的 AI 监管法案展开游说。这不是技术社区的牢骚，而是真金白银投入的立法博弈——目标是防止\"安全监管\"变成闭源巨头的护城河。",
+      "commentary": "开源派终于意识到，光在 GitHub 上喊\"Free as in Freedom\"没用，得去 K 街砸钱请律师。可惜等你们组织起来，闭源巨头可能已经把\"AI 安全\"写进法案附录了。",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
     },
     {
-      "title": "荷兰法院勒令 Meta 停售智能眼镜",
-      "source": "HackerNews | 361 分, 848 评论",
-      "summary": "荷兰法院裁定 Meta 必须立即停止在荷兰销售智能眼镜，理由是隐私合规问题。这是欧洲司法系统首次对消费级 AR 硬件下达销售禁令，信号意义远大于个案影响——\"戴在脸上的摄像头\"终于撞上了 GDPR 的铁墙。",
-      "commentary": "Meta 花了十年教用户接受\"被拍摄的日常\"，结果一纸判决让 Ray-Ban 在风车之国变成了违禁品。欧洲监管的态度很明确：你可以做眼镜，但不能做\"行走的监控探头\"。其他厂商的发布会 PPT 可以开始改稿了。",
-      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
-    },
-    {
-      "title": "Linux 内核单日爆出 548 个 CVE，最老漏洞潜伏 14 年",
-      "source": "科技新闻",
-      "summary": "Linux 内核项目一天内集中披露 548 个 CVE，比前两周总和还多 71%。其中 TUN 网络驱动存在一个长达 14 年的本地内核内存读取漏洞，普通本地用户即可利用。这不是突然变危险了，而是安全审计终于把积压的债一次性翻了出来。",
-      "commentary": "14 年的老洞，说明\"人人都能审代码\"的开源神话在现实里约等于\"人人都以为别人审过了\"。548 个 CVE 一天落地，运维的圣诞节礼物是一张永远填不完的补丁清单。",
+      "title": "一天爆出 548 个 Linux 内核 CVE，领衔的是潜伏 14 年的内存读取漏洞",
+      "source": "Tech RSS",
+      "summary": "Linux 内核项目单日披露 548 个 CVE，比前两周总和还多 71%。最炸裂的是 TUN 网络驱动里一个 14 年没人发现的本地内核内存读取漏洞——拥有命名空间创建权限的普通用户就能利用。",
+      "commentary": "14 年。这漏洞比某些开源项目的寿命还长。所以别再说\"Linux 更安全\"了——它只是更擅长把漏洞藏得久一点。今天请务必检查你的内核版本，别等被读了内存才想起 `apt upgrade`。",
       "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
     },
     {
-      "quote": "\"技术债和圣诞债一样——你可以拖到最后一刻，但账单永远会连本带利地砸在你头上。\""
+      "title": "ARM 版 Hackintosh 配上 AMD RDNA3 显卡的 Metal 驱动，真跑起来了",
+      "source": "HackerNews",
+      "summary": "Jeff Geerling 折腾出在 ARM 架构上运行 macOS 的 Hackintosh，并且为 AMD RDNA3 GPU 写了可用的 Metal 驱动。这意味着非苹果硬件跑 macOS + 非 Apple Silicon 显卡的可行性被实质推进。",
+      "commentary": "苹果看了沉默，AMD 看了流泪，律师看了已经在起草函件。极客精神的巅峰形态就是：用别人不让你用的硬件，跑别人不让你跑的系统，还开源了驱动。",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+    },
+    {
+      "quote": "\"开源不是免费的午餐，是用别人的代码省你的钱——所以请记得回报社区，别只做白嫖党。\""
     }
   ],
   "candidates": [
+    {
+      "id": "hn:50991550",
+      "title": "Getting Started with Open Models",
+      "summary": "Author here. This is a tidied-up GiST of a comment thread on another article: <a href=\"https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354\">https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50990354</a><p>I apologise for the appearance of self-promotion. I chose a GiST rather than to link",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "source": "Hacker News",
+      "score": 867,
+      "comments": 122
+    },
     {
       "id": "hn:51039008",
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
       "summary": "",
       "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
       "source": "Hacker News",
-      "score": 225,
-      "comments": 99
+      "score": 460,
+      "comments": 213
     },
     {
-      "id": "hn:51035653",
-      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "id": "hn:51027595",
+      "title": "Open-source AI backers are organizing for a Washington fight",
       "summary": "",
-      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
-      "score": 161,
-      "comments": 76
+      "score": 1268,
+      "comments": 439
+    },
+    {
+      "id": "hn:51041924",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "summary": "",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "source": "Hacker News",
+      "score": 421,
+      "comments": 113
+    },
+    {
+      "id": "hn:51043148",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "summary": "",
+      "url": "https://calif.io/research/airdrop",
+      "source": "Hacker News",
+      "score": 213,
+      "comments": 69
     },
     {
       "id": "hn:51036098",
@@ -54,57 +81,35 @@
       "summary": "<a href=\"https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https:&#x2F;&#x2F;www.thefirewall.eu&#x2F;en&#x2F;articles&#x2F;offlimits-en-the-fire...</a>",
       "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
       "source": "Hacker News",
-      "score": 361,
-      "comments": 848
+      "score": 740,
+      "comments": 1048
     },
     {
-      "id": "hn:51036170",
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "id": "hn:51030842",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
       "summary": "",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
       "source": "Hacker News",
-      "score": 844,
-      "comments": 499
+      "score": 221,
+      "comments": 391
     },
     {
-      "id": "hn:50999769",
-      "title": "We are entering the software singularity",
+      "id": "hn:51040075",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
       "summary": "",
-      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
       "source": "Hacker News",
-      "score": 861,
-      "comments": 1236
+      "score": 224,
+      "comments": 101
     },
     {
-      "id": "hn:51039205",
-      "title": "Tell HN: Merry Christmas",
-      "summary": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  ",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "score": 364,
-      "comments": 105
-    },
-    {
-      "id": "hn:51025885",
-      "title": "Shellvetica",
+      "id": "hn:51028540",
+      "title": "Show HN: Say Sans – see how English sounds",
       "summary": "",
-      "url": "https://eieio.games/shellvetica/",
+      "url": "https://adam.am/saysans/",
       "source": "Hacker News",
-      "score": 1272,
-      "comments": 162
-    },
-    {
-      "id": "arxiv:2612.39741v1",
-      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
-      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v",
-      "url": "https://arxiv.org/abs/2612.39741v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.39741v1"
+      "score": 197,
+      "comments": 99
     },
     {
       "id": "lob:s0q0jc",
@@ -112,45 +117,75 @@
       "summary": "",
       "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
       "source": "Lobste.rs",
-      "score": 49,
-      "comments": 9,
+      "score": 73,
+      "comments": 11,
       "tags": [
-        "programming"
+        "programming",
+        "release"
       ]
     },
     {
-      "id": "lob:u6lrzv",
-      "title": "Please just email me security reports",
-      "summary": "<p>Quick reminder. <a href=\"https://lobste.rs/~pushcx#:~:text=E%2Dmail%20my%20first%20name%20@push.cx%20regarding%20site%20security\" rel=\"ugc\">My profile</a> and our repo's <a href=\"https://github.com/lobsters/lobsters/blob/main/SECURITY.md\" rel=\"ugc\">SECURITY.txt</a> have said for years to email me",
-      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
+      "id": "hn:51039205",
+      "title": "Tell HN: Merry Christmas",
+      "summary": "<p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, &#x27;Reverse-engineering a tiny 1980s chip that plays Christmas tunes&#x27;\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START&#x2F;loop code             \n  ",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "source": "Hacker News",
+      "score": 1093,
+      "comments": 347
+    },
+    {
+      "id": "hn:51025885",
+      "title": "Shellvetica",
+      "summary": "",
+      "url": "https://eieio.games/shellvetica/",
+      "source": "Hacker News",
+      "score": 1356,
+      "comments": 165
+    },
+    {
+      "id": "hn:51028723",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "summary": "<a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH\" rel=\"nofollow\">https:&#x2F;&#x2F;archive.ph&#x2F;oKuMH</a>",
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "source": "Hacker News",
+      "score": 155,
+      "comments": 80
+    },
+    {
+      "id": "lob:wtxxgm",
+      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
+      "summary": "",
+      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
       "source": "Lobste.rs",
-      "score": 165,
-      "comments": 30,
+      "score": 28,
+      "comments": 18,
       "tags": [
-        "meta",
         "security"
       ]
     },
     {
-      "id": "hn:51035998",
-      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "id": "lob:ccll5t",
+      "title": "Announcing Rust 1.101.0",
       "summary": "",
-      "url": "https://mackgrenfell.com/berlin-wall",
-      "source": "Hacker News",
-      "score": 144,
-      "comments": 67
-    },
-    {
-      "id": "lob:q0miir",
-      "title": "Radicle 1.11.0",
-      "summary": "",
-      "url": "https://radicle.dev/2026/12/23/radicle-1.11.0.html",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
       "source": "Lobste.rs",
-      "score": 47,
-      "comments": 5,
+      "score": 48,
+      "comments": 4,
       "tags": [
         "release",
-        "vcs"
+        "rust"
+      ]
+    },
+    {
+      "id": "lob:rnxsrv",
+      "title": "Happy Holidays to you and all of your folks",
+      "summary": "<p>Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.</p>\n<p>Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)</p>\n",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "source": "Lobste.rs",
+      "score": 129,
+      "comments": 11,
+      "tags": [
+        "ask"
       ]
     },
     {
@@ -159,36 +194,36 @@
       "summary": "",
       "url": "https://quin.fyi/posts/skymall.html",
       "source": "Lobste.rs",
-      "score": 83,
-      "comments": 4,
+      "score": 86,
+      "comments": 6,
       "tags": [
         "networking"
       ]
     },
     {
-      "id": "lob:xmh070",
-      "title": "Migrating off Gmail in 14 easy steps",
+      "id": "lob:pct003",
+      "title": "Gram 3.8.0 released",
       "summary": "",
-      "url": "https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html",
+      "url": "https://gram-editor.com/posts/release-3.8.0/",
       "source": "Lobste.rs",
-      "score": 51,
-      "comments": 3,
+      "score": 55,
+      "comments": 1,
       "tags": [
-        "email"
+        "editors"
       ]
     },
     {
-      "id": "lob:e22jbw",
-      "title": "Paged Out! Issue #10",
+      "id": "lob:zofm3d",
+      "title": "mGBA 0.11.0",
       "summary": "",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "url": "https://mgba.io/2026/12/23/mgba-0.11.0/",
       "source": "Lobste.rs",
-      "score": 35,
-      "comments": 7,
+      "score": 37,
+      "comments": 0,
       "tags": [
-        "pdf",
+        "games",
         "release",
-        "security"
+        "retrocomputing"
       ]
     },
     {
@@ -198,56 +233,6 @@
       "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
       "source": "Tech RSS",
       "score": 0
-    },
-    {
-      "id": "lob:wtxxgm",
-      "title": "Lock SSH keys to your laptop by using its Trusted Platform Module",
-      "summary": "",
-      "url": "https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html",
-      "source": "Lobste.rs",
-      "score": 18,
-      "comments": 7,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "lob:pct003",
-      "title": "Gram 3.8.0 released",
-      "summary": "",
-      "url": "https://gram-editor.com/posts/release-3.8.0/",
-      "source": "Lobste.rs",
-      "score": 34,
-      "comments": 0,
-      "tags": [
-        "editors"
-      ]
-    },
-    {
-      "id": "arxiv:2612.39769v1",
-      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle",
-      "url": "https://arxiv.org/abs/2612.39769v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.CL",
-        "cs.CY"
-      ],
-      "arxiv_id": "2612.39769v1"
-    },
-    {
-      "id": "arxiv:2612.39768v1",
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur",
-      "url": "https://arxiv.org/abs/2612.39768v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "eess.SY"
-      ],
-      "arxiv_id": "2612.39768v1"
     }
   ],
   "ai_curated": true
