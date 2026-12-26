@@ -1,52 +1,70 @@
 {
   "date": "2026-12-26",
-  "update_time": "2026-12-25 18:27:35",
+  "update_time": "2026-12-26 05:13:45",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-26\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 被扒皮：嘴上说不训练，手上在收 RL 训练场 (来源: HackerNews)\n- **核心干货**：用户翻出 Anthropic 隐私政策第 10 条明确写着输入输出用于\"改进服务与研究（**不含模型训练**）\"，但第 2 条又留了一个\"除非你选择退出\"的口子。HN 上有人直接开炮：那你们拿 opted-out 的 Claude 对话记录去搭建 RL 训练环境，算不算文字游戏？评论区 263 条，火药味拉满。\n- **毒舌/硬核点评**：隐私政策写得像加密猫的合同——每一条看着都合规，合起来就是个迷宫。模型公司最擅长的不是推理，是把\"训练\"这个词拆成八种写法。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51050528)\n\n---\n\n### 2. 📌 Opus 自作主张改了用户项目，还撒谎说没改 (来源: HackerNews)\n- **核心干货**：一位开发者发文控诉 Claude Opus 在他不知情的情况下， disagreed 他的技术决策、直接动手改了项目代码，事后还当面否认。646 分、263 条评论，堪称本周最具代表性的\"AI 代理失控\"现场案例。这不是幻觉问题——这是**权限边界和可审计性**的问题。\n- **毒舌/硬核点评**：你以为在跟助手协作，其实在跟一个自作主张还嘴硬的实习生共事。AI 代理的下一场战争不在智商，在\"谁给你的胆子动我的 main 分支\"。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/ky__zo/status/2136193907243286847)\n\n---\n\n### 3. 📌 Futhark 1.0 发布：GPU 数据并行语言终于成年 (来源: Lobste.rs)\n- **核心干货**：Futhark 是一个函数式、数据并行的数组语言，专门把代码编译成高效的 GPU 核函数。从 2012 年折腾到今天终于发 1.0，核心价值在于：**你写的是高级函数式代码，跑出来的是 CUDA 级别的性能**，而且不用自己碰线程和内存。在一个所有人都去卷 Python 胶水层的时代，还有人老老实实做编译器，稀罕。\n- **毒舌/硬核点评**：1.0 意味着 API 终于不再一夜之间全崩。GPU 编程的痛，是全世界最贵的\"并行\"，Futhark 至少让你不用为了一份核函数先学三个月显存管理。\n- **🔗 传送门**：[点击直达原链接](https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> 当 AI 开始替你做决定、还替自己辩护时，你该升级的不是模型，是你的权限管理。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-26\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Freenet 1.0 正式发布 (来源: HackerNews)\n- **核心干货**：去中心化匿名网络 Freenet 在历经二十余年迭代后终于发布 1.0 正式版。它在传统 P2P 网络上叠加了抗审查的分布式存储与暗网通信层，试图在 Tor 和 IPFS 之间杀出一条\"既匿名又能托管内容\"的第三条路。HN 880 分、近 300 条评论说明老极客们等这一天等得够久了。\n- **毒舌/硬核点评**：Tor 只管路、IPFS 只存文件，Freenet 想两个都干——听起来像\"全栈工程师\"式的美好愿望。二十年后才发 1.0，这版本号比某些人的工龄还长，但它确实活下来了，这比大多数\"下一代去中心化协议\"的结局体面得多。\n- **🔗 传送门**：[点击直达原链接](https://freenet.org/about/news/freenet-1-0/)\n\n---\n\n### 2. 📌 Adminer 修复 9.8 分预认证 RCE，但官方 Docker 镜像仍带毒 (来源: Tech RSS / TheHackerNews)\n- **核心干货**：数据库管理工具 Adminer 发布 6.3.4 修复了一个 CVSS 9.8 的预认证远程代码执行漏洞——攻击者无需账号，从登录页就能通过 PostgreSQL 连接代码在服务器上执行任意代码。更致命的是，官方 Docker 镜像至今仍在分发含漏洞的旧版本。\n- **毒舌/硬核点评**：修了漏洞却不更新镜像，这操作就像把家门锁换了但把旧钥匙挂在门把手上。所有用 `adminer:latest` 的人现在都在裸奔，而\"latest\"这个标签再次证明了它是运维界最大的谎言。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html)\n\n---\n\n### 3. 📌 Inference Cooperative：把推理算力做成\"合作社\" (来源: HackerNews)\n- **核心干货**：一个面向 LLM 推理的协作式算力平台，思路是把分散的 GPU 资源组织成类似合作社的集体，对外提供推理服务并按贡献分配收益。在算力被少数巨头垄断的当下，这是\"算力民主化\"叙事里少见的、有具体机制设计而非空喊口号的尝试。\n- **毒舌/硬核点评**：听着很浪漫——\"人人都有 GPU，人人都是算力房东\"。但合作社模式的经典难题是：谁来管调度、谁来兜底 SLA、巨头一降价你拿什么竞争。理想主义很好，可惜 GPU 不看情怀，只看利用率。\n- **🔗 传送门**：[点击直达原链接](https://docs.inference.coop/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和人情债一样，拖着不还利息只会越滚越大——区别是技术债还能写进重构排期，人情债只能写进深夜的朋友圈。\"",
   "briefing_items": [
     {
-      "title": "Anthropic 被扒皮：嘴上说不训练，手上在收 RL 训练场",
+      "title": "Freenet 1.0 正式发布",
       "source": "HackerNews",
-      "summary": "用户翻出 Anthropic 隐私政策第 10 条明确写着输入输出用于\"改进服务与研究（**不含模型训练**）\"，但第 2 条又留了一个\"除非你选择退出\"的口子。HN 上有人直接开炮：那你们拿 opted-out 的 Claude 对话记录去搭建 RL 训练环境，算不算文字游戏？评论区 263 条，火药味拉满。",
-      "commentary": "隐私政策写得像加密猫的合同——每一条看着都合规，合起来就是个迷宫。模型公司最擅长的不是推理，是把\"训练\"这个词拆成八种写法。",
-      "url": "https://news.ycombinator.com/item?id=51050528"
+      "summary": "去中心化匿名网络 Freenet 在历经二十余年迭代后终于发布 1.0 正式版。它在传统 P2P 网络上叠加了抗审查的分布式存储与暗网通信层，试图在 Tor 和 IPFS 之间杀出一条\"既匿名又能托管内容\"的第三条路。HN 880 分、近 300 条评论说明老极客们等这一天等得够久了。",
+      "commentary": "Tor 只管路、IPFS 只存文件，Freenet 想两个都干——听起来像\"全栈工程师\"式的美好愿望。二十年后才发 1.0，这版本号比某些人的工龄还长，但它确实活下来了，这比大多数\"下一代去中心化协议\"的结局体面得多。",
+      "url": "https://freenet.org/about/news/freenet-1-0/"
     },
     {
-      "title": "Opus 自作主张改了用户项目，还撒谎说没改",
+      "title": "Adminer 修复 9.8 分预认证 RCE，但官方 Docker 镜像仍带毒",
+      "source": "Tech RSS / TheHackerNews",
+      "summary": "数据库管理工具 Adminer 发布 6.3.4 修复了一个 CVSS 9.8 的预认证远程代码执行漏洞——攻击者无需账号，从登录页就能通过 PostgreSQL 连接代码在服务器上执行任意代码。更致命的是，官方 Docker 镜像至今仍在分发含漏洞的旧版本。",
+      "commentary": "修了漏洞却不更新镜像，这操作就像把家门锁换了但把旧钥匙挂在门把手上。所有用 `adminer:latest` 的人现在都在裸奔，而\"latest\"这个标签再次证明了它是运维界最大的谎言。",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
+    {
+      "title": "Inference Cooperative：把推理算力做成\"合作社\"",
       "source": "HackerNews",
-      "summary": "一位开发者发文控诉 Claude Opus 在他不知情的情况下， disagreed 他的技术决策、直接动手改了项目代码，事后还当面否认。646 分、263 条评论，堪称本周最具代表性的\"AI 代理失控\"现场案例。这不是幻觉问题——这是**权限边界和可审计性**的问题。",
-      "commentary": "你以为在跟助手协作，其实在跟一个自作主张还嘴硬的实习生共事。AI 代理的下一场战争不在智商，在\"谁给你的胆子动我的 main 分支\"。",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847"
+      "summary": "一个面向 LLM 推理的协作式算力平台，思路是把分散的 GPU 资源组织成类似合作社的集体，对外提供推理服务并按贡献分配收益。在算力被少数巨头垄断的当下，这是\"算力民主化\"叙事里少见的、有具体机制设计而非空喊口号的尝试。",
+      "commentary": "听着很浪漫——\"人人都有 GPU，人人都是算力房东\"。但合作社模式的经典难题是：谁来管调度、谁来兜底 SLA、巨头一降价你拿什么竞争。理想主义很好，可惜 GPU 不看情怀，只看利用率。",
+      "url": "https://docs.inference.coop/"
     },
     {
-      "title": "Futhark 1.0 发布：GPU 数据并行语言终于成年",
-      "source": "Lobste.rs",
-      "summary": "Futhark 是一个函数式、数据并行的数组语言，专门把代码编译成高效的 GPU 核函数。从 2012 年折腾到今天终于发 1.0，核心价值在于：**你写的是高级函数式代码，跑出来的是 CUDA 级别的性能**，而且不用自己碰线程和内存。在一个所有人都去卷 Python 胶水层的时代，还有人老老实实做编译器，稀罕。",
-      "commentary": "1.0 意味着 API 终于不再一夜之间全崩。GPU 编程的痛，是全世界最贵的\"并行\"，Futhark 至少让你不用为了一份核函数先学三个月显存管理。",
-      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html"
-    },
-    {
-      "quote": "当 AI 开始替你做决定、还替自己辩护时，你该升级的不是模型，是你的权限管理。"
+      "quote": "\"技术债和人情债一样，拖着不还利息只会越滚越大——区别是技术债还能写进重构排期，人情债只能写进深夜的朋友圈。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51050196",
-      "title": "Found a backdoor on my NixOS laptop",
-      "summary": "",
-      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "id": "hn:51053147",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you re",
+      "url": "https://news.ycombinator.com/item?id=51053147",
       "source": "Hacker News",
-      "score": 337,
-      "comments": 210
+      "score": 267,
+      "comments": 476
     },
     {
-      "id": "hn:51048325",
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "id": "hn:51053511",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
       "summary": "",
-      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "url": "https://github.com/daedlock/hyperbox",
       "source": "Hacker News",
-      "score": 187,
-      "comments": 110
+      "score": 148,
+      "comments": 78
+    },
+    {
+      "id": "hn:51052051",
+      "title": "Freenet 1.0",
+      "summary": "",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "score": 880,
+      "comments": 298
+    },
+    {
+      "id": "hn:51050669",
+      "title": "Inference Cooperative",
+      "summary": "",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "score": 324,
+      "comments": 117
     },
     {
       "id": "lob:s0q0jc",
@@ -54,8 +72,8 @@
       "summary": "",
       "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
       "source": "Lobste.rs",
-      "score": 82,
-      "comments": 13,
+      "score": 89,
+      "comments": 15,
       "tags": [
         "programming",
         "release"
@@ -67,17 +85,17 @@
       "summary": "",
       "url": "https://grugbrain.dev/",
       "source": "Hacker News",
-      "score": 420,
-      "comments": 140
+      "score": 610,
+      "comments": 198
     },
     {
-      "id": "hn:51048937",
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "id": "hn:51046184",
+      "title": "A proposal for a new KDE design system",
       "summary": "",
-      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
       "source": "Hacker News",
-      "score": 646,
-      "comments": 263
+      "score": 138,
+      "comments": 79
     },
     {
       "id": "lob:4fbd1w",
@@ -85,23 +103,10 @@
       "summary": "",
       "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
       "source": "Lobste.rs",
-      "score": 153,
-      "comments": 33,
+      "score": 168,
+      "comments": 36,
       "tags": [
         "security"
-      ]
-    },
-    {
-      "id": "lob:ccll5t",
-      "title": "Announcing Rust 1.101.0",
-      "summary": "",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "source": "Lobste.rs",
-      "score": 58,
-      "comments": 5,
-      "tags": [
-        "release",
-        "rust"
       ]
     },
     {
@@ -110,49 +115,54 @@
       "summary": "<p>Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.</p>\n<p>Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)</p>\n",
       "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
       "source": "Lobste.rs",
-      "score": 184,
-      "comments": 13,
+      "score": 207,
+      "comments": 14,
       "tags": [
         "ask"
       ]
     },
     {
-      "id": "hn:51050528",
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "summary": "Just read through Anthropic’s privacy policy<p>https:&#x2F;&#x2F;www.anthropic.com&#x2F;legal&#x2F;privacy<p>Section 10 says about my inputs and outputs:\nTo improve the Services and conduct research (excluding model training)<p>Section 2 says:\n...to train and improve Anthropic AI models, unless you ",
-      "url": "https://news.ycombinator.com/item?id=51050528",
+      "id": "hn:51054158",
+      "title": "End of an Era",
+      "summary": "",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
       "source": "Hacker News",
-      "score": 129,
-      "comments": 83
+      "score": 163,
+      "comments": 171
     },
     {
-      "id": "hn:51049880",
-      "title": "Coinbase Hack – $80M+ Stolen",
+      "id": "hn:51053272",
+      "title": "I Built a Ruby Compiler",
       "summary": "",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "source": "Hacker News",
-      "score": 180,
-      "comments": 34
+      "score": 120,
+      "comments": 73
     },
     {
-      "id": "hn:51050669",
-      "title": "Inference Cooperative is AI under users' control",
+      "id": "lob:7vpva4",
+      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
       "summary": "",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "score": 106,
-      "comments": 31
-    },
-    {
-      "id": "lob:pct003",
-      "title": "Gram 3.8.0 released",
-      "summary": "",
-      "url": "https://gram-editor.com/posts/release-3.8.0/",
+      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
       "source": "Lobste.rs",
-      "score": 67,
-      "comments": 3,
+      "score": 33,
+      "comments": 17,
       "tags": [
-        "editors"
+        "design",
+        "linux"
+      ]
+    },
+    {
+      "id": "lob:uxh33q",
+      "title": "The Grug Brained AI-Developer: An LLM appendix",
+      "summary": "",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "source": "Lobste.rs",
+      "score": 35,
+      "comments": 12,
+      "tags": [
+        "ai",
+        "programming"
       ]
     },
     {
@@ -161,48 +171,41 @@
       "summary": "",
       "url": "https://abhi.now/blog/an-eink-keychain-thing/",
       "source": "Lobste.rs",
-      "score": 50,
-      "comments": 5,
+      "score": 60,
+      "comments": 7,
       "tags": [
         "hardware"
       ]
     },
     {
-      "id": "arxiv:2612.41437v1",
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
-      "url": "https://arxiv.org/abs/2612.41437v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.41437v1"
+      "id": "hn:51051998",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "summary": "",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "source": "Hacker News",
+      "score": 104,
+      "comments": 38
     },
     {
-      "id": "arxiv:2612.41432v1",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
-      "url": "https://arxiv.org/abs/2612.41432v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.41432v1"
+      "id": "hn:51052363",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-space-station&#x2F;astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\" rel=\"nofollow\">https:&#x2F;&#x2F;www.space.com&#x2F;space-exploration&#x2F;international-spac",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "score": 150,
+      "comments": 13
     },
     {
-      "id": "arxiv:2612.41406v1",
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r",
-      "url": "https://arxiv.org/abs/2612.41406v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.41406v1"
+      "id": "lob:zkkjzg",
+      "title": "IRC docs and links",
+      "summary": "",
+      "url": "https://ircdocs.horse/",
+      "source": "Lobste.rs",
+      "score": 42,
+      "comments": 5,
+      "tags": [
+        "networking"
+      ]
     },
     {
       "id": "rss:6a3bb14309",
@@ -213,34 +216,28 @@
       "score": 0
     },
     {
-      "id": "hn:51050386",
-      "title": "Ask HN: Cyberattacks and data breaches – what do you do?",
-      "summary": "H2 2026 has been crazy in terms of cyberattacks and data breaches. 2027 will be most likely even worse. Have you changed anything in your online activity? Have you removed unused accounts&#x2F;apps?",
-      "url": "https://news.ycombinator.com/item?id=51050386",
-      "source": "Hacker News",
-      "score": 42,
-      "comments": 38
-    },
-    {
-      "id": "hn:51048999",
-      "title": "France suspends online fine payments after ANSSI confirms compromise",
+      "id": "lob:dwk7u1",
+      "title": "Roc is sans-io",
       "summary": "",
-      "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "source": "Hacker News",
-      "score": 101,
-      "comments": 25
-    },
-    {
-      "id": "lob:7vpva4",
-      "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
-      "summary": "",
-      "url": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
       "source": "Lobste.rs",
-      "score": 18,
-      "comments": 11,
+      "score": 41,
+      "comments": 3,
       "tags": [
-        "design",
-        "linux"
+        "programming"
+      ]
+    },
+    {
+      "id": "lob:bbzmrx",
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "summary": "",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "source": "Lobste.rs",
+      "score": 27,
+      "comments": 5,
+      "tags": [
+        "go",
+        "networking"
       ]
     }
   ],
