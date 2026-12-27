@@ -1,70 +1,79 @@
 {
-  "date": "2026-12-27",
-  "update_time": "2026-12-27 05:00:17",
+  "date": "2026-12-28",
+  "update_time": "2026-12-27 17:52:03",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-27\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 前沿 AI 落进笔记本级开源模型，只需约 11 个月 (来源: HackerNews)\n- **核心干货**：Epoch AI 的数据洞察揭示了一条清晰规律——当下最顶尖的闭源前沿模型能力，大约 11 个月后就会以能在笔记本上跑的开源模型形态出现。这不是线性外推，而是过去几年的实测节奏，意味着\"最强模型\"的护城河窗口期正在被压缩到一年以内。\n- **毒舌/硬核点评**：换句话说，你今天花大价钱买的旗舰 API 能力，明年此时就是别人家笔记本上白嫖的开源权重。闭源巨头们最好的商业模式，是祈祷摩尔定律慢一点、开源社区懒一点——可惜这俩都不太听话。\n- **🔗 传送门**：[点击直达原链接](https://epoch.ai/data-insights/laptop-open-models-eci-gap)\n\n---\n\n### 2. 📌 Proxmox VE 漏洞：容器控制台用户可直接在宿主机上以 root 执行命令 (来源: Tech RSS / HN)\n- **核心干货**：Proxmox VE 的 SPICE 终端控制台存在权限提升漏洞（CVE-2026-157312），已获得容器控制台访问权的用户能借此在宿主机上以 root 权限执行任意命令。对跑自建虚拟化/私云的团队来说，这是从\"隔离的租户\"直接打通到\"物理宿主机\"的那类最危险漏洞。\n- **毒舌/硬核点评**：把容器当沙箱用的人，这次被沙箱反手捅了一刀。虚拟化的核心承诺就是隔离，一旦隔离边界被 console 这种\"便利功能\"击穿，你省下的那点运维成本，可能还不够一次应急响应的加班费。赶紧升级，别等被挖矿了才想起来看公告。\n- **🔗 传送门**：[点击直达原链接](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)\n\n---\n\n### 3. 📌 Tell HN：人人都在造东西，却没人用任何东西 (来源: HackerNews)\n- **核心干货**：一条引爆 1000+ 评论的 HN 讨论直指当下软件业的供需错配——每天都有成千上万个\"不是 fire-and-forget 垃圾\"的优秀开源项目发布，但真正被安装、被使用的寥寥无几。每个小众社区里都堆满了无人问津的精致作品，供给爆炸与注意力稀缺的矛盾已经白热化。\n- **毒舌/硬核点评**：这不是技术问题，是分发问题。你的项目不是不够好，是没人知道你存在——在一个人人都是发布者的世界里，\"被看见\"本身就是最稀缺的工程能力。写完 README 不等于有人读，发布不等于被采用，这个残酷真相值得每个造物者刻在键盘上。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51061881)\n\n---\n\n### 🗣️ 今日顶男金句\n> 代码写得再好，没人用就是自嗨；漏洞修得再快，没升级就是裸奔。技术的价值不在仓库里的 star 数，而在生产环境里真正跑起来的那一刻。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-28\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 SHA-512 遭到新的碰撞攻击 (来源: HackerNews / IACR ePrint)\n- **核心干货**：研究者公布了针对 SHA-512 的 37 步和 38 步实际碰撞攻击。SHA-512 完整版本有 80 步，所以这并不等于“SHA-512 已经被攻破”；但攻击步数持续增加，说明这套经典哈希算法的安全余量正被逐步压缩，给所有依赖它做完整性校验和签名摘要的系统敲响了警钟。\n- **毒舌/硬核点评**：密码学界又一次用“还没攻破，但快了”安抚大众。别急着改代码，但也别假装没看见——安全从来不是“现在没事”，而是“你还有多少缓冲时间”。\n- **🔗 传送门**：[点击直达原链接](https://eprint.iacr.org/2026/3595)\n\n---\n\n### 2. 📌 Nvidia AI 芯片消耗全球 6–9% 的 EUV 产能 (来源: HackerNews / Epoch AI)\n- **核心干货**：Epoch AI 的数据显示，Nvidia 的 AI 芯片已占全球 EUV 光刻产能的 6–9%，而在 2023 年这个数字还只有 1%。这意味着 AI 算力扩张正在直接挤占最先进制程的制造资源，芯片产能已经成为比算法更硬的瓶颈。\n- **毒舌/硬核点评**：大家还在争论模型参数和推理成本，真正的稀缺资源其实是那几台 ASML 光刻机。AI 军备竞赛的尽头，是排队等晶圆厂。\n- **🔗 传送门**：[点击直达原链接](https://epoch.ai/data-insights/nvidia-euv-capacity-share)\n\n---\n\n### 3. 📌 RUA-R1：跨异构模拟器扩展机器人操作智能体的强化学习 (来源: ArXiv cs.RO / cs.AI)\n- **核心干货**：这篇论文提出 RUA-R1，让机器人操作智能体（RUA）在多个物理规律不同的模拟器之间进行强化学习训练，而不是只依赖单一模拟器。跨模拟器训练能提升策略的泛化能力，减少“在模拟器里很熟练，到真实世界就不行”的问题，是机器人数据规模化的一条务实路径。\n- **毒舌/硬核点评**：机器人训练最大的难题不是缺少算法，而是“模拟器里的物理世界”太单一。让模型在多个模拟器里反复训练，本质上就是承认现实世界不会只按照一家引擎的规则运行。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.41437v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术护城河从来不是“我用了什么”，而是“别人替换掉我要付出多少代价”。",
   "briefing_items": [
     {
-      "title": "前沿 AI 落进笔记本级开源模型，只需约 11 个月",
-      "source": "HackerNews",
-      "summary": "Epoch AI 的数据洞察揭示了一条清晰规律——当下最顶尖的闭源前沿模型能力，大约 11 个月后就会以能在笔记本上跑的开源模型形态出现。这不是线性外推，而是过去几年的实测节奏，意味着\"最强模型\"的护城河窗口期正在被压缩到一年以内。",
-      "commentary": "换句话说，你今天花大价钱买的旗舰 API 能力，明年此时就是别人家笔记本上白嫖的开源权重。闭源巨头们最好的商业模式，是祈祷摩尔定律慢一点、开源社区懒一点——可惜这俩都不太听话。",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      "title": "SHA-512 遭到新的碰撞攻击",
+      "source": "HackerNews / IACR ePrint",
+      "summary": "研究者公布了针对 SHA-512 的 37 步和 38 步实际碰撞攻击。SHA-512 完整版本有 80 步，所以这并不等于“SHA-512 已经被攻破”；但攻击步数持续增加，说明这套经典哈希算法的安全余量正被逐步压缩，给所有依赖它做完整性校验和签名摘要的系统敲响了警钟。",
+      "commentary": "密码学界又一次用“还没攻破，但快了”安抚大众。别急着改代码，但也别假装没看见——安全从来不是“现在没事”，而是“你还有多少缓冲时间”。",
+      "url": "https://eprint.iacr.org/2026/3595"
     },
     {
-      "title": "Proxmox VE 漏洞：容器控制台用户可直接在宿主机上以 root 执行命令",
-      "source": "Tech RSS / HN",
-      "summary": "Proxmox VE 的 SPICE 终端控制台存在权限提升漏洞（CVE-2026-157312），已获得容器控制台访问权的用户能借此在宿主机上以 root 权限执行任意命令。对跑自建虚拟化/私云的团队来说，这是从\"隔离的租户\"直接打通到\"物理宿主机\"的那类最危险漏洞。",
-      "commentary": "把容器当沙箱用的人，这次被沙箱反手捅了一刀。虚拟化的核心承诺就是隔离，一旦隔离边界被 console 这种\"便利功能\"击穿，你省下的那点运维成本，可能还不够一次应急响应的加班费。赶紧升级，别等被挖矿了才想起来看公告。",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+      "title": "Nvidia AI 芯片消耗全球 6–9% 的 EUV 产能",
+      "source": "HackerNews / Epoch AI",
+      "summary": "Epoch AI 的数据显示，Nvidia 的 AI 芯片已占全球 EUV 光刻产能的 6–9%，而在 2023 年这个数字还只有 1%。这意味着 AI 算力扩张正在直接挤占最先进制程的制造资源，芯片产能已经成为比算法更硬的瓶颈。",
+      "commentary": "大家还在争论模型参数和推理成本，真正的稀缺资源其实是那几台 ASML 光刻机。AI 军备竞赛的尽头，是排队等晶圆厂。",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
     },
     {
-      "title": "Tell HN：人人都在造东西，却没人用任何东西",
-      "source": "HackerNews",
-      "summary": "一条引爆 1000+ 评论的 HN 讨论直指当下软件业的供需错配——每天都有成千上万个\"不是 fire-and-forget 垃圾\"的优秀开源项目发布，但真正被安装、被使用的寥寥无几。每个小众社区里都堆满了无人问津的精致作品，供给爆炸与注意力稀缺的矛盾已经白热化。",
-      "commentary": "这不是技术问题，是分发问题。你的项目不是不够好，是没人知道你存在——在一个人人都是发布者的世界里，\"被看见\"本身就是最稀缺的工程能力。写完 README 不等于有人读，发布不等于被采用，这个残酷真相值得每个造物者刻在键盘上。",
-      "url": "https://news.ycombinator.com/item?id=51061881"
+      "title": "RUA-R1：跨异构模拟器扩展机器人操作智能体的强化学习",
+      "source": "ArXiv cs.RO / cs.AI",
+      "summary": "这篇论文提出 RUA-R1，让机器人操作智能体（RUA）在多个物理规律不同的模拟器之间进行强化学习训练，而不是只依赖单一模拟器。跨模拟器训练能提升策略的泛化能力，减少“在模拟器里很熟练，到真实世界就不行”的问题，是机器人数据规模化的一条务实路径。",
+      "commentary": "机器人训练最大的难题不是缺少算法，而是“模拟器里的物理世界”太单一。让模型在多个模拟器里反复训练，本质上就是承认现实世界不会只按照一家引擎的规则运行。",
+      "url": "https://arxiv.org/abs/2612.41437v1"
     },
     {
-      "quote": "代码写得再好，没人用就是自嗨；漏洞修得再快，没升级就是裸奔。技术的价值不在仓库里的 star 数，而在生产环境里真正跑起来的那一刻。"
+      "quote": "技术护城河从来不是“我用了什么”，而是“别人替换掉我要付出多少代价”。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:51061881",
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the au",
-      "url": "https://news.ycombinator.com/item?id=51061881",
+      "id": "hn:51072336",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "summary": "",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "source": "Hacker News",
-      "score": 1496,
-      "comments": 1066
+      "score": 312,
+      "comments": 131
     },
     {
-      "id": "hn:51062875",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "id": "hn:51072509",
+      "title": "He was one of the World's most wanted men. So he bought a west African country",
       "summary": "",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
       "source": "Hacker News",
-      "score": 889,
-      "comments": 366
+      "score": 171,
+      "comments": 78
     },
     {
-      "id": "hn:51055663",
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "id": "hn:51072633",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
       "summary": "",
-      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "url": "https://eprint.iacr.org/2026/3595",
       "source": "Hacker News",
-      "score": 281,
-      "comments": 69
+      "score": 382,
+      "comments": 124
     },
     {
-      "id": "hn:51061657",
-      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "id": "hn:51035710",
+      "title": "I spent 4 days trying to fake a human mouse",
       "summary": "",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
       "source": "Hacker News",
-      "score": 324,
-      "comments": 350
+      "score": 221,
+      "comments": 67
+    },
+    {
+      "id": "hn:51073273",
+      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+      "summary": "Intro:<p>Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you&#x27;ve taken for granted becomes profoundly interesting.<p>It coul",
+      "url": "https://news.ycombinator.com/item?id=51073273",
+      "source": "Hacker News",
+      "score": 187,
+      "comments": 207
     },
     {
       "id": "lob:12fja2",
@@ -72,93 +81,52 @@
       "summary": "",
       "url": "https://alexwlchan.net/2026/static-git/",
       "source": "Lobste.rs",
-      "score": 58,
-      "comments": 10,
+      "score": 70,
+      "comments": 13,
       "tags": [
         "vcs"
       ]
     },
     {
-      "id": "lob:uxh33q",
-      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+      "id": "hn:51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "summary": "",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "Lobste.rs",
-      "score": 54,
-      "comments": 32,
-      "tags": [
-        "ai",
-        "programming"
-      ]
-    },
-    {
-      "id": "hn:51066798",
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "summary": "",
-      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "source": "Hacker News",
-      "score": 141,
-      "comments": 33
+      "score": 178,
+      "comments": 102
     },
     {
-      "id": "hn:51066416",
-      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "id": "hn:51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
       "summary": "",
-      "url": "https://ukpirateradio.co.uk/",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Hacker News",
-      "score": 158,
-      "comments": 42
+      "score": 494,
+      "comments": 39
     },
     {
-      "id": "lob:dxvhd8",
-      "title": "Freenet 1.0",
+      "id": "hn:51071146",
+      "title": "Dav1d 1.6.0 Concorde",
       "summary": "",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Lobste.rs",
-      "score": 35,
-      "comments": 9,
-      "tags": [
-        "web"
-      ]
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "Hacker News",
+      "score": 228,
+      "comments": 44
     },
     {
-      "id": "lob:ggkpun",
-      "title": "Moonotype, a font that runs Lua",
+      "id": "lob:e7py4w",
+      "title": "Rust’s LLM policy doesn’t work",
       "summary": "",
-      "url": "https://moonotype.jross.dev/",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 4,
+      "score": 27,
+      "comments": 17,
       "tags": [
-        "lua"
-      ]
-    },
-    {
-      "id": "rss:6a3bb14309",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "rss:ba5e1bea4d",
-      "title": "Kodbox trusted the Host header and let a forged administrator identity reach Adminer",
-      "summary": "Kodbox trusted the Host header and let a forged administrator identity reach Adminer\n\n\nInternal service calls can inherit trust from a request hostname. CVE-2026-158243 in Kodbox before 1.71.04 shows how KodSSO::checkToken() could be tricked into accepting a forged administrator identity wh",
-      "url": "https://dev.to/fredericktolliver/kodbox-trusted-the-host-header-and-let-a-forged-administrator-identity-reach-adminer-38a7",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:npbk6t",
-      "title": "Static site hosting, only slightly overengineered",
-      "summary": "",
-      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
-      "source": "Lobste.rs",
-      "score": 16,
-      "comments": 8,
-      "tags": [
-        "web"
+        "culture",
+        "practices",
+        "rant",
+        "rust"
       ]
     },
     {
@@ -167,68 +135,103 @@
       "summary": "",
       "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
       "source": "Lobste.rs",
-      "score": 27,
-      "comments": 8,
+      "score": 46,
+      "comments": 11,
       "tags": [
         "linux",
         "math"
       ]
     },
     {
-      "id": "rss:87eedc4b8d",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get p",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "hn:51065904",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "id": "hn:51074534",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
       "summary": "",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
       "source": "Hacker News",
-      "score": 101,
-      "comments": 5
+      "score": 110,
+      "comments": 126
     },
     {
-      "id": "lob:oirdib",
-      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "id": "hn:51073734",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "summary": "",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "url": "https://tinyapps.org/",
+      "source": "Hacker News",
+      "score": 156,
+      "comments": 20
+    },
+    {
+      "id": "lob:ggkpun",
+      "title": "Moonotype, a font that runs Lua",
+      "summary": "",
+      "url": "https://moonotype.jross.dev/",
       "source": "Lobste.rs",
-      "score": 17,
-      "comments": 4,
+      "score": 55,
+      "comments": 5,
       "tags": [
-        "networking"
+        "lua"
       ]
     },
     {
-      "id": "lob:nwenxs",
-      "title": "Comparing parallel functional array languages: Programming and performance",
+      "id": "hn:51074546",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
       "summary": "",
-      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
-      "source": "Lobste.rs",
-      "score": 18,
-      "comments": 2,
-      "tags": [
-        "apl",
-        "performance"
-      ]
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "source": "Hacker News",
+      "score": 93,
+      "comments": 36
     },
     {
-      "id": "rss:16d3b08fbf",
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 165\n# Comments: 77",
-      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-      "source": "Tech RSS",
-      "score": 0
+      "id": "hn:51074580",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "summary": "",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "source": "Hacker News",
+      "score": 79,
+      "comments": 23
     },
     {
-      "id": "rss:b1adae7fac",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "id": "arxiv:2612.41437v1",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.41437v1"
+    },
+    {
+      "id": "arxiv:2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.41432v1"
+    },
+    {
+      "id": "arxiv:2612.41406v1",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.41406v1"
+    },
+    {
+      "id": "rss:6a3bb14309",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "Tech RSS",
       "score": 0
     }
