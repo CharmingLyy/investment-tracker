@@ -1,134 +1,43 @@
 {
   "date": "2026-12-27",
-  "update_time": "2026-12-26 17:27:56",
+  "update_time": "2026-12-27 05:00:17",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-27\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Freenet 1.0 正式发布 (来源: HackerNews)\n- **核心干货**：去中心化匿名网络 Freenet 在沉寂多年后发布 1.0 正式版，主打抗审查的点对点存储与通信。在各国监管持续收紧的当下，这是老牌隐私基础设施的一次\"起死回生\"，HN 1325 分的热度说明极客圈对\"真正去中心化\"的渴望从未消退。\n- **毒舌/硬核点评**：二十年前它是赛博朋克的地下暗网，二十年后它成了对抗平台审查的最后一根稻草——可惜大多数人只会在 HN 上点赞，真到用的时候还是乖乖回微信。\n- **🔗 传送门**：[点击直达原链接](https://freenet.org/about/news/freenet-1-0/)\n\n---\n\n### 2. 📌 上游 anacron 被植入后门，时间线可追溯至 2025 年 12 月 (来源: Lobste.rs)\n- **核心干货**：开源安全邮件列表披露，老牌定时任务工具 anacron 的上游源码自 2025 年 12 月起被植入后门，潜伏整整一年才被发现。anacron 是无数 Linux 发行版和容器的默认依赖，这意味着过去一年里海量生产环境的供应链信任链已被击穿。\n- **毒舌/硬核点评**：又一个\"你天天用、从没看过代码\"的基础设施翻车。供应链安全喊了这么多年，结果还是靠有人偶然翻代码才发现——所谓\"开源即安全\"，前提是有人真的在看。\n- **🔗 传送门**：[点击直达原链接](https://www.openwall.com/lists/oss-security/2026/12/24/12)\n\n---\n\n### 3. 📌 Looped Weight-Space Programming：让 LLM 把算法\"写进权重\" (来源: ArXiv)\n- **核心干货**：研究者提出一种新范式——不再让 LLM 在文本里一步步\"演算\"算法，而是让它把算法的单步逻辑直接编码进一个 Transformer block 的权重里，再用循环结构按输入长度重复执行。这直击当前 LLM 长链算法推理易出错的痛点，把\"推理\"从 token 生成变成了权重空间里的可复用程序。\n- **毒舌/硬核点评**：终于有人承认让模型\"用嘴算数学\"是种浪费——把算法编译进权重、循环执行，这才是把神经网络当计算机用，而不是当复读机用。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.41432v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"别人在 GitHub 上刷 star，你在生产环境里刷事故——真正的护城河，从来不是你会写多少代码，而是你敢不敢读别人写的代码。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-27\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 前沿 AI 落进笔记本级开源模型，只需约 11 个月 (来源: HackerNews)\n- **核心干货**：Epoch AI 的数据洞察揭示了一条清晰规律——当下最顶尖的闭源前沿模型能力，大约 11 个月后就会以能在笔记本上跑的开源模型形态出现。这不是线性外推，而是过去几年的实测节奏，意味着\"最强模型\"的护城河窗口期正在被压缩到一年以内。\n- **毒舌/硬核点评**：换句话说，你今天花大价钱买的旗舰 API 能力，明年此时就是别人家笔记本上白嫖的开源权重。闭源巨头们最好的商业模式，是祈祷摩尔定律慢一点、开源社区懒一点——可惜这俩都不太听话。\n- **🔗 传送门**：[点击直达原链接](https://epoch.ai/data-insights/laptop-open-models-eci-gap)\n\n---\n\n### 2. 📌 Proxmox VE 漏洞：容器控制台用户可直接在宿主机上以 root 执行命令 (来源: Tech RSS / HN)\n- **核心干货**：Proxmox VE 的 SPICE 终端控制台存在权限提升漏洞（CVE-2026-157312），已获得容器控制台访问权的用户能借此在宿主机上以 root 权限执行任意命令。对跑自建虚拟化/私云的团队来说，这是从\"隔离的租户\"直接打通到\"物理宿主机\"的那类最危险漏洞。\n- **毒舌/硬核点评**：把容器当沙箱用的人，这次被沙箱反手捅了一刀。虚拟化的核心承诺就是隔离，一旦隔离边界被 console 这种\"便利功能\"击穿，你省下的那点运维成本，可能还不够一次应急响应的加班费。赶紧升级，别等被挖矿了才想起来看公告。\n- **🔗 传送门**：[点击直达原链接](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)\n\n---\n\n### 3. 📌 Tell HN：人人都在造东西，却没人用任何东西 (来源: HackerNews)\n- **核心干货**：一条引爆 1000+ 评论的 HN 讨论直指当下软件业的供需错配——每天都有成千上万个\"不是 fire-and-forget 垃圾\"的优秀开源项目发布，但真正被安装、被使用的寥寥无几。每个小众社区里都堆满了无人问津的精致作品，供给爆炸与注意力稀缺的矛盾已经白热化。\n- **毒舌/硬核点评**：这不是技术问题，是分发问题。你的项目不是不够好，是没人知道你存在——在一个人人都是发布者的世界里，\"被看见\"本身就是最稀缺的工程能力。写完 README 不等于有人读，发布不等于被采用，这个残酷真相值得每个造物者刻在键盘上。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51061881)\n\n---\n\n### 🗣️ 今日顶男金句\n> 代码写得再好，没人用就是自嗨；漏洞修得再快，没升级就是裸奔。技术的价值不在仓库里的 star 数，而在生产环境里真正跑起来的那一刻。",
   "briefing_items": [
     {
-      "title": "Freenet 1.0 正式发布",
+      "title": "前沿 AI 落进笔记本级开源模型，只需约 11 个月",
       "source": "HackerNews",
-      "summary": "去中心化匿名网络 Freenet 在沉寂多年后发布 1.0 正式版，主打抗审查的点对点存储与通信。在各国监管持续收紧的当下，这是老牌隐私基础设施的一次\"起死回生\"，HN 1325 分的热度说明极客圈对\"真正去中心化\"的渴望从未消退。",
-      "commentary": "二十年前它是赛博朋克的地下暗网，二十年后它成了对抗平台审查的最后一根稻草——可惜大多数人只会在 HN 上点赞，真到用的时候还是乖乖回微信。",
-      "url": "https://freenet.org/about/news/freenet-1-0/"
+      "summary": "Epoch AI 的数据洞察揭示了一条清晰规律——当下最顶尖的闭源前沿模型能力，大约 11 个月后就会以能在笔记本上跑的开源模型形态出现。这不是线性外推，而是过去几年的实测节奏，意味着\"最强模型\"的护城河窗口期正在被压缩到一年以内。",
+      "commentary": "换句话说，你今天花大价钱买的旗舰 API 能力，明年此时就是别人家笔记本上白嫖的开源权重。闭源巨头们最好的商业模式，是祈祷摩尔定律慢一点、开源社区懒一点——可惜这俩都不太听话。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
     },
     {
-      "title": "上游 anacron 被植入后门，时间线可追溯至 2025 年 12 月",
-      "source": "Lobste.rs",
-      "summary": "开源安全邮件列表披露，老牌定时任务工具 anacron 的上游源码自 2025 年 12 月起被植入后门，潜伏整整一年才被发现。anacron 是无数 Linux 发行版和容器的默认依赖，这意味着过去一年里海量生产环境的供应链信任链已被击穿。",
-      "commentary": "又一个\"你天天用、从没看过代码\"的基础设施翻车。供应链安全喊了这么多年，结果还是靠有人偶然翻代码才发现——所谓\"开源即安全\"，前提是有人真的在看。",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      "title": "Proxmox VE 漏洞：容器控制台用户可直接在宿主机上以 root 执行命令",
+      "source": "Tech RSS / HN",
+      "summary": "Proxmox VE 的 SPICE 终端控制台存在权限提升漏洞（CVE-2026-157312），已获得容器控制台访问权的用户能借此在宿主机上以 root 权限执行任意命令。对跑自建虚拟化/私云的团队来说，这是从\"隔离的租户\"直接打通到\"物理宿主机\"的那类最危险漏洞。",
+      "commentary": "把容器当沙箱用的人，这次被沙箱反手捅了一刀。虚拟化的核心承诺就是隔离，一旦隔离边界被 console 这种\"便利功能\"击穿，你省下的那点运维成本，可能还不够一次应急响应的加班费。赶紧升级，别等被挖矿了才想起来看公告。",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
     },
     {
-      "title": "Looped Weight-Space Programming：让 LLM 把算法\"写进权重\"",
-      "source": "ArXiv",
-      "summary": "研究者提出一种新范式——不再让 LLM 在文本里一步步\"演算\"算法，而是让它把算法的单步逻辑直接编码进一个 Transformer block 的权重里，再用循环结构按输入长度重复执行。这直击当前 LLM 长链算法推理易出错的痛点，把\"推理\"从 token 生成变成了权重空间里的可复用程序。",
-      "commentary": "终于有人承认让模型\"用嘴算数学\"是种浪费——把算法编译进权重、循环执行，这才是把神经网络当计算机用，而不是当复读机用。",
-      "url": "https://arxiv.org/abs/2612.41432v1"
+      "title": "Tell HN：人人都在造东西，却没人用任何东西",
+      "source": "HackerNews",
+      "summary": "一条引爆 1000+ 评论的 HN 讨论直指当下软件业的供需错配——每天都有成千上万个\"不是 fire-and-forget 垃圾\"的优秀开源项目发布，但真正被安装、被使用的寥寥无几。每个小众社区里都堆满了无人问津的精致作品，供给爆炸与注意力稀缺的矛盾已经白热化。",
+      "commentary": "这不是技术问题，是分发问题。你的项目不是不够好，是没人知道你存在——在一个人人都是发布者的世界里，\"被看见\"本身就是最稀缺的工程能力。写完 README 不等于有人读，发布不等于被采用，这个残酷真相值得每个造物者刻在键盘上。",
+      "url": "https://news.ycombinator.com/item?id=51061881"
     },
     {
-      "quote": "\"别人在 GitHub 上刷 star，你在生产环境里刷事故——真正的护城河，从来不是你会写多少代码，而是你敢不敢读别人写的代码。\""
+      "quote": "代码写得再好，没人用就是自嗨；漏洞修得再快，没升级就是裸奔。技术的价值不在仓库里的 star 数，而在生产环境里真正跑起来的那一刻。"
     }
   ],
   "candidates": [
     {
       "id": "hn:51061881",
-      "title": "Everyone is building something and no one is using anything",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
       "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non &quot;fire and forget slop&quot; projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the au",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "source": "Hacker News",
-      "score": 345,
-      "comments": 258
-    },
-    {
-      "id": "hn:51053147",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I&#x27;m interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you re",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "source": "Hacker News",
-      "score": 554,
-      "comments": 811
-    },
-    {
-      "id": "hn:51052051",
-      "title": "Freenet 1.0",
-      "summary": "",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News",
-      "score": 1325,
-      "comments": 484
-    },
-    {
-      "id": "hn:51060641",
-      "title": "Simpler, Faster, Alternative to Nix",
-      "summary": "",
-      "url": "https://namios.dev/#",
-      "source": "Hacker News",
-      "score": 198,
-      "comments": 102
-    },
-    {
-      "id": "hn:51062162",
-      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
-      "summary": "",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "source": "Hacker News",
-      "score": 191,
-      "comments": 58
-    },
-    {
-      "id": "hn:51054158",
-      "title": "End of an Era",
-      "summary": "",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News",
-      "score": 815,
-      "comments": 689
-    },
-    {
-      "id": "hn:51059526",
-      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-      "summary": "Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?",
-      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-      "source": "Hacker News",
-      "score": 179,
-      "comments": 50
-    },
-    {
-      "id": "lob:uxh33q",
-      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
-      "summary": "",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "Lobste.rs",
-      "score": 49,
-      "comments": 25,
-      "tags": [
-        "ai",
-        "programming"
-      ]
-    },
-    {
-      "id": "lob:4fbd1w",
-      "title": "backdoor in upstream anacron since Dec 2025",
-      "summary": "",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Lobste.rs",
-      "score": 178,
-      "comments": 39,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "lob:rnxsrv",
-      "title": "Happy Holidays to you and all of your folks",
-      "summary": "<p>Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.</p>\n<p>Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)</p>\n",
-      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
-      "source": "Lobste.rs",
-      "score": 221,
-      "comments": 14,
-      "tags": [
-        "ask"
-      ]
+      "score": 1496,
+      "comments": 1066
     },
     {
       "id": "hn:51062875",
@@ -136,48 +45,26 @@
       "summary": "",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "source": "Hacker News",
-      "score": 141,
-      "comments": 59
+      "score": 889,
+      "comments": 366
     },
     {
-      "id": "hn:51061126",
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "summary": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe &#x2F; how haven&#x27;t we heard of any major incidents yet?",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "source": "Hacker News",
-      "score": 85,
-      "comments": 85
-    },
-    {
-      "id": "hn:51058181",
-      "title": "Happy Eyeballs v3 in Firefox",
+      "id": "hn:51055663",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
       "summary": "",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
       "source": "Hacker News",
-      "score": 144,
-      "comments": 85
+      "score": 281,
+      "comments": 69
     },
     {
-      "id": "hn:51062125",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "id": "hn:51061657",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
       "summary": "",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "source": "Hacker News",
-      "score": 122,
-      "comments": 84
-    },
-    {
-      "id": "lob:smlvwl",
-      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage",
-      "summary": "",
-      "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
-      "source": "Lobste.rs",
-      "score": 22,
-      "comments": 9,
-      "tags": [
-        "hardware",
-        "windows"
-      ]
+      "score": 324,
+      "comments": 350
     },
     {
       "id": "lob:12fja2",
@@ -185,58 +72,165 @@
       "summary": "",
       "url": "https://alexwlchan.net/2026/static-git/",
       "source": "Lobste.rs",
-      "score": 25,
-      "comments": 6,
+      "score": 58,
+      "comments": 10,
       "tags": [
         "vcs"
       ]
     },
     {
-      "id": "lob:bbzmrx",
-      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "id": "lob:uxh33q",
+      "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
       "summary": "",
-      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
       "source": "Lobste.rs",
-      "score": 32,
-      "comments": 7,
+      "score": 54,
+      "comments": 32,
       "tags": [
-        "go",
+        "ai",
+        "programming"
+      ]
+    },
+    {
+      "id": "hn:51066798",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "summary": "",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News",
+      "score": 141,
+      "comments": 33
+    },
+    {
+      "id": "hn:51066416",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "summary": "",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "score": 158,
+      "comments": 42
+    },
+    {
+      "id": "lob:dxvhd8",
+      "title": "Freenet 1.0",
+      "summary": "",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Lobste.rs",
+      "score": 35,
+      "comments": 9,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": "lob:ggkpun",
+      "title": "Moonotype, a font that runs Lua",
+      "summary": "",
+      "url": "https://moonotype.jross.dev/",
+      "source": "Lobste.rs",
+      "score": 38,
+      "comments": 4,
+      "tags": [
+        "lua"
+      ]
+    },
+    {
+      "id": "rss:6a3bb14309",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:ba5e1bea4d",
+      "title": "Kodbox trusted the Host header and let a forged administrator identity reach Adminer",
+      "summary": "Kodbox trusted the Host header and let a forged administrator identity reach Adminer\n\n\nInternal service calls can inherit trust from a request hostname. CVE-2026-158243 in Kodbox before 1.71.04 shows how KodSSO::checkToken() could be tricked into accepting a forged administrator identity wh",
+      "url": "https://dev.to/fredericktolliver/kodbox-trusted-the-host-header-and-let-a-forged-administrator-identity-reach-adminer-38a7",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:npbk6t",
+      "title": "Static site hosting, only slightly overengineered",
+      "summary": "",
+      "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/",
+      "source": "Lobste.rs",
+      "score": 16,
+      "comments": 8,
+      "tags": [
+        "web"
+      ]
+    },
+    {
+      "id": "lob:h30ad1",
+      "title": "Glibc cbrt is not monotonic",
+      "summary": "",
+      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "source": "Lobste.rs",
+      "score": 27,
+      "comments": 8,
+      "tags": [
+        "linux",
+        "math"
+      ]
+    },
+    {
+      "id": "rss:87eedc4b8d",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted.\n\nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get p",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "hn:51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "summary": "",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "score": 101,
+      "comments": 5
+    },
+    {
+      "id": "lob:oirdib",
+      "title": "My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)",
+      "summary": "",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "source": "Lobste.rs",
+      "score": 17,
+      "comments": 4,
+      "tags": [
         "networking"
       ]
     },
     {
-      "id": "hn:51061295",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "id": "lob:nwenxs",
+      "title": "Comparing parallel functional array languages: Programming and performance",
       "summary": "",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "source": "Hacker News",
-      "score": 93,
-      "comments": 40
+      "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+      "source": "Lobste.rs",
+      "score": 18,
+      "comments": 2,
+      "tags": [
+        "apl",
+        "performance"
+      ]
     },
     {
-      "id": "arxiv:2612.41437v1",
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
-      "url": "https://arxiv.org/abs/2612.41437v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.41437v1"
+      "id": "rss:16d3b08fbf",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "summary": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\nComments URL: https://news.ycombinator.com/item?id=51063954\nPoints: 165\n# Comments: 77",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "source": "Tech RSS",
+      "score": 0
     },
     {
-      "id": "arxiv:2612.41432v1",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
-      "url": "https://arxiv.org/abs/2612.41432v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.41432v1"
+      "id": "rss:b1adae7fac",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said.\n\nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "source": "Tech RSS",
+      "score": 0
     }
   ],
   "ai_curated": true
