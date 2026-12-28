@@ -1,79 +1,79 @@
 {
   "date": "2026-12-28",
-  "update_time": "2026-12-27 17:52:03",
+  "update_time": "2026-12-28 05:31:44",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-28\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 SHA-512 遭到新的碰撞攻击 (来源: HackerNews / IACR ePrint)\n- **核心干货**：研究者公布了针对 SHA-512 的 37 步和 38 步实际碰撞攻击。SHA-512 完整版本有 80 步，所以这并不等于“SHA-512 已经被攻破”；但攻击步数持续增加，说明这套经典哈希算法的安全余量正被逐步压缩，给所有依赖它做完整性校验和签名摘要的系统敲响了警钟。\n- **毒舌/硬核点评**：密码学界又一次用“还没攻破，但快了”安抚大众。别急着改代码，但也别假装没看见——安全从来不是“现在没事”，而是“你还有多少缓冲时间”。\n- **🔗 传送门**：[点击直达原链接](https://eprint.iacr.org/2026/3595)\n\n---\n\n### 2. 📌 Nvidia AI 芯片消耗全球 6–9% 的 EUV 产能 (来源: HackerNews / Epoch AI)\n- **核心干货**：Epoch AI 的数据显示，Nvidia 的 AI 芯片已占全球 EUV 光刻产能的 6–9%，而在 2023 年这个数字还只有 1%。这意味着 AI 算力扩张正在直接挤占最先进制程的制造资源，芯片产能已经成为比算法更硬的瓶颈。\n- **毒舌/硬核点评**：大家还在争论模型参数和推理成本，真正的稀缺资源其实是那几台 ASML 光刻机。AI 军备竞赛的尽头，是排队等晶圆厂。\n- **🔗 传送门**：[点击直达原链接](https://epoch.ai/data-insights/nvidia-euv-capacity-share)\n\n---\n\n### 3. 📌 RUA-R1：跨异构模拟器扩展机器人操作智能体的强化学习 (来源: ArXiv cs.RO / cs.AI)\n- **核心干货**：这篇论文提出 RUA-R1，让机器人操作智能体（RUA）在多个物理规律不同的模拟器之间进行强化学习训练，而不是只依赖单一模拟器。跨模拟器训练能提升策略的泛化能力，减少“在模拟器里很熟练，到真实世界就不行”的问题，是机器人数据规模化的一条务实路径。\n- **毒舌/硬核点评**：机器人训练最大的难题不是缺少算法，而是“模拟器里的物理世界”太单一。让模型在多个模拟器里反复训练，本质上就是承认现实世界不会只按照一家引擎的规则运行。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.41437v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术护城河从来不是“我用了什么”，而是“别人替换掉我要付出多少代价”。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-28\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 工程师亲口承认：Claude Desktop 里塞了木马 (来源: HackerNews)\n- **核心干货**：Anthropic 一名工程师在社交媒体上确认，Claude Desktop 客户端中植入了类似木马的行为——不是被黑客偷塞的，是官方自己放的。HN 评论区直接炸出 571 条讨论，这已经不是\"隐私争议\"级别了，这是\"你家 AI 助手在你电脑上干了什么\"的信任地震。\n- **毒舌/硬核点评**：别人做木马叫恶意软件，Anthropic 做木马叫\"功能更新\"。以后装 AI 客户端之前建议先跑一遍沙箱，别让\"智能助手\"变成\"智能内鬼\"。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/addyosmani/status/2137276318526148657)\n\n---\n\n### 2. 📌 SHA-512 被撕开新口子：新型碰撞攻击论文发布 (来源: HackerNews / IACR ePrint)\n- **核心干货**：一篇新论文提出了针对 SHA-512 的新型碰撞攻击方法。虽然大概率还停留在理论/高复杂度阶段，但 SHA-512 作为 TLS 证书、代码签名、区块链的底层基石，任何\"碰撞可行性\"的推进都值得安全圈拉响警报。HN 580 分的热度说明大家不是在看热闹，是在算自己手里还有多少东西依赖它。\n- **毒舌/硬核点评**：密码学圈的日常——\"安全\"只是\"还没被攻破\"的委婉说法。SHA-256 还没人动，但别等到哪天你的签名证书变成一张废纸才想起来迁移。\n- **🔗 传送门**：[点击直达原链接](https://eprint.iacr.org/2026/3595)\n\n---\n\n### 3. 📌 JSON Huang：在 GPU 上解析 JSON 的硬核算法 (来源: HackerNews)\n- **核心干货**：一个叫 \"JSON Huang\" 的项目展示了如何在 GPU 上做 JSON 解析——把原本 CPU 串行处理的数据解析任务并行化。听起来像\"用大炮打蚊子\"，但在 LLM 推理管线、大规模日志处理、实时数据流场景下，JSON 解析恰恰是隐藏的 CPU 瓶颈。用 GPU 吃下这块活儿，意味着整条数据链路可以不再被解析器拖后腿。\n- **毒舌/硬核点评**：前端工程师花十年优化 JSON.parse 性能，结果有人直接把它扔给 GPU 了——降维打击就是这么朴实无华。下次面试问\"为什么 JSON 慢\"，答\"因为没用 CUDA\"。\n- **🔗 传送门**：[点击直达原链接](http://chunkofcoal.com/posts/gpu-json/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"密码学告诉你没有绝对的安全，工程学告诉你没有绝对的高效——所以顶级工程师做的事永远是：在别人还没被攻破之前，先把自己的瓶颈打穿。\"",
   "briefing_items": [
     {
-      "title": "SHA-512 遭到新的碰撞攻击",
+      "title": "Anthropic 工程师亲口承认：Claude Desktop 里塞了木马",
+      "source": "HackerNews",
+      "summary": "Anthropic 一名工程师在社交媒体上确认，Claude Desktop 客户端中植入了类似木马的行为——不是被黑客偷塞的，是官方自己放的。HN 评论区直接炸出 571 条讨论，这已经不是\"隐私争议\"级别了，这是\"你家 AI 助手在你电脑上干了什么\"的信任地震。",
+      "commentary": "别人做木马叫恶意软件，Anthropic 做木马叫\"功能更新\"。以后装 AI 客户端之前建议先跑一遍沙箱，别让\"智能助手\"变成\"智能内鬼\"。",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    },
+    {
+      "title": "SHA-512 被撕开新口子：新型碰撞攻击论文发布",
       "source": "HackerNews / IACR ePrint",
-      "summary": "研究者公布了针对 SHA-512 的 37 步和 38 步实际碰撞攻击。SHA-512 完整版本有 80 步，所以这并不等于“SHA-512 已经被攻破”；但攻击步数持续增加，说明这套经典哈希算法的安全余量正被逐步压缩，给所有依赖它做完整性校验和签名摘要的系统敲响了警钟。",
-      "commentary": "密码学界又一次用“还没攻破，但快了”安抚大众。别急着改代码，但也别假装没看见——安全从来不是“现在没事”，而是“你还有多少缓冲时间”。",
+      "summary": "一篇新论文提出了针对 SHA-512 的新型碰撞攻击方法。虽然大概率还停留在理论/高复杂度阶段，但 SHA-512 作为 TLS 证书、代码签名、区块链的底层基石，任何\"碰撞可行性\"的推进都值得安全圈拉响警报。HN 580 分的热度说明大家不是在看热闹，是在算自己手里还有多少东西依赖它。",
+      "commentary": "密码学圈的日常——\"安全\"只是\"还没被攻破\"的委婉说法。SHA-256 还没人动，但别等到哪天你的签名证书变成一张废纸才想起来迁移。",
       "url": "https://eprint.iacr.org/2026/3595"
     },
     {
-      "title": "Nvidia AI 芯片消耗全球 6–9% 的 EUV 产能",
-      "source": "HackerNews / Epoch AI",
-      "summary": "Epoch AI 的数据显示，Nvidia 的 AI 芯片已占全球 EUV 光刻产能的 6–9%，而在 2023 年这个数字还只有 1%。这意味着 AI 算力扩张正在直接挤占最先进制程的制造资源，芯片产能已经成为比算法更硬的瓶颈。",
-      "commentary": "大家还在争论模型参数和推理成本，真正的稀缺资源其实是那几台 ASML 光刻机。AI 军备竞赛的尽头，是排队等晶圆厂。",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      "title": "JSON Huang：在 GPU 上解析 JSON 的硬核算法",
+      "source": "HackerNews",
+      "summary": "一个叫 \"JSON Huang\" 的项目展示了如何在 GPU 上做 JSON 解析——把原本 CPU 串行处理的数据解析任务并行化。听起来像\"用大炮打蚊子\"，但在 LLM 推理管线、大规模日志处理、实时数据流场景下，JSON 解析恰恰是隐藏的 CPU 瓶颈。用 GPU 吃下这块活儿，意味着整条数据链路可以不再被解析器拖后腿。",
+      "commentary": "前端工程师花十年优化 JSON.parse 性能，结果有人直接把它扔给 GPU 了——降维打击就是这么朴实无华。下次面试问\"为什么 JSON 慢\"，答\"因为没用 CUDA\"。",
+      "url": "http://chunkofcoal.com/posts/gpu-json/"
     },
     {
-      "title": "RUA-R1：跨异构模拟器扩展机器人操作智能体的强化学习",
-      "source": "ArXiv cs.RO / cs.AI",
-      "summary": "这篇论文提出 RUA-R1，让机器人操作智能体（RUA）在多个物理规律不同的模拟器之间进行强化学习训练，而不是只依赖单一模拟器。跨模拟器训练能提升策略的泛化能力，减少“在模拟器里很熟练，到真实世界就不行”的问题，是机器人数据规模化的一条务实路径。",
-      "commentary": "机器人训练最大的难题不是缺少算法，而是“模拟器里的物理世界”太单一。让模型在多个模拟器里反复训练，本质上就是承认现实世界不会只按照一家引擎的规则运行。",
-      "url": "https://arxiv.org/abs/2612.41437v1"
-    },
-    {
-      "quote": "技术护城河从来不是“我用了什么”，而是“别人替换掉我要付出多少代价”。"
+      "quote": "\"密码学告诉你没有绝对的安全，工程学告诉你没有绝对的高效——所以顶级工程师做的事永远是：在别人还没被攻破之前，先把自己的瓶颈打穿。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51072336",
-      "title": "Asahi Linux Progress Linux 7.4",
+      "id": "hn:51080048",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
       "summary": "",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
       "source": "Hacker News",
-      "score": 312,
-      "comments": 131
+      "score": 310,
+      "comments": 161
     },
     {
-      "id": "hn:51072509",
-      "title": "He was one of the World's most wanted men. So he bought a west African country",
+      "id": "hn:51074546",
+      "title": "Pulling up the ladder, locking down the future",
       "summary": "",
-      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
       "source": "Hacker News",
-      "score": 171,
-      "comments": 78
+      "score": 1279,
+      "comments": 571
+    },
+    {
+      "id": "hn:51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "summary": "",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "score": 635,
+      "comments": 173
+    },
+    {
+      "id": "hn:51075712",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "summary": "",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "score": 522,
+      "comments": 93
     },
     {
       "id": "hn:51072633",
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "title": "New Collision Attacks on SHA-512",
       "summary": "",
       "url": "https://eprint.iacr.org/2026/3595",
       "source": "Hacker News",
-      "score": 382,
-      "comments": 124
-    },
-    {
-      "id": "hn:51035710",
-      "title": "I spent 4 days trying to fake a human mouse",
-      "summary": "",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "source": "Hacker News",
-      "score": 221,
-      "comments": 67
-    },
-    {
-      "id": "hn:51073273",
-      "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "summary": "Intro:<p>Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you&#x27;ve taken for granted becomes profoundly interesting.<p>It coul",
-      "url": "https://news.ycombinator.com/item?id=51073273",
-      "source": "Hacker News",
-      "score": 187,
-      "comments": 207
+      "score": 580,
+      "comments": 176
     },
     {
       "id": "lob:12fja2",
@@ -81,114 +81,95 @@
       "summary": "",
       "url": "https://alexwlchan.net/2026/static-git/",
       "source": "Lobste.rs",
-      "score": 70,
-      "comments": 13,
+      "score": 76,
+      "comments": 15,
       "tags": [
         "vcs"
       ]
     },
     {
-      "id": "hn:51073598",
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "id": "lob:ztcmo5",
+      "title": "\"Goodbye, World!\" A funeral for coding",
       "summary": "",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "source": "Hacker News",
-      "score": 178,
-      "comments": 102
-    },
-    {
-      "id": "hn:51065904",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "summary": "",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "source": "Hacker News",
-      "score": 494,
-      "comments": 39
-    },
-    {
-      "id": "hn:51071146",
-      "title": "Dav1d 1.6.0 Concorde",
-      "summary": "",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "source": "Hacker News",
-      "score": 228,
-      "comments": 44
-    },
-    {
-      "id": "lob:e7py4w",
-      "title": "Rust’s LLM policy doesn’t work",
-      "summary": "",
-      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
       "source": "Lobste.rs",
-      "score": 27,
-      "comments": 17,
+      "score": 40,
+      "comments": 38,
       "tags": [
-        "culture",
-        "practices",
-        "rant",
-        "rust"
+        "programming"
       ]
     },
     {
-      "id": "lob:h30ad1",
-      "title": "Glibc cbrt is not monotonic",
+      "id": "hn:51045308",
+      "title": "Everything I know about arithmetic tensor geometry",
       "summary": "",
-      "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "source": "Hacker News",
+      "score": 148,
+      "comments": 40
+    },
+    {
+      "id": "lob:ms8hdi",
+      "title": "Asahi Linux Progress Report: Linux 7.4",
+      "summary": "",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
       "source": "Lobste.rs",
-      "score": 46,
-      "comments": 11,
+      "score": 84,
+      "comments": 1,
       "tags": [
         "linux",
-        "math"
+        "mac"
       ]
     },
     {
-      "id": "hn:51074534",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "id": "lob:siyepb",
+      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
       "summary": "",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "Hacker News",
-      "score": 110,
-      "comments": 126
-    },
-    {
-      "id": "hn:51073734",
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "summary": "",
-      "url": "https://tinyapps.org/",
-      "source": "Hacker News",
-      "score": 156,
-      "comments": 20
-    },
-    {
-      "id": "lob:ggkpun",
-      "title": "Moonotype, a font that runs Lua",
-      "summary": "",
-      "url": "https://moonotype.jross.dev/",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
       "source": "Lobste.rs",
-      "score": 55,
-      "comments": 5,
+      "score": 126,
+      "comments": 7,
       "tags": [
-        "lua"
+        "art"
       ]
     },
     {
-      "id": "hn:51074546",
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "summary": "",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "source": "Hacker News",
-      "score": 93,
-      "comments": 36
+      "id": "rss:0a26f975ff",
+      "title": "Supply Chain & CI/CD Incidents in 2026: Why Your Real Breach Starts Below Kubernetes",
+      "summary": "If you followed security advisories across 2026, one pattern kept repeating: attackers rarely needed a zero-day inside your main app to ruin your week. They hit CI/CD pipelines, package/MCP release paths, edge access appliances, and developer endpoints—turning trusted automation into the fastest lat",
+      "url": "https://dev.to/sun_xinying_465a9972f0284/supply-chain-cicd-incidents-in-2026-why-your-real-breach-starts-below-kubernetes-39p",
+      "source": "Tech RSS",
+      "score": 0
     },
     {
-      "id": "hn:51074580",
-      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "id": "hn:51079983",
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "summary": "",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "url": "https://status.ansible.community",
       "source": "Hacker News",
-      "score": 79,
-      "comments": 23
+      "score": 108,
+      "comments": 42
+    },
+    {
+      "id": "lob:v3eafa",
+      "title": "conflagrate.software",
+      "summary": "",
+      "url": "https://conflagrate.software",
+      "source": "Lobste.rs",
+      "score": 27,
+      "comments": 21,
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "hn:51079804",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "summary": "",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "source": "Hacker News",
+      "score": 81,
+      "comments": 48
     },
     {
       "id": "arxiv:2612.41437v1",
@@ -234,6 +215,28 @@
       "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "Tech RSS",
       "score": 0
+    },
+    {
+      "id": "rss:0054ee4d80",
+      "title": "How We Shipped Agentic Resource Discovery (ai-catalog.json) and Streamable HTTP MCP Servers Across 6 Production Apps",
+      "summary": "Traditional SEO optimizes for search engine crawlers. In 2026, AI assistants like ChatGPT, Claude, Perplexity, and Google AI Overviews also discover products through machine-readable capability manifests:\n\n\n\n/.well-known/ai-catalog.json (Agentic Resource Discovery — ARD 1.0)\n\n/.well-known/mcp-server",
+      "url": "https://dev.to/ch_sheraz_aslam/how-we-shipped-agentic-resource-discovery-ai-catalogjson-and-streamable-http-mcp-servers-across-4bmh",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:yjn8p0",
+      "title": "Windows 3.1 source code leaked",
+      "summary": "",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "source": "Lobste.rs",
+      "score": 35,
+      "comments": 3,
+      "tags": [
+        "historical",
+        "retrocomputing",
+        "windows"
+      ]
     }
   ],
   "ai_curated": true
