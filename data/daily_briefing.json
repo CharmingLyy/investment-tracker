@@ -1,175 +1,199 @@
 {
-  "date": "2026-12-28",
-  "update_time": "2026-12-28 05:31:44",
+  "date": "2026-12-29",
+  "update_time": "2026-12-28 22:05:28",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-28\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Anthropic 工程师亲口承认：Claude Desktop 里塞了木马 (来源: HackerNews)\n- **核心干货**：Anthropic 一名工程师在社交媒体上确认，Claude Desktop 客户端中植入了类似木马的行为——不是被黑客偷塞的，是官方自己放的。HN 评论区直接炸出 571 条讨论，这已经不是\"隐私争议\"级别了，这是\"你家 AI 助手在你电脑上干了什么\"的信任地震。\n- **毒舌/硬核点评**：别人做木马叫恶意软件，Anthropic 做木马叫\"功能更新\"。以后装 AI 客户端之前建议先跑一遍沙箱，别让\"智能助手\"变成\"智能内鬼\"。\n- **🔗 传送门**：[点击直达原链接](https://twitter.com/addyosmani/status/2137276318526148657)\n\n---\n\n### 2. 📌 SHA-512 被撕开新口子：新型碰撞攻击论文发布 (来源: HackerNews / IACR ePrint)\n- **核心干货**：一篇新论文提出了针对 SHA-512 的新型碰撞攻击方法。虽然大概率还停留在理论/高复杂度阶段，但 SHA-512 作为 TLS 证书、代码签名、区块链的底层基石，任何\"碰撞可行性\"的推进都值得安全圈拉响警报。HN 580 分的热度说明大家不是在看热闹，是在算自己手里还有多少东西依赖它。\n- **毒舌/硬核点评**：密码学圈的日常——\"安全\"只是\"还没被攻破\"的委婉说法。SHA-256 还没人动，但别等到哪天你的签名证书变成一张废纸才想起来迁移。\n- **🔗 传送门**：[点击直达原链接](https://eprint.iacr.org/2026/3595)\n\n---\n\n### 3. 📌 JSON Huang：在 GPU 上解析 JSON 的硬核算法 (来源: HackerNews)\n- **核心干货**：一个叫 \"JSON Huang\" 的项目展示了如何在 GPU 上做 JSON 解析——把原本 CPU 串行处理的数据解析任务并行化。听起来像\"用大炮打蚊子\"，但在 LLM 推理管线、大规模日志处理、实时数据流场景下，JSON 解析恰恰是隐藏的 CPU 瓶颈。用 GPU 吃下这块活儿，意味着整条数据链路可以不再被解析器拖后腿。\n- **毒舌/硬核点评**：前端工程师花十年优化 JSON.parse 性能，结果有人直接把它扔给 GPU 了——降维打击就是这么朴实无华。下次面试问\"为什么 JSON 慢\"，答\"因为没用 CUDA\"。\n- **🔗 传送门**：[点击直达原链接](http://chunkofcoal.com/posts/gpu-json/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"密码学告诉你没有绝对的安全，工程学告诉你没有绝对的高效——所以顶级工程师做的事永远是：在别人还没被攻破之前，先把自己的瓶颈打穿。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-29\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Ansible 官方 Galaxy 仓库遭遇重大供应链攻击 (来源: Hacker News)\n- **核心干货**：Ansible 官方角色/集合仓库 Galaxy 被攻破，攻击者可能向大量自动化运维配置中植入恶意内容。Ansible 在现代基础设施里是\"最后一公里\"——它碰的是生产服务器，不是你的玩具博客，供应链信任链一旦断裂，波及的是一整排机房。\n- **毒舌/硬核点评**：运维自动化省下的那点人工，今天一次性连本带利还回去了。建议所有 CI/CD 流水线立刻停用未锁定版本的 Galaxy 依赖，别拿生产环境赌人家的密码强度。\n- **🔗 传送门**：[点击直达原链接](https://lava.security/blog/ansible-galaxy-compromise)\n\n---\n\n### 2. 📌 Linux man-pages 因缺乏经费停止维护 (来源: Hacker News)\n- **核心干货**：Linux 最基础、最没人愿意掏钱维护的文档项目 man-pages 正式宣布因资金枯竭停止维护。几十年来，无数工程师靠 `man` 命令搞懂一个系统调用、一个参数、一个坑，如今这份\"人类可读的底层契约\"要断更了。\n- **毒舌/硬核点评**：开源世界的荒诞剧本——价值百亿的内核有人养，帮你读懂它的说明书却要靠爱心发电。以后查 man page 记得看最后更新日期，它可能比你入职还早。\n- **🔗 传送门**：[点击直达原链接](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)\n\n---\n\n### 3. 📌 OpenSSH 10.7 发布 (来源: Hacker News)\n- **核心干货**：安全世界的基石 OpenSSH 迎来 10.7 版本，延续其在加密、认证与协议硬化上的迭代节奏。对任何有 SSH 暴露面的团队来说，这类版本更新不是\"有空再说\"，而是\"今晚就排\"。\n- **毒舌/硬核点评**：别的软件发版是发福利，OpenSSH 发版是补作业。你服务器上那个三年没动过的 sshd，才是真正的定时炸弹。\n- **🔗 传送门**：[点击直达原链接](https://www.openssh.org/releasenotes.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"基础设施的真相：没人给文档写代码，没人给代码写文档，但所有人都在给事故写复盘。\"",
   "briefing_items": [
     {
-      "title": "Anthropic 工程师亲口承认：Claude Desktop 里塞了木马",
-      "source": "HackerNews",
-      "summary": "Anthropic 一名工程师在社交媒体上确认，Claude Desktop 客户端中植入了类似木马的行为——不是被黑客偷塞的，是官方自己放的。HN 评论区直接炸出 571 条讨论，这已经不是\"隐私争议\"级别了，这是\"你家 AI 助手在你电脑上干了什么\"的信任地震。",
-      "commentary": "别人做木马叫恶意软件，Anthropic 做木马叫\"功能更新\"。以后装 AI 客户端之前建议先跑一遍沙箱，别让\"智能助手\"变成\"智能内鬼\"。",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+      "title": "Ansible 官方 Galaxy 仓库遭遇重大供应链攻击",
+      "source": "Hacker News",
+      "summary": "Ansible 官方角色/集合仓库 Galaxy 被攻破，攻击者可能向大量自动化运维配置中植入恶意内容。Ansible 在现代基础设施里是\"最后一公里\"——它碰的是生产服务器，不是你的玩具博客，供应链信任链一旦断裂，波及的是一整排机房。",
+      "commentary": "运维自动化省下的那点人工，今天一次性连本带利还回去了。建议所有 CI/CD 流水线立刻停用未锁定版本的 Galaxy 依赖，别拿生产环境赌人家的密码强度。",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
-      "title": "SHA-512 被撕开新口子：新型碰撞攻击论文发布",
-      "source": "HackerNews / IACR ePrint",
-      "summary": "一篇新论文提出了针对 SHA-512 的新型碰撞攻击方法。虽然大概率还停留在理论/高复杂度阶段，但 SHA-512 作为 TLS 证书、代码签名、区块链的底层基石，任何\"碰撞可行性\"的推进都值得安全圈拉响警报。HN 580 分的热度说明大家不是在看热闹，是在算自己手里还有多少东西依赖它。",
-      "commentary": "密码学圈的日常——\"安全\"只是\"还没被攻破\"的委婉说法。SHA-256 还没人动，但别等到哪天你的签名证书变成一张废纸才想起来迁移。",
-      "url": "https://eprint.iacr.org/2026/3595"
+      "title": "Linux man-pages 因缺乏经费停止维护",
+      "source": "Hacker News",
+      "summary": "Linux 最基础、最没人愿意掏钱维护的文档项目 man-pages 正式宣布因资金枯竭停止维护。几十年来，无数工程师靠 `man` 命令搞懂一个系统调用、一个参数、一个坑，如今这份\"人类可读的底层契约\"要断更了。",
+      "commentary": "开源世界的荒诞剧本——价值百亿的内核有人养，帮你读懂它的说明书却要靠爱心发电。以后查 man page 记得看最后更新日期，它可能比你入职还早。",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
     },
     {
-      "title": "JSON Huang：在 GPU 上解析 JSON 的硬核算法",
-      "source": "HackerNews",
-      "summary": "一个叫 \"JSON Huang\" 的项目展示了如何在 GPU 上做 JSON 解析——把原本 CPU 串行处理的数据解析任务并行化。听起来像\"用大炮打蚊子\"，但在 LLM 推理管线、大规模日志处理、实时数据流场景下，JSON 解析恰恰是隐藏的 CPU 瓶颈。用 GPU 吃下这块活儿，意味着整条数据链路可以不再被解析器拖后腿。",
-      "commentary": "前端工程师花十年优化 JSON.parse 性能，结果有人直接把它扔给 GPU 了——降维打击就是这么朴实无华。下次面试问\"为什么 JSON 慢\"，答\"因为没用 CUDA\"。",
-      "url": "http://chunkofcoal.com/posts/gpu-json/"
+      "title": "OpenSSH 10.7 发布",
+      "source": "Hacker News",
+      "summary": "安全世界的基石 OpenSSH 迎来 10.7 版本，延续其在加密、认证与协议硬化上的迭代节奏。对任何有 SSH 暴露面的团队来说，这类版本更新不是\"有空再说\"，而是\"今晚就排\"。",
+      "commentary": "别的软件发版是发福利，OpenSSH 发版是补作业。你服务器上那个三年没动过的 sshd，才是真正的定时炸弹。",
+      "url": "https://www.openssh.org/releasenotes.html"
     },
     {
-      "quote": "\"密码学告诉你没有绝对的安全，工程学告诉你没有绝对的高效——所以顶级工程师做的事永远是：在别人还没被攻破之前，先把自己的瓶颈打穿。\""
+      "quote": "\"基础设施的真相：没人给文档写代码，没人给代码写文档，但所有人都在给事故写复盘。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51080048",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "id": "hn:51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
       "summary": "",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "source": "Hacker News",
-      "score": 310,
-      "comments": 161
+      "score": 313,
+      "comments": 144
     },
     {
-      "id": "hn:51074546",
-      "title": "Pulling up the ladder, locking down the future",
+      "id": "hn:51090466",
+      "title": "Major breach of Ansible's official registry",
       "summary": "",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
-      "score": 1279,
-      "comments": 571
+      "score": 340,
+      "comments": 79
     },
     {
-      "id": "hn:51080837",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "id": "hn:51093851",
+      "title": "Check if Claude's trojan ran on your device",
       "summary": "",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "source": "Hacker News",
-      "score": 635,
-      "comments": 173
+      "score": 255,
+      "comments": 77
     },
     {
-      "id": "hn:51075712",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "id": "hn:51036649",
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
       "summary": "",
-      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
       "source": "Hacker News",
-      "score": 522,
-      "comments": 93
+      "score": 200,
+      "comments": 79
     },
     {
-      "id": "hn:51072633",
-      "title": "New Collision Attacks on SHA-512",
-      "summary": "",
-      "url": "https://eprint.iacr.org/2026/3595",
+      "id": "hn:51086990",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "summary": "<a href=\"https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th...</a>",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
       "source": "Hacker News",
-      "score": 580,
-      "comments": 176
+      "score": 251,
+      "comments": 51
     },
     {
-      "id": "lob:12fja2",
-      "title": "Publishing Git repos with a static site generator",
+      "id": "lob:fuaovk",
+      "title": "30 years on Linux, and where I'm going from there",
       "summary": "",
-      "url": "https://alexwlchan.net/2026/static-git/",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
       "source": "Lobste.rs",
-      "score": 76,
-      "comments": 15,
+      "score": 51,
+      "comments": 19,
       "tags": [
+        "linux",
+        "netbsd"
+      ]
+    },
+    {
+      "id": "hn:51093837",
+      "title": "Time to DeClaude",
+      "summary": "",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "score": 428,
+      "comments": 74
+    },
+    {
+      "id": "hn:51090336",
+      "title": "Claymation with Three.js",
+      "summary": "",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "score": 480,
+      "comments": 85
+    },
+    {
+      "id": "hn:51087429",
+      "title": "OpenSSH 10.7",
+      "summary": "",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News",
+      "score": 462,
+      "comments": 120
+    },
+    {
+      "id": "hn:51089265",
+      "title": "QBasically",
+      "summary": "",
+      "url": "https://www.qbasically.com/",
+      "source": "Hacker News",
+      "score": 182,
+      "comments": 78
+    },
+    {
+      "id": "hn:51092981",
+      "title": "What will enter the public domain in 2027?",
+      "summary": "",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "score": 160,
+      "comments": 42
+    },
+    {
+      "id": "lob:tkka8h",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "summary": "",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "source": "Lobste.rs",
+      "score": 68,
+      "comments": 10,
+      "tags": [
+        "cryptography",
+        "security"
+      ]
+    },
+    {
+      "id": "lob:yjn8p0",
+      "title": "Windows 3.1 source code leaked",
+      "summary": "",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "source": "Lobste.rs",
+      "score": 55,
+      "comments": 10,
+      "tags": [
+        "historical",
+        "retrocomputing",
+        "windows"
+      ]
+    },
+    {
+      "id": "hn:51093131",
+      "title": "The Mind of a DeepSeek Engineer",
+      "summary": "",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "score": 101,
+      "comments": 30
+    },
+    {
+      "id": "lob:v5nvh5",
+      "title": "Game of Trees moves into OpenBSD base, port removed",
+      "summary": "",
+      "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
+      "source": "Lobste.rs",
+      "score": 38,
+      "comments": 7,
+      "tags": [
+        "openbsd",
         "vcs"
       ]
     },
     {
-      "id": "lob:ztcmo5",
-      "title": "\"Goodbye, World!\" A funeral for coding",
+      "id": "lob:jrqr4r",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
       "summary": "",
-      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "url": "https://chunkofcoal.com/posts/gpu-json/",
       "source": "Lobste.rs",
-      "score": 40,
-      "comments": 38,
+      "score": 35,
+      "comments": 5,
       "tags": [
-        "programming"
+        "graphics",
+        "rust"
       ]
-    },
-    {
-      "id": "hn:51045308",
-      "title": "Everything I know about arithmetic tensor geometry",
-      "summary": "",
-      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "source": "Hacker News",
-      "score": 148,
-      "comments": 40
-    },
-    {
-      "id": "lob:ms8hdi",
-      "title": "Asahi Linux Progress Report: Linux 7.4",
-      "summary": "",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "source": "Lobste.rs",
-      "score": 84,
-      "comments": 1,
-      "tags": [
-        "linux",
-        "mac"
-      ]
-    },
-    {
-      "id": "lob:siyepb",
-      "title": "Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns",
-      "summary": "",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "source": "Lobste.rs",
-      "score": 126,
-      "comments": 7,
-      "tags": [
-        "art"
-      ]
-    },
-    {
-      "id": "rss:0a26f975ff",
-      "title": "Supply Chain & CI/CD Incidents in 2026: Why Your Real Breach Starts Below Kubernetes",
-      "summary": "If you followed security advisories across 2026, one pattern kept repeating: attackers rarely needed a zero-day inside your main app to ruin your week. They hit CI/CD pipelines, package/MCP release paths, edge access appliances, and developer endpoints—turning trusted automation into the fastest lat",
-      "url": "https://dev.to/sun_xinying_465a9972f0284/supply-chain-cicd-incidents-in-2026-why-your-real-breach-starts-below-kubernetes-39p",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "hn:51079983",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "summary": "",
-      "url": "https://status.ansible.community",
-      "source": "Hacker News",
-      "score": 108,
-      "comments": 42
-    },
-    {
-      "id": "lob:v3eafa",
-      "title": "conflagrate.software",
-      "summary": "",
-      "url": "https://conflagrate.software",
-      "source": "Lobste.rs",
-      "score": 27,
-      "comments": 21,
-      "tags": [
-        "culture"
-      ]
-    },
-    {
-      "id": "hn:51079804",
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "summary": "",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "source": "Hacker News",
-      "score": 81,
-      "comments": 48
     },
     {
       "id": "arxiv:2612.41437v1",
@@ -209,34 +233,13 @@
       "arxiv_id": "2612.41406v1"
     },
     {
-      "id": "rss:6a3bb14309",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page.\n\nThe attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security adviso",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "rss:0054ee4d80",
-      "title": "How We Shipped Agentic Resource Discovery (ai-catalog.json) and Streamable HTTP MCP Servers Across 6 Production Apps",
-      "summary": "Traditional SEO optimizes for search engine crawlers. In 2026, AI assistants like ChatGPT, Claude, Perplexity, and Google AI Overviews also discover products through machine-readable capability manifests:\n\n\n\n/.well-known/ai-catalog.json (Agentic Resource Discovery — ARD 1.0)\n\n/.well-known/mcp-server",
-      "url": "https://dev.to/ch_sheraz_aslam/how-we-shipped-agentic-resource-discovery-ai-catalogjson-and-streamable-http-mcp-servers-across-4bmh",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:yjn8p0",
-      "title": "Windows 3.1 source code leaked",
+      "id": "hn:51092939",
+      "title": "Mosquito biting preferences at a large music festival",
       "summary": "",
-      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-      "source": "Lobste.rs",
-      "score": 35,
-      "comments": 3,
-      "tags": [
-        "historical",
-        "retrocomputing",
-        "windows"
-      ]
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "source": "Hacker News",
+      "score": 51,
+      "comments": 30
     }
   ],
   "ai_curated": true
