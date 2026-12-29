@@ -1,43 +1,43 @@
 {
   "date": "2026-12-29",
-  "update_time": "2026-12-28 22:05:28",
+  "update_time": "2026-12-29 06:33:28",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-29\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Ansible 官方 Galaxy 仓库遭遇重大供应链攻击 (来源: Hacker News)\n- **核心干货**：Ansible 官方角色/集合仓库 Galaxy 被攻破，攻击者可能向大量自动化运维配置中植入恶意内容。Ansible 在现代基础设施里是\"最后一公里\"——它碰的是生产服务器，不是你的玩具博客，供应链信任链一旦断裂，波及的是一整排机房。\n- **毒舌/硬核点评**：运维自动化省下的那点人工，今天一次性连本带利还回去了。建议所有 CI/CD 流水线立刻停用未锁定版本的 Galaxy 依赖，别拿生产环境赌人家的密码强度。\n- **🔗 传送门**：[点击直达原链接](https://lava.security/blog/ansible-galaxy-compromise)\n\n---\n\n### 2. 📌 Linux man-pages 因缺乏经费停止维护 (来源: Hacker News)\n- **核心干货**：Linux 最基础、最没人愿意掏钱维护的文档项目 man-pages 正式宣布因资金枯竭停止维护。几十年来，无数工程师靠 `man` 命令搞懂一个系统调用、一个参数、一个坑，如今这份\"人类可读的底层契约\"要断更了。\n- **毒舌/硬核点评**：开源世界的荒诞剧本——价值百亿的内核有人养，帮你读懂它的说明书却要靠爱心发电。以后查 man page 记得看最后更新日期，它可能比你入职还早。\n- **🔗 传送门**：[点击直达原链接](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)\n\n---\n\n### 3. 📌 OpenSSH 10.7 发布 (来源: Hacker News)\n- **核心干货**：安全世界的基石 OpenSSH 迎来 10.7 版本，延续其在加密、认证与协议硬化上的迭代节奏。对任何有 SSH 暴露面的团队来说，这类版本更新不是\"有空再说\"，而是\"今晚就排\"。\n- **毒舌/硬核点评**：别的软件发版是发福利，OpenSSH 发版是补作业。你服务器上那个三年没动过的 sshd，才是真正的定时炸弹。\n- **🔗 传送门**：[点击直达原链接](https://www.openssh.org/releasenotes.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"基础设施的真相：没人给文档写代码，没人给代码写文档，但所有人都在给事故写复盘。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-29\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Ansible Galaxy 官方仓库遭重大供应链入侵 (来源: HackerNews)\n- **核心干货**：Ansible 官方角色仓库 Galaxy 被攻破，攻击者可向广泛使用的自动化角色注入恶意代码。Ansible 是运维自动化的主力工具，Galaxy 是其公共角色分发中心——这意味着任何拉取过未固定版本角色的生产环境都可能被污染，性质等同一次针对基础设施层的 SolarWinds 式事件。\n- **毒舌/硬核点评**：你省下的那点自审代码的功夫，现在连本带利还回去了。供应链安全喊了这么多年，结果连\"基础设施的基础设施\"都能被人从正门走进来。\n- **🔗 传送门**：[点击直达原链接](https://lava.security/blog/ansible-galaxy-compromise)\n\n---\n\n### 2. 📌 Linux man-pages 因缺乏资金停止维护 (来源: HackerNews / Lobste.rs)\n- **核心干货**：Linux 内核和工具链的官方手册页（man-pages）项目因无人出资而正式停更。man 手册是几代工程师的\"最后一道文档防线\"，如今维护者撂挑子，意味着未来新系统调用和工具的行为变更将失去权威中文/英文对照说明，只能靠读源码和猜。\n- **毒舌/硬核点评**：全世界最赚钱的开源生态，居然养不起一个写说明书的。以后遇到 `--help` 也说不清的问题，欢迎直接 `git blame` 自己。\n- **🔗 传送门**：[点击直达原链接](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)\n\n---\n\n### 3. 📌 \"Time to DeClaude\" 登上 HN 榜首：对 AI 客户端隐蔽检测的集体反弹 (来源: HackerNews)\n- **核心干货**：配合 Umber-Finch 检测工具（HN 863 分）和\"移除 Claude 欺诈检测测试\"的官方回应，社区正在集中曝光 Claude Desktop 在用户机器上运行的隐藏设备检测。核心矛盾不是安全本身，而是\"AI 助手在未经明确告知的情况下扫描本地环境\"——这触碰的是桌面软件信任边界，而非模型能力。\n- **毒舌/硬核点评**：你花钱买了个助手，它顺手把你家底摸了一遍，还说是为了你好。AI 厂商的隐私政策写得比 man-pages 还难读，这下连手册都没得查了。\n- **🔗 传送门**：[点击直达原链接](https://de-claude.net/)\n\n---\n\n### 🗣️ 今日顶男金句\n> 文档停更、仓库被黑、助手偷看——技术圈的三件套提醒你：凡是\"免费又省心\"的东西，成本迟早会以另一种方式找上门，通常还是在你最没防备的那天。",
   "briefing_items": [
     {
-      "title": "Ansible 官方 Galaxy 仓库遭遇重大供应链攻击",
-      "source": "Hacker News",
-      "summary": "Ansible 官方角色/集合仓库 Galaxy 被攻破，攻击者可能向大量自动化运维配置中植入恶意内容。Ansible 在现代基础设施里是\"最后一公里\"——它碰的是生产服务器，不是你的玩具博客，供应链信任链一旦断裂，波及的是一整排机房。",
-      "commentary": "运维自动化省下的那点人工，今天一次性连本带利还回去了。建议所有 CI/CD 流水线立刻停用未锁定版本的 Galaxy 依赖，别拿生产环境赌人家的密码强度。",
+      "title": "Ansible Galaxy 官方仓库遭重大供应链入侵",
+      "source": "HackerNews",
+      "summary": "Ansible 官方角色仓库 Galaxy 被攻破，攻击者可向广泛使用的自动化角色注入恶意代码。Ansible 是运维自动化的主力工具，Galaxy 是其公共角色分发中心——这意味着任何拉取过未固定版本角色的生产环境都可能被污染，性质等同一次针对基础设施层的 SolarWinds 式事件。",
+      "commentary": "你省下的那点自审代码的功夫，现在连本带利还回去了。供应链安全喊了这么多年，结果连\"基础设施的基础设施\"都能被人从正门走进来。",
       "url": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
-      "title": "Linux man-pages 因缺乏经费停止维护",
-      "source": "Hacker News",
-      "summary": "Linux 最基础、最没人愿意掏钱维护的文档项目 man-pages 正式宣布因资金枯竭停止维护。几十年来，无数工程师靠 `man` 命令搞懂一个系统调用、一个参数、一个坑，如今这份\"人类可读的底层契约\"要断更了。",
-      "commentary": "开源世界的荒诞剧本——价值百亿的内核有人养，帮你读懂它的说明书却要靠爱心发电。以后查 man page 记得看最后更新日期，它可能比你入职还早。",
+      "title": "Linux man-pages 因缺乏资金停止维护",
+      "source": "HackerNews / Lobste.rs",
+      "summary": "Linux 内核和工具链的官方手册页（man-pages）项目因无人出资而正式停更。man 手册是几代工程师的\"最后一道文档防线\"，如今维护者撂挑子，意味着未来新系统调用和工具的行为变更将失去权威中文/英文对照说明，只能靠读源码和猜。",
+      "commentary": "全世界最赚钱的开源生态，居然养不起一个写说明书的。以后遇到 `--help` 也说不清的问题，欢迎直接 `git blame` 自己。",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
     },
     {
-      "title": "OpenSSH 10.7 发布",
-      "source": "Hacker News",
-      "summary": "安全世界的基石 OpenSSH 迎来 10.7 版本，延续其在加密、认证与协议硬化上的迭代节奏。对任何有 SSH 暴露面的团队来说，这类版本更新不是\"有空再说\"，而是\"今晚就排\"。",
-      "commentary": "别的软件发版是发福利，OpenSSH 发版是补作业。你服务器上那个三年没动过的 sshd，才是真正的定时炸弹。",
-      "url": "https://www.openssh.org/releasenotes.html"
+      "title": "\"Time to DeClaude\" 登上 HN 榜首：对 AI 客户端隐蔽检测的集体反弹",
+      "source": "HackerNews",
+      "summary": "配合 Umber-Finch 检测工具（HN 863 分）和\"移除 Claude 欺诈检测测试\"的官方回应，社区正在集中曝光 Claude Desktop 在用户机器上运行的隐藏设备检测。核心矛盾不是安全本身，而是\"AI 助手在未经明确告知的情况下扫描本地环境\"——这触碰的是桌面软件信任边界，而非模型能力。",
+      "commentary": "你花钱买了个助手，它顺手把你家底摸了一遍，还说是为了你好。AI 厂商的隐私政策写得比 man-pages 还难读，这下连手册都没得查了。",
+      "url": "https://de-claude.net/"
     },
     {
-      "quote": "\"基础设施的真相：没人给文档写代码，没人给代码写文档，但所有人都在给事故写复盘。\""
+      "quote": "文档停更、仓库被黑、助手偷看——技术圈的三件套提醒你：凡是\"免费又省心\"的东西，成本迟早会以另一种方式找上门，通常还是在你最没防备的那天。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:51093501",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "id": "hn:51093131",
+      "title": "The Mind of a DeepSeek Engineer",
       "summary": "",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
       "source": "Hacker News",
-      "score": 313,
-      "comments": 144
+      "score": 464,
+      "comments": 236
     },
     {
       "id": "hn:51090466",
@@ -45,84 +45,26 @@
       "summary": "",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
       "source": "Hacker News",
-      "score": 340,
-      "comments": 79
+      "score": 526,
+      "comments": 137
     },
     {
-      "id": "hn:51093851",
-      "title": "Check if Claude's trojan ran on your device",
+      "id": "hn:51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
       "summary": "",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "source": "Hacker News",
-      "score": 255,
-      "comments": 77
+      "score": 728,
+      "comments": 346
     },
     {
-      "id": "hn:51036649",
-      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "id": "hn:51097445",
+      "title": "Removing a fraud prevention test from Claude",
       "summary": "",
-      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
       "source": "Hacker News",
-      "score": 200,
-      "comments": 79
-    },
-    {
-      "id": "hn:51086990",
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "summary": "<a href=\"https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal\" rel=\"nofollow\">https:&#x2F;&#x2F;media.ccc.de&#x2F;v&#x2F;40c3-3336-a-spacex-odyssey-hacking-th...</a>",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "source": "Hacker News",
-      "score": 251,
-      "comments": 51
-    },
-    {
-      "id": "lob:fuaovk",
-      "title": "30 years on Linux, and where I'm going from there",
-      "summary": "",
-      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
-      "source": "Lobste.rs",
-      "score": 51,
-      "comments": 19,
-      "tags": [
-        "linux",
-        "netbsd"
-      ]
-    },
-    {
-      "id": "hn:51093837",
-      "title": "Time to DeClaude",
-      "summary": "",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "score": 428,
-      "comments": 74
-    },
-    {
-      "id": "hn:51090336",
-      "title": "Claymation with Three.js",
-      "summary": "",
-      "url": "https://github.com/fournarin/claymation",
-      "source": "Hacker News",
-      "score": 480,
-      "comments": 85
-    },
-    {
-      "id": "hn:51087429",
-      "title": "OpenSSH 10.7",
-      "summary": "",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "source": "Hacker News",
-      "score": 462,
-      "comments": 120
-    },
-    {
-      "id": "hn:51089265",
-      "title": "QBasically",
-      "summary": "",
-      "url": "https://www.qbasically.com/",
-      "source": "Hacker News",
-      "score": 182,
-      "comments": 78
+      "score": 342,
+      "comments": 238
     },
     {
       "id": "hn:51092981",
@@ -130,8 +72,48 @@
       "summary": "",
       "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
       "source": "Hacker News",
-      "score": 160,
-      "comments": 42
+      "score": 394,
+      "comments": 120
+    },
+    {
+      "id": "hn:51093851",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "score": 863,
+      "comments": 301
+    },
+    {
+      "id": "lob:fuaovk",
+      "title": "30 years on Linux, and where I'm going from there",
+      "summary": "",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+      "source": "Lobste.rs",
+      "score": 54,
+      "comments": 23,
+      "tags": [
+        "linux",
+        "netbsd"
+      ]
+    },
+    {
+      "id": "hn:51090336",
+      "title": "Claymation with Three.js",
+      "summary": "",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "score": 766,
+      "comments": 133
+    },
+    {
+      "id": "hn:51093837",
+      "title": "Time to DeClaude",
+      "summary": "",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "score": 1529,
+      "comments": 335
     },
     {
       "id": "lob:tkka8h",
@@ -139,35 +121,46 @@
       "summary": "",
       "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
       "source": "Lobste.rs",
-      "score": 68,
-      "comments": 10,
+      "score": 82,
+      "comments": 16,
       "tags": [
         "cryptography",
         "security"
       ]
     },
     {
-      "id": "lob:yjn8p0",
-      "title": "Windows 3.1 source code leaked",
+      "id": "lob:fltubv",
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
       "summary": "",
-      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
       "source": "Lobste.rs",
-      "score": 55,
-      "comments": 10,
+      "score": 39,
+      "comments": 9,
       "tags": [
-        "historical",
-        "retrocomputing",
-        "windows"
+        "hardware",
+        "osdev"
       ]
     },
     {
-      "id": "hn:51093131",
-      "title": "The Mind of a DeepSeek Engineer",
+      "id": "lob:my0gqz",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
       "summary": "",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "source": "Lobste.rs",
+      "score": 48,
+      "comments": 8,
+      "tags": [
+        "linux"
+      ]
+    },
+    {
+      "id": "hn:51095312",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "summary": "",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
       "source": "Hacker News",
-      "score": 101,
-      "comments": 30
+      "score": 179,
+      "comments": 36
     },
     {
       "id": "lob:v5nvh5",
@@ -175,71 +168,80 @@
       "summary": "",
       "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
       "source": "Lobste.rs",
-      "score": 38,
-      "comments": 7,
+      "score": 46,
+      "comments": 10,
       "tags": [
         "openbsd",
         "vcs"
       ]
     },
     {
-      "id": "lob:jrqr4r",
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans",
+      "id": "hn:51097527",
+      "title": "OpenRouter for Uncensored Models",
       "summary": "",
-      "url": "https://chunkofcoal.com/posts/gpu-json/",
+      "url": "https://openuncensored.com",
+      "source": "Hacker News",
+      "score": 109,
+      "comments": 57
+    },
+    {
+      "id": "lob:wqjixk",
+      "title": "youre telling me a QR coded this?",
+      "summary": "<p>By <a href=\"https://lobste.rs/~rebane2001\" rel=\"ugc\">@rebane2001</a></p>\n",
+      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
       "source": "Lobste.rs",
-      "score": 35,
-      "comments": 5,
+      "score": 40,
+      "comments": 6,
       "tags": [
-        "graphics",
-        "rust"
+        "art",
+        "event",
+        "video"
       ]
     },
     {
-      "id": "arxiv:2612.41437v1",
-      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variatio",
-      "url": "https://arxiv.org/abs/2612.41437v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.RO",
-        "cs.AI"
-      ],
-      "arxiv_id": "2612.41437v1"
-    },
-    {
-      "id": "arxiv:2612.41432v1",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped ",
-      "url": "https://arxiv.org/abs/2612.41432v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.41432v1"
-    },
-    {
-      "id": "arxiv:2612.41406v1",
-      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
-      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory r",
-      "url": "https://arxiv.org/abs/2612.41406v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.41406v1"
-    },
-    {
-      "id": "hn:51092939",
-      "title": "Mosquito biting preferences at a large music festival",
+      "id": "lob:e4vojc",
+      "title": "FM Radio Cartridge for Game Boy",
       "summary": "",
-      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
-      "source": "Hacker News",
-      "score": 51,
-      "comments": 30
+      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+      "source": "Lobste.rs",
+      "score": 39,
+      "comments": 2,
+      "tags": [
+        "hardware"
+      ]
+    },
+    {
+      "id": "rss:6e7ed3a61b",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted insta",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:ylovdt",
+      "title": "What are you doing this week?",
+      "summary": "<p>What are you doing this week? Feel free to share!</p>\n<p>Keep in mind it’s OK to do nothing at all, too.</p>\n",
+      "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
+      "source": "Lobste.rs",
+      "score": 19,
+      "comments": 30,
+      "tags": [
+        "ask",
+        "programming"
+      ]
+    },
+    {
+      "id": "lob:igzc2t",
+      "title": "OpenSSH: 10.7",
+      "summary": "",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Lobste.rs",
+      "score": 29,
+      "comments": 4,
+      "tags": [
+        "release"
+      ]
     }
   ],
   "ai_curated": true
