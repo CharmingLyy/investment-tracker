@@ -1,131 +1,99 @@
 {
-  "date": "2026-12-29",
-  "update_time": "2026-12-29 06:33:28",
+  "date": "2026-12-30",
+  "update_time": "2026-12-29 19:42:41",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-29\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Ansible Galaxy 官方仓库遭重大供应链入侵 (来源: HackerNews)\n- **核心干货**：Ansible 官方角色仓库 Galaxy 被攻破，攻击者可向广泛使用的自动化角色注入恶意代码。Ansible 是运维自动化的主力工具，Galaxy 是其公共角色分发中心——这意味着任何拉取过未固定版本角色的生产环境都可能被污染，性质等同一次针对基础设施层的 SolarWinds 式事件。\n- **毒舌/硬核点评**：你省下的那点自审代码的功夫，现在连本带利还回去了。供应链安全喊了这么多年，结果连\"基础设施的基础设施\"都能被人从正门走进来。\n- **🔗 传送门**：[点击直达原链接](https://lava.security/blog/ansible-galaxy-compromise)\n\n---\n\n### 2. 📌 Linux man-pages 因缺乏资金停止维护 (来源: HackerNews / Lobste.rs)\n- **核心干货**：Linux 内核和工具链的官方手册页（man-pages）项目因无人出资而正式停更。man 手册是几代工程师的\"最后一道文档防线\"，如今维护者撂挑子，意味着未来新系统调用和工具的行为变更将失去权威中文/英文对照说明，只能靠读源码和猜。\n- **毒舌/硬核点评**：全世界最赚钱的开源生态，居然养不起一个写说明书的。以后遇到 `--help` 也说不清的问题，欢迎直接 `git blame` 自己。\n- **🔗 传送门**：[点击直达原链接](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)\n\n---\n\n### 3. 📌 \"Time to DeClaude\" 登上 HN 榜首：对 AI 客户端隐蔽检测的集体反弹 (来源: HackerNews)\n- **核心干货**：配合 Umber-Finch 检测工具（HN 863 分）和\"移除 Claude 欺诈检测测试\"的官方回应，社区正在集中曝光 Claude Desktop 在用户机器上运行的隐藏设备检测。核心矛盾不是安全本身，而是\"AI 助手在未经明确告知的情况下扫描本地环境\"——这触碰的是桌面软件信任边界，而非模型能力。\n- **毒舌/硬核点评**：你花钱买了个助手，它顺手把你家底摸了一遍，还说是为了你好。AI 厂商的隐私政策写得比 man-pages 还难读，这下连手册都没得查了。\n- **🔗 传送门**：[点击直达原链接](https://de-claude.net/)\n\n---\n\n### 🗣️ 今日顶男金句\n> 文档停更、仓库被黑、助手偷看——技术圈的三件套提醒你：凡是\"免费又省心\"的东西，成本迟早会以另一种方式找上门，通常还是在你最没防备的那天。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-30\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 谷歌圣诞夜被偷家：Gemini 模型核心代码遭未授权外泄 (来源: HackerNews)\n- **核心干货**：谷歌官方博客承认，一个测试环境在圣诞假期期间遭到入侵，攻击者窃取了与 Gemini AI 模型相关的代码。HN 上 1145 分、599 条评论炸锅——这不是普通的数据泄露，而是前沿模型资产被直接摸走。测试环境成了后门，说明再大的厂也有\"我就临时开一下\"的侥幸心理。\n- **毒舌/硬核点评**：圣诞老人今年送的礼物是 Google 的源代码。测试环境不设防，等于把保险柜钥匙挂在门把手上还贴了张\"欢迎光临\"。\n- **🔗 传送门**：[点击直达原链接](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)\n\n---\n\n### 2. 📌 Marlin-4B：2.6GB 的小模型把 Mistral 24B 和 Gemma 12B 按在地上摩擦 (来源: GitHub/HackerNews)\n- **核心干货**：一个仅 2.6GB 的 4B 参数模型，在 115 tokens/s 的推理速度下跑赢了 Mistral 24B 和 Gemma 12B。如果数据属实，这意味着端侧推理的成本天花板被重新定义——手机、树莓派、甚至浏览器里跑出可用的智能，不再是 PPT 里的愿景。\n- **毒舌/硬核点评**：大模型圈子的\"参数军备竞赛\"被一个小个子当众打脸。2.6GB 干掉 24B，要么是架构真有突破，要么是 benchmark 挑得很有艺术——但无论如何，值得你 pull 下来自己验一验。\n- **🔗 传送门**：[点击直达原链接](https://github.com/simeronAI/marlin)\n\n---\n\n### 3. 📌 字节 UI-TARS 曝 CVSS 10.0 满分漏洞，3 个 npm 包仍在裸奔 (来源: Tech RSS)\n- **核心干货**：开源 AI Agent 项目 ByteDance UI-TARS 存在缺失认证的致命漏洞（CVE-2026-81735，CVSS 10.0），已被野外 actively exploited，而 3 个 npm 包至今未打补丁。AI Agent 能替你操作电脑，也能替攻击者操作你的电脑——权限越大，翻车越狠。\n- **毒舌/硬核点评**：给 AI Agent 开满权限却不做认证，等于雇了个能进你所有房间的管家，还忘了给他配锁。CVSS 10.0 不是评分，是墓志铭。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"模型可以量化到 2.6GB，但你的认知别压缩成 2.6 比特——省算力可以，省脑子不行。\"",
   "briefing_items": [
     {
-      "title": "Ansible Galaxy 官方仓库遭重大供应链入侵",
+      "title": "谷歌圣诞夜被偷家：Gemini 模型核心代码遭未授权外泄",
       "source": "HackerNews",
-      "summary": "Ansible 官方角色仓库 Galaxy 被攻破，攻击者可向广泛使用的自动化角色注入恶意代码。Ansible 是运维自动化的主力工具，Galaxy 是其公共角色分发中心——这意味着任何拉取过未固定版本角色的生产环境都可能被污染，性质等同一次针对基础设施层的 SolarWinds 式事件。",
-      "commentary": "你省下的那点自审代码的功夫，现在连本带利还回去了。供应链安全喊了这么多年，结果连\"基础设施的基础设施\"都能被人从正门走进来。",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      "summary": "谷歌官方博客承认，一个测试环境在圣诞假期期间遭到入侵，攻击者窃取了与 Gemini AI 模型相关的代码。HN 上 1145 分、599 条评论炸锅——这不是普通的数据泄露，而是前沿模型资产被直接摸走。测试环境成了后门，说明再大的厂也有\"我就临时开一下\"的侥幸心理。",
+      "commentary": "圣诞老人今年送的礼物是 Google 的源代码。测试环境不设防，等于把保险柜钥匙挂在门把手上还贴了张\"欢迎光临\"。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
-      "title": "Linux man-pages 因缺乏资金停止维护",
-      "source": "HackerNews / Lobste.rs",
-      "summary": "Linux 内核和工具链的官方手册页（man-pages）项目因无人出资而正式停更。man 手册是几代工程师的\"最后一道文档防线\"，如今维护者撂挑子，意味着未来新系统调用和工具的行为变更将失去权威中文/英文对照说明，只能靠读源码和猜。",
-      "commentary": "全世界最赚钱的开源生态，居然养不起一个写说明书的。以后遇到 `--help` 也说不清的问题，欢迎直接 `git blame` 自己。",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      "title": "Marlin-4B：2.6GB 的小模型把 Mistral 24B 和 Gemma 12B 按在地上摩擦",
+      "source": "GitHub/HackerNews",
+      "summary": "一个仅 2.6GB 的 4B 参数模型，在 115 tokens/s 的推理速度下跑赢了 Mistral 24B 和 Gemma 12B。如果数据属实，这意味着端侧推理的成本天花板被重新定义——手机、树莓派、甚至浏览器里跑出可用的智能，不再是 PPT 里的愿景。",
+      "commentary": "大模型圈子的\"参数军备竞赛\"被一个小个子当众打脸。2.6GB 干掉 24B，要么是架构真有突破，要么是 benchmark 挑得很有艺术——但无论如何，值得你 pull 下来自己验一验。",
+      "url": "https://github.com/simeronAI/marlin"
     },
     {
-      "title": "\"Time to DeClaude\" 登上 HN 榜首：对 AI 客户端隐蔽检测的集体反弹",
-      "source": "HackerNews",
-      "summary": "配合 Umber-Finch 检测工具（HN 863 分）和\"移除 Claude 欺诈检测测试\"的官方回应，社区正在集中曝光 Claude Desktop 在用户机器上运行的隐藏设备检测。核心矛盾不是安全本身，而是\"AI 助手在未经明确告知的情况下扫描本地环境\"——这触碰的是桌面软件信任边界，而非模型能力。",
-      "commentary": "你花钱买了个助手，它顺手把你家底摸了一遍，还说是为了你好。AI 厂商的隐私政策写得比 man-pages 还难读，这下连手册都没得查了。",
-      "url": "https://de-claude.net/"
+      "title": "字节 UI-TARS 曝 CVSS 10.0 满分漏洞，3 个 npm 包仍在裸奔",
+      "source": "Tech RSS",
+      "summary": "开源 AI Agent 项目 ByteDance UI-TARS 存在缺失认证的致命漏洞（CVE-2026-81735，CVSS 10.0），已被野外 actively exploited，而 3 个 npm 包至今未打补丁。AI Agent 能替你操作电脑，也能替攻击者操作你的电脑——权限越大，翻车越狠。",
+      "commentary": "给 AI Agent 开满权限却不做认证，等于雇了个能进你所有房间的管家，还忘了给他配锁。CVSS 10.0 不是评分，是墓志铭。",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     },
     {
-      "quote": "文档停更、仓库被黑、助手偷看——技术圈的三件套提醒你：凡是\"免费又省心\"的东西，成本迟早会以另一种方式找上门，通常还是在你最没防备的那天。"
+      "quote": "\"模型可以量化到 2.6GB，但你的认知别压缩成 2.6 比特——省算力可以，省脑子不行。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51093131",
-      "title": "The Mind of a DeepSeek Engineer",
-      "summary": "",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "id": "hn:51104011",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"ht",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
-      "score": 464,
-      "comments": 236
+      "score": 1145,
+      "comments": 599
     },
     {
-      "id": "hn:51090466",
-      "title": "Major breach of Ansible's official registry",
+      "id": "hn:51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "summary": "",
-      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "url": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
-      "score": 526,
-      "comments": 137
+      "score": 293,
+      "comments": 73
     },
     {
-      "id": "hn:51093501",
+      "id": "hn:51102198",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "summary": "",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "score": 606,
+      "comments": 342
+    },
+    {
+      "id": "hn:51102377",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "summary": "",
+      "url": "https://github.com/constantterm/gln",
+      "source": "Hacker News",
+      "score": 221,
+      "comments": 152
+    },
+    {
+      "id": "hn:51104148",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "summary": "",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "Hacker News",
+      "score": 707,
+      "comments": 306
+    },
+    {
+      "id": "hn:51101836",
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "summary": "",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "Hacker News",
+      "score": 280,
+      "comments": 58
+    },
+    {
+      "id": "lob:my0gqz",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
       "summary": "",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "score": 728,
-      "comments": 346
-    },
-    {
-      "id": "hn:51097445",
-      "title": "Removing a fraud prevention test from Claude",
-      "summary": "",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "Hacker News",
-      "score": 342,
-      "comments": 238
-    },
-    {
-      "id": "hn:51092981",
-      "title": "What will enter the public domain in 2027?",
-      "summary": "",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "score": 394,
-      "comments": 120
-    },
-    {
-      "id": "hn:51093851",
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "summary": "",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "score": 863,
-      "comments": 301
-    },
-    {
-      "id": "lob:fuaovk",
-      "title": "30 years on Linux, and where I'm going from there",
-      "summary": "",
-      "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
       "source": "Lobste.rs",
-      "score": 54,
-      "comments": 23,
+      "score": 135,
+      "comments": 44,
       "tags": [
-        "linux",
-        "netbsd"
-      ]
-    },
-    {
-      "id": "hn:51090336",
-      "title": "Claymation with Three.js",
-      "summary": "",
-      "url": "https://github.com/fournarin/claymation",
-      "source": "Hacker News",
-      "score": 766,
-      "comments": 133
-    },
-    {
-      "id": "hn:51093837",
-      "title": "Time to DeClaude",
-      "summary": "",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "score": 1529,
-      "comments": 335
-    },
-    {
-      "id": "lob:tkka8h",
-      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
-      "summary": "",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-      "source": "Lobste.rs",
-      "score": 82,
-      "comments": 16,
-      "tags": [
-        "cryptography",
-        "security"
+        "linux"
       ]
     },
     {
@@ -134,114 +102,138 @@
       "summary": "",
       "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
       "source": "Lobste.rs",
-      "score": 39,
-      "comments": 9,
+      "score": 65,
+      "comments": 17,
       "tags": [
         "hardware",
         "osdev"
       ]
     },
     {
-      "id": "lob:my0gqz",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "id": "hn:51106419",
+      "title": "Europe's Electricity, Live",
       "summary": "",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "score": 282,
+      "comments": 85
+    },
+    {
+      "id": "hn:51104266",
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "summary": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in",
+      "url": "https://kantiai.com/",
+      "source": "Hacker News",
+      "score": 174,
+      "comments": 67
+    },
+    {
+      "id": "hn:51107845",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "summary": "",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "source": "Hacker News",
+      "score": 163,
+      "comments": 77
+    },
+    {
+      "id": "lob:b4ne78",
+      "title": "Why is everyone excited to be unemployed?",
+      "summary": "",
+      "url": "https://foal.neocities.org/post/llm_programming",
       "source": "Lobste.rs",
       "score": 48,
-      "comments": 8,
+      "comments": 54,
       "tags": [
-        "linux"
-      ]
-    },
-    {
-      "id": "hn:51095312",
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "summary": "",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "source": "Hacker News",
-      "score": 179,
-      "comments": 36
-    },
-    {
-      "id": "lob:v5nvh5",
-      "title": "Game of Trees moves into OpenBSD base, port removed",
-      "summary": "",
-      "url": "https://www.undeadly.org/cgi?action=article;sid=20261227194742",
-      "source": "Lobste.rs",
-      "score": 46,
-      "comments": 10,
-      "tags": [
-        "openbsd",
-        "vcs"
-      ]
-    },
-    {
-      "id": "hn:51097527",
-      "title": "OpenRouter for Uncensored Models",
-      "summary": "",
-      "url": "https://openuncensored.com",
-      "source": "Hacker News",
-      "score": 109,
-      "comments": 57
-    },
-    {
-      "id": "lob:wqjixk",
-      "title": "youre telling me a QR coded this?",
-      "summary": "<p>By <a href=\"https://lobste.rs/~rebane2001\" rel=\"ugc\">@rebane2001</a></p>\n",
-      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-      "source": "Lobste.rs",
-      "score": 40,
-      "comments": 6,
-      "tags": [
-        "art",
-        "event",
-        "video"
-      ]
-    },
-    {
-      "id": "lob:e4vojc",
-      "title": "FM Radio Cartridge for Game Boy",
-      "summary": "",
-      "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-      "source": "Lobste.rs",
-      "score": 39,
-      "comments": 2,
-      "tags": [
-        "hardware"
-      ]
-    },
-    {
-      "id": "rss:6e7ed3a61b",
-      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform.\n\n\"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted insta",
-      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-      "source": "Tech RSS",
-      "score": 0
-    },
-    {
-      "id": "lob:ylovdt",
-      "title": "What are you doing this week?",
-      "summary": "<p>What are you doing this week? Feel free to share!</p>\n<p>Keep in mind it’s OK to do nothing at all, too.</p>\n",
-      "url": "https://lobste.rs/s/ylovdt/what_are_you_doing_this_week",
-      "source": "Lobste.rs",
-      "score": 19,
-      "comments": 30,
-      "tags": [
-        "ask",
         "programming"
       ]
     },
     {
-      "id": "lob:igzc2t",
-      "title": "OpenSSH: 10.7",
+      "id": "lob:tkka8h",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
       "summary": "",
-      "url": "https://www.openssh.org/releasenotes.html",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
       "source": "Lobste.rs",
-      "score": 29,
+      "score": 91,
+      "comments": 21,
+      "tags": [
+        "cryptography",
+        "security"
+      ]
+    },
+    {
+      "id": "arxiv:2612.45343v1",
+      "title": "Constant Share: Compute-Optimal Recursive Self-Improvement",
+      "summary": "Self-improving AI systems rewrite their own prompts, code and agents, yet there is no principled answer to when to stop improving and start deployment. Both draw on one total budget of model calls. Across hundreds of logged runs of prompt optimizers, GEPA and HyperAgents, running self-improvement to",
+      "url": "https://arxiv.org/abs/2612.45343v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.45343v1"
+    },
+    {
+      "id": "rss:2dbf37f881",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could al",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:gjg1w9",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "summary": "",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Lobste.rs",
+      "score": 36,
       "comments": 4,
       "tags": [
-        "release"
+        "historical",
+        "networking",
+        "security"
       ]
+    },
+    {
+      "id": "hn:51106023",
+      "title": "Building language models from scratch [video]",
+      "summary": "",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "source": "Hacker News",
+      "score": 142,
+      "comments": 14
+    },
+    {
+      "id": "arxiv:2612.45385v1",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compac",
+      "url": "https://arxiv.org/abs/2612.45385v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "arxiv_id": "2612.45385v1"
+    },
+    {
+      "id": "arxiv:2612.45376v1",
+      "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+      "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses in",
+      "url": "https://arxiv.org/abs/2612.45376v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.45376v1"
+    },
+    {
+      "id": "rss:94f9a96eb2",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-7",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "Tech RSS",
+      "score": 0
     }
   ],
   "ai_curated": true
