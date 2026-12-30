@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>📊 投资观察面板 | 2026-12-30 15:42 UTC+8 (北京时间)</title>
+    <title>📊 投资观察面板 | 2026-12-30 19:18 UTC+8 (北京时间)</title>
     <style>
         /* ===== 全局样式 ===== */
         :root {
@@ -529,7 +529,7 @@
                     <span>港股 <span class="status-dot open"></span></span>
                     <span>美股 <span class="status-dot open"></span></span>
                 </div>
-                <span class="update-badge">🕐 更新: 2026-12-30 15:42 UTC+8 (北京时间)</span>
+                <span class="update-badge">🕐 更新: 2026-12-30 19:18 UTC+8 (北京时间)</span>
             </div>
         </div>
     </header>
@@ -558,8 +558,8 @@
             </div>
             <div class="summary-card">
                 <div class="card-label">🟢 今日上涨</div>
-                <div class="card-value up">6</div>
-                <div class="card-sub">占比 50.0%</div>
+                <div class="card-value up">5</div>
+                <div class="card-sub">占比 41.7%</div>
             </div>
             <div class="summary-card">
                 <div class="card-label">🔴 今日下跌</div>
@@ -588,7 +588,7 @@
         <section class="market-section">
             <div class="section-header">
                 <h2>🗞️ 每日硬核情报简报</h2>
-                <span class="section-badge" style="background: rgba(139,92,246,0.15); color: var(--accent-purple);">2026-12-30</span>
+                <span class="section-badge" style="background: rgba(139,92,246,0.15); color: var(--accent-purple);">2026-12-31</span>
                 
                 <span style="font-size:0.7rem;color:var(--accent-green);margin-left:4px;">🤖 AI策展</span>
                 
@@ -602,15 +602,15 @@
                         <span class="briefing-source-tag">HackerNews</span>
                     </div>
                     <a href="https://wakefield.co/research/glibc-local-privilege-escalation" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 26 年陈年老 Bug：glibc 让你免密直通 root</div>
+                        <div class="briefing-title">📌 潜伏26年的 glibc 漏洞：不用密码直接拿 root</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">一个潜伏在 glibc 中长达 26 年的本地提权漏洞被挖出，攻击者可在默认配置下无密码获取 root 权限。这不是什么边角料服务，是几乎所有 Linux 发行版都依赖的核心 C 库——换句话说，你的服务器、容器、IoT 设备大概率都在射程内。</div>
+                        <div class="briefing-text">一个存在于 glibc 中长达 26 年的本地提权漏洞被公开，攻击者可在无需密码的情况下获得 root 权限。考虑到 glibc 几乎存在于每一台 Linux 设备上，这个漏洞的覆盖面堪称&#34;核弹级&#34;，HN 上 1369 分的热度也说明了安全圈的震动程度。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">26 年。比很多安全工程师的职业生涯还长。开源社区天天喊&#34;many eyes make bugs shallow&#34;，结果这 bug 深得像个马里亚纳海沟。赶紧打补丁，别等你的运维半夜被叫起来。</div>
+                        <div class="briefing-text briefing-commentary">26 年没人发现，说明要么代码审计是个玄学，要么大家都在忙着写新的漏洞没空看旧的。好消息是它需要本地访问权限；坏消息是，你的&#34;本地&#34;可能早就不是你的了。</div>
                     </div>
                 </div>
                 
@@ -619,18 +619,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#2</span>
-                        <span class="briefing-source-tag">HackerNews</span>
+                        <span class="briefing-source-tag">Tech RSS</span>
                     </div>
-                    <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 Google Gemini 模型代码遭未授权外泄</div>
+                    <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 字节跳动 UI-TARS 爆出 CVSS 10.0 满分漏洞，3 个 npm 包仍未修复</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">Google 官方承认其测试环境中发生了未授权数据外泄，被窃代码与 Gemini AI 模型相关。攻击发生在圣诞假期窗口——典型的&#34;你放假我上班&#34;剧本。HN 热度炸裂（1600+ 分），说明整个行业都在盯着这件事的后续。</div>
+                        <div class="briefing-text">开源 AI Agent 框架 ByteDance UI-TARS 存在一个满分 10.0 的严重安全漏洞（CVE-2026-81735），本质是关键功能缺失身份认证，且已在野被利用。更离谱的是，受影响的 3 个 npm 包至今仍未打补丁。AI Agent 赛道狂飙的同时，安全债正在集中暴雷。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">全球最有钱的 AI 公司之一，测试环境被人摸进去了。安全预算大概都花在发布会 PPT 上了吧？圣诞老人今年送 Google 的礼物是一份渗透测试报告。</div>
+                        <div class="briefing-text briefing-commentary">CVSS 10.0 是什么概念？就是安全评分表上的&#34;建议直接拔网线&#34;。AI Agent 能帮你自动干活，也能帮攻击者自动接管你的系统——这才是真正的&#34;全自动&#34;。</div>
                     </div>
                 </div>
                 
@@ -639,18 +639,18 @@
                 <div class="briefing-card">
                     <div class="briefing-card-header">
                         <span class="briefing-num">#3</span>
-                        <span class="briefing-source-tag">GitHub</span>
+                        <span class="briefing-source-tag">HackerNews</span>
                     </div>
-                    <a href="https://github.com/simeronAI/marlin" target="_blank" rel="noopener" class="briefing-title-link">
-                        <div class="briefing-title">📌 Marlin-4B：2.6GB 小模型吊打 Mistral 24B，跑出 115 tokens/s</div>
+                    <a href="https://ladybird.org/posts/windows-alpha/" target="_blank" rel="noopener" class="briefing-title-link">
+                        <div class="briefing-title">📌 Ladybird 浏览器正式登陆 Windows</div>
                     </a>
                     <div class="briefing-section">
                         <div class="briefing-label">💡 核心干货</div>
-                        <div class="briefing-text">开源项目 Marlin-4B 以仅 2.6GB 的体量，在基准测试中击败了 Mistral 24B 和 Gemma 12B，推理速度高达 115 tokens/s。如果数据经得起复现，这意味着消费级硬件本地跑高性能模型的门槛被进一步击穿——参数竞赛的叙事正在被效率革命取代。</div>
+                        <div class="briefing-text">从零自研引擎的独立浏览器 Ladybird 发布了 Windows Alpha 版本，标志着这个&#34;不靠 Chromium、不靠 Gecko&#34;的异类项目迈出关键一步。在浏览器引擎被三大巨头垄断的当下，多一个从零写起的独立引擎，就是多一份对 Web 标准话语权的制衡。</div>
                     </div>
                     <div class="briefing-section">
                         <div class="briefing-label">🎯 毒舌点评</div>
-                        <div class="briefing-text briefing-commentary">大模型圈终于有人想明白了：不是每个任务都需要用 70B 的锤子去砸 4B 的钉子。当然，benchmark 是最好看的小说，等社区复现了再吹不迟。</div>
+                        <div class="briefing-text briefing-commentary">别人都在套 Chromium 的壳省事，Ladybird 偏要从渲染引擎开始手搓——这不是浪漫，这是倔强。Alpha 版别指望日常用，但它的存在本身就是对&#34;浏览器只剩两种内核&#34;这个无聊现实的一记耳光。</div>
                     </div>
                 </div>
                 
@@ -658,7 +658,7 @@
                 
                 <div class="briefing-quote-card">
                     <div class="briefing-quote-label">🗣️ 今日顶男金句</div>
-                    <div class="briefing-quote-text">"&#34;26 年的 Bug 告诉你：技术债不会消失，它只会利滚利，然后在某个圣诞节连本带利找你算账。&#34;"</div>
+                    <div class="briefing-quote-text">"&#34;技术债和房贷一样，拖得越久利息越高——区别是房贷有人催，技术债只有黑客替你催。&#34;"</div>
                 </div>
                 
                 
@@ -798,25 +798,25 @@
                             </td>
                             <td><span class="stock-industry">Consumer Electronics</span></td>
                             <td><span class="stock-business" title="Xiaomi Corporation, an investment holding company, engages in the development an...">Xiaomi Corporation, an investment holding company, engages in the development an...</span></td>
-                            <td class="price">HK$24.12</td>
+                            <td class="price">HK$nan</td>
                             <td>
-                                <span class="change-badge positive">
-                                    +0.58%
+                                <span class="change-badge negative">
+                                    nan%
                                 </span>
                             </td>
                             <td>6200.53</td>
-                            <td>17.74</td>
+                            <td>17.35</td>
                             <td class="up">
                                 360.82
                             </td>
                             <td class="indicator bearish">
-                                -0.6358
+                                -0.6472
                             </td>
                             <td class="indicator bearish">
-                                41.39
+                                40.13
                             </td>
-                            <td>24.39</td>
-                            <td>24.5</td>
+                            <td>None</td>
+                            <td>None</td>
                         </tr>
                         
                     </tbody>
@@ -859,25 +859,25 @@
                             </td>
                             <td><span class="stock-industry">Semiconductors</span></td>
                             <td><span class="stock-business" title="NVIDIA Corporation operates as a data center scale AI infrastructure company in ...">NVIDIA Corporation operates as a data center scale AI infrastructure company in ...</span></td>
-                            <td class="price">$137.65</td>
+                            <td class="price">$135.88</td>
                             <td>
                                 <span class="change-badge negative">
-                                    -1.76%
+                                    -3.02%
                                 </span>
                             </td>
-                            <td>33034.13</td>
-                            <td>14.78</td>
+                            <td>32610.0</td>
+                            <td>14.59</td>
                             <td class="up">
                                 773.38
                             </td>
                             <td class="indicator bearish">
-                                -5.5829
+                                -5.7245
                             </td>
                             <td class="indicator bearish">
-                                44.49
+                                43.32
                             </td>
-                            <td>140.45</td>
-                            <td>135.57</td>
+                            <td>140.1</td>
+                            <td>135.49</td>
                         </tr>
                         
                         <tr>
@@ -887,25 +887,25 @@
                             </td>
                             <td><span class="stock-industry">Internet Content &amp; Information</span></td>
                             <td><span class="stock-business" title="Alphabet Inc. offers various products and platforms in the United States, Europe...">Alphabet Inc. offers various products and platforms in the United States, Europe...</span></td>
-                            <td class="price">$278.2</td>
+                            <td class="price">$276.95</td>
                             <td>
                                 <span class="change-badge negative">
-                                    -1.26%
+                                    -1.7%
                                 </span>
                             </td>
-                            <td>34201.91</td>
-                            <td>14.53</td>
+                            <td>34048.23</td>
+                            <td>14.45</td>
                             <td class="up">
                                 11.62
                             </td>
                             <td class="indicator bearish">
-                                -0.9429
+                                -1.0426
                             </td>
                             <td class="indicator bearish">
-                                47.12
+                                46.21
                             </td>
-                            <td>284.08</td>
-                            <td>278.16</td>
+                            <td>283.83</td>
+                            <td>278.1</td>
                         </tr>
                         
                         <tr>
@@ -915,25 +915,25 @@
                             </td>
                             <td><span class="stock-industry">Capital Markets</span></td>
                             <td><span class="stock-business" title="Circle Internet Group, Inc. operates as a platform, network, and market infrastr...">Circle Internet Group, Inc. operates as a platform, network, and market infrastr...</span></td>
-                            <td class="price">$44.06</td>
+                            <td class="price">$43.33</td>
                             <td>
                                 <span class="change-badge negative">
-                                    -2.15%
+                                    -3.78%
                                 </span>
                             </td>
-                            <td>113.04</td>
-                            <td>26.54</td>
+                            <td>111.16</td>
+                            <td>26.1</td>
                             <td class="up">
                                 2.62
                             </td>
                             <td class="indicator bearish">
-                                -3.0242
+                                -3.0825
                             </td>
                             <td class="indicator bearish">
-                                37.93
+                                36.72
                             </td>
-                            <td>46.02</td>
-                            <td>45.48</td>
+                            <td>45.87</td>
+                            <td>45.44</td>
                         </tr>
                         
                         <tr>
@@ -943,24 +943,24 @@
                             </td>
                             <td><span class="stock-industry">Other Industrial Metals &amp; Mining</span></td>
                             <td><span class="stock-business" title="MP Materials Corp., together with its subsidiaries, produces rare earth material...">MP Materials Corp., together with its subsidiaries, produces rare earth material...</span></td>
-                            <td class="price">$41.96</td>
+                            <td class="price">$41.99</td>
                             <td>
                                 <span class="change-badge negative">
-                                    -1.9%
+                                    -1.82%
                                 </span>
                             </td>
-                            <td>74.8</td>
-                            <td>151.49</td>
+                            <td>74.85</td>
+                            <td>151.61</td>
                             <td class="up">
                                 4.1
                             </td>
                             <td class="indicator bullish">
-                                1.0391
+                                1.0417
                             </td>
                             <td class="indicator bullish">
-                                60.26
+                                60.37
                             </td>
-                            <td>41.69</td>
+                            <td>41.7</td>
                             <td>37.98</td>
                         </tr>
                         
@@ -971,25 +971,25 @@
                             </td>
                             <td><span class="stock-industry">Software - Infrastructure</span></td>
                             <td><span class="stock-business" title="Palantir Technologies Inc. builds and deploys software platforms for the intelli...">Palantir Technologies Inc. builds and deploys software platforms for the intelli...</span></td>
-                            <td class="price">$215.02</td>
+                            <td class="price">$209.09</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +3.11%
+                                    +0.27%
                                 </span>
                             </td>
-                            <td>5181.02</td>
-                            <td>151.43</td>
+                            <td>5037.9</td>
+                            <td>137.56</td>
                             <td class="up">
                                 26.52
                             </td>
                             <td class="indicator bullish">
-                                9.716
+                                9.2422
                             </td>
                             <td class="indicator bullish">
-                                71.69
+                                68.5
                             </td>
-                            <td>209.27</td>
-                            <td>192.48</td>
+                            <td>208.09</td>
+                            <td>192.19</td>
                         </tr>
                         
                         <tr>
@@ -999,25 +999,25 @@
                             </td>
                             <td><span class="stock-industry">Software - Application</span></td>
                             <td><span class="stock-business" title="ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...">ServiceNow, Inc. provides cloud-based solution for digital workflows in the Nort...</span></td>
-                            <td class="price">$81.64</td>
+                            <td class="price">$80.78</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +1.74%
+                                    +0.66%
                                 </span>
                             </td>
-                            <td>847.39</td>
-                            <td>58.74</td>
+                            <td>838.53</td>
+                            <td>58.12</td>
                             <td class="up">
                                 57.54
                             </td>
                             <td class="indicator bearish">
-                                -4.8469
+                                -4.9157
                             </td>
                             <td class="indicator bearish">
-                                41.42
+                                39.35
                             </td>
-                            <td>79.97</td>
-                            <td>80.93</td>
+                            <td>79.8</td>
+                            <td>80.88</td>
                         </tr>
                         
                         <tr>
@@ -1027,25 +1027,25 @@
                             </td>
                             <td><span class="stock-industry">Software - Application</span></td>
                             <td><span class="stock-business" title="Datadog, Inc. operates an observability and security platform for cloud applicat...">Datadog, Inc. operates an observability and security platform for cloud applicat...</span></td>
-                            <td class="price">$209.06</td>
+                            <td class="price">$201.7</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +7.19%
+                                    +3.41%
                                 </span>
                             </td>
-                            <td>754.8</td>
-                            <td>290.36</td>
+                            <td>728.37</td>
+                            <td>276.36</td>
                             <td class="up">
                                 10.66
                             </td>
                             <td class="indicator bullish">
-                                2.596
+                                2.0085
                             </td>
                             <td class="indicator bullish">
-                                59.81
+                                56.19
                             </td>
-                            <td>198.13</td>
-                            <td>189.91</td>
+                            <td>196.66</td>
+                            <td>189.54</td>
                         </tr>
                         
                     </tbody>
@@ -1088,13 +1088,13 @@
                                 <span class="stock-code">BTC</span>
                             </td>
                             <td><span class="stock-industry">Smart Contract Platform</span></td>
-                            <td class="price">$48802</td>
+                            <td class="price">$48316</td>
                             <td>
                                 <span class="change-badge positive">
-                                    +1.09%
+                                    +0.88%
                                 </span>
                             </td>
-                            <td>9821.03</td>
+                            <td>9723.36</td>
                             <td>#1</td>
                             <td class="">
                                 -
@@ -1103,19 +1103,19 @@
                                 -
                             </td>
                             <td class="indicator bearish">
-                                -1308.3096
+                                -1347.8787
                             </td>
                             <td class="indicator bearish">
-                                46.84
+                                45.17
                             </td>
                             <td class="up">
-                                +4.9%
+                                +3.1%
                             </td>
                             <td class="down">
-                                -17.3%
+                                -17.1%
                             </td>
                             <td class="down">
-                                -61.3%
+                                -61.7%
                             </td>
                         </tr>
                         
@@ -1125,13 +1125,13 @@
                                 <span class="stock-code">ETH</span>
                             </td>
                             <td><span class="stock-industry">Smart Contract Platform</span></td>
-                            <td class="price">$1574.62</td>
+                            <td class="price">$1558.15</td>
                             <td>
                                 <span class="change-badge positive">
                                     +1.84%
                                 </span>
                             </td>
-                            <td>1926.54</td>
+                            <td>1906.4</td>
                             <td>#2</td>
                             <td class="">
                                 -
@@ -1140,19 +1140,19 @@
                                 -
                             </td>
                             <td class="indicator bearish">
-                                -7.6855
+                                -9.0929
                             </td>
                             <td class="indicator bullish">
-                                52.02
+                                50.24
                             </td>
                             <td class="up">
-                                +5.4%
+                                +3.1%
                             </td>
                             <td class="down">
-                                -3.9%
+                                -4.3%
                             </td>
                             <td class="down">
-                                -68.2%
+                                -68.5%
                             </td>
                         </tr>
                         
@@ -1239,45 +1239,23 @@
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">The secret to value stocks’ blowout success in 2026 came from an unlikely source</div>
-                        <div class="news-summary">The Russell 1000 Value Index is on track to trounce the Russell Growth Index this year by the widest margin since 2000.</div>
+                    <a href="https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Fed officials backed December rate hike and signaled support for future increases after inflation ’stalled,’ minutes show</div>
+                        <div class="news-summary">The Federal Reserve was so worried about stubborn U.S. inflation in early December that top officials signaled they were willing to raise interest rates more aggressively to send a clear sign to the p</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 15:33:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 19:10:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Learn how to moneymaxx in the new year</div>
-                        <div class="news-summary">Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.</div>
+                    <a href="https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year</div>
+                        <div class="news-summary">Wall Street’s ‘fear index’ is flashing complacency just as a flood of economic data approaches</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 15:30:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">The year’s most popular Moneyist letter came from a Walmart worker in his 70s</div>
-                        <div class="news-summary">Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 14:30:00 GMT</span>
-                        </div>
-                    </a>
-                </div>
-                
-                <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?</div>
-                        <div class="news-summary">Juggling retirement planning with saving and paying off debt can be tough — but not impossible.</div>
-                        <div class="news-meta">
-                            <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 14:00:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 19:01:00 GMT</span>
                         </div>
                     </a>
                 </div>
@@ -1288,18 +1266,29 @@
                         <div class="news-summary">“He has given them until March 2027 to move out.”</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 13:15:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 19:00:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">6 stocks that look attractive because they are beaten down by tax-loss selling</div>
-                        <div class="news-summary">January can be a good time for investors to get healthy discounts on quality stocks</div>
+                    <a href="https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?</div>
+                        <div class="news-summary">Coverage for first aid and safety supplies dropped the most, followed by eyewear</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 12:30:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 18:54:00 GMT</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here’s how stocks have typically performed.</div>
+                        <div class="news-summary">10-year and 30-year Treasurys have seen an usually long stretch of rising yields this month.</div>
+                        <div class="news-meta">
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Wed, 30 Dec 2026 18:34:00 GMT</span>
                         </div>
                     </a>
                 </div>
@@ -1310,150 +1299,161 @@
                         <div class="news-summary">“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 12:15:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 18:15:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">Wall Street faces two ‘death crosses.’ Can Santa Claus still deliver a rally?</div>
-                        <div class="news-summary">The S&amp;amp;P 500 and Dow saw their first ‘death crosses’ since April 2025 — but is an end-of-year rally out of reach? Plus, why Wall Street isn’t giving up on Aptiv.</div>
+                    <a href="https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">My late brother left 70% of his estate to his favorite charities. How can I undo this?</div>
+                        <div class="news-summary">“Both of my brothers have struggled with mental illness throughout their lives.”</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 12:01:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 17:15:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/the-spacex-safety-net-is-gone-now-tesla-has-to-turn-hype-into-reality-e88ab099?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">The SpaceX ‘safety net’ is gone. Now Tesla has to turn hype into reality.</div>
-                        <div class="news-summary">In 2027, investors will be looking for Tesla to achieve milestones and not just bank on a nice “narrative.”</div>
+                    <a href="https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?</div>
+                        <div class="news-summary">“I don’t like the idea of him being retired while I’m still working.”</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 12:00:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 17:02:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories" target="_blank" rel="noopener">
-                        <div class="news-title">The Fed may be finished hiking rates sooner than markets think. Why this strategist sees a dovish pivot coming.</div>
-                        <div class="news-summary">Tom Lee forecast the Federal Reserve becoming neutral in 2027 before starting to loosen monetary policy.</div>
+                    <a href="https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.</div>
+                        <div class="news-summary">Stock-market declines between Christmas and New Year’s aren’t the kiss of death</div>
                         <div class="news-meta">
                             <span class="news-source">feeds.marketwatch.com</span>
-                            <span>Wed, 30 Dec 2026 11:47:00 GMT</span>
+                            <span>Wed, 30 Dec 2026 17:01:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541" target="_blank" rel="noopener">
-                        <div class="news-title">Crude Oil Inventories Surge, Exceeding Expectations</div>
-                        <div class="news-summary"></div>
+                    <a href="https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories" target="_blank" rel="noopener">
+                        <div class="news-title">How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.</div>
+                        <div class="news-summary">Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.</div>
                         <div class="news-meta">
-                            <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:32:06</span>
+                            <span class="news-source">feeds.marketwatch.com</span>
+                            <span>Wed, 30 Dec 2026 16:34:00 GMT</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527" target="_blank" rel="noopener">
-                        <div class="news-title">Soros plans family office oversight shift to philanthropic network, FT reports</div>
+                    <a href="https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941" target="_blank" rel="noopener">
+                        <div class="news-title">Wall Street slightly extends losses after Fed minutes, Santa rally under threat</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:30:19</span>
+                            <span>2026-12-30 19:11:38</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536" target="_blank" rel="noopener">
-                        <div class="news-title">Why is AvePoint stock surging to a 52-week high today?</div>
+                    <a href="https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207" target="_blank" rel="noopener">
+                        <div class="news-title">Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:30:08</span>
+                            <span>2026-12-30 19:06:24</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534" target="_blank" rel="noopener">
-                        <div class="news-title">Why is NRG Energy stock climbing today?</div>
+                    <a href="https://www.investing.com/news/economy-news/almost-all-fed-monetary-policy-committee-participants-see-more-rate-hikes-likely-5107723" target="_blank" rel="noopener">
+                        <div class="news-title">Almost all Fed monetary policy committee participants see more rate hikes likely</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:24:50</span>
+                            <span>2026-12-30 19:05:56</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533" target="_blank" rel="noopener">
-                        <div class="news-title">First Financial Bankshares stock hits 52-week low at $24.81</div>
+                    <a href="https://www.investing.com/news/stock-market-news/cisco-rubrik-among-market-cap-stock-movers-on-wednesday-93CH-5107726" target="_blank" rel="noopener">
+                        <div class="news-title">Cisco, Rubrik among market cap stock movers on Wednesday</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:24:49</span>
+                            <span>2026-12-30 19:05:36</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532" target="_blank" rel="noopener">
-                        <div class="news-title">Why is Palo Alto Networks stock surging today?</div>
+                    <a href="https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292" target="_blank" rel="noopener">
+                        <div class="news-title">Markets in 2026: Bombs, bonds and bots</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:24:34</span>
+                            <span>2026-12-30 19:01:07</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531" target="_blank" rel="noopener">
-                        <div class="news-title">Why is Snap stock rallying today?</div>
+                    <a href="https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081" target="_blank" rel="noopener">
+                        <div class="news-title">South Korea blocks Naver’s $11 billion takeover of crypto exchange operator</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:23:57</span>
+                            <span>2026-12-30 19:00:54</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530" target="_blank" rel="noopener">
-                        <div class="news-title">Snap jumps on deal to pay up to $500 million to resolve state teen-safety claims</div>
+                    <a href="https://www.investing.com/news/stock-market-news/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-5106441" target="_blank" rel="noopener">
+                        <div class="news-title">US judge blocks Kalshi, Coinbase stock perpetuals</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:20:56</span>
+                            <span>2026-12-30 19:00:43</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528" target="_blank" rel="noopener">
-                        <div class="news-title">Dollar gains before Fed meeting minutes</div>
+                    <a href="https://www.investing.com/news/stock-market-news/initial-jobless-claims-headline-thursdays-economic-calendar-on-new-years-eve-93CH-5107724" target="_blank" rel="noopener">
+                        <div class="news-title">Initial jobless claims headline Thursday’s economic calendar on New Year’s Eve</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:18:40</span>
+                            <span>2026-12-30 19:00:43</span>
                         </div>
                     </a>
                 </div>
                 
                 <div class="news-card">
-                    <a href="https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526" target="_blank" rel="noopener">
-                        <div class="news-title">Why is Snowflake stock climbing today?</div>
+                    <a href="https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437" target="_blank" rel="noopener">
+                        <div class="news-title">Banks tighten cyber defences amid wave of year-end attacks</div>
                         <div class="news-summary"></div>
                         <div class="news-meta">
                             <span class="news-source">www.investing.com</span>
-                            <span>2026-12-30 15:16:56</span>
+                            <span>2026-12-30 19:00:31</span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="news-card">
+                    <a href="https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427" target="_blank" rel="noopener">
+                        <div class="news-title">Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims</div>
+                        <div class="news-summary"></div>
+                        <div class="news-meta">
+                            <span class="news-source">www.investing.com</span>
+                            <span>2026-12-30 18:54:41</span>
                         </div>
                     </a>
                 </div>
@@ -1478,7 +1478,7 @@
 
         // ===== 状态 =====
         var autoRefreshEnabled = localStorage.getItem('auto-refresh') !== 'false';
-        var pageUpdateTime = '2026-12-30 15:42 UTC+8 (北京时间)';  // 页面生成时间
+        var pageUpdateTime = '2026-12-30 19:18 UTC+8 (北京时间)';  // 页面生成时间
         var countdownSeconds = REFRESH_INTERVAL;
         var dataCheckTimer = null;
         var countdownTimer = null;
