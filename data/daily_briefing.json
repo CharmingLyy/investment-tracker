@@ -1,52 +1,61 @@
 {
-  "date": "2026-12-30",
-  "update_time": "2026-12-30 05:39:23",
+  "date": "2026-12-31",
+  "update_time": "2026-12-30 19:10:01",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-30\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 26 年陈年老 Bug：glibc 让你免密直通 root (来源: HackerNews)\n- **核心干货**：一个潜伏在 glibc 中长达 26 年的本地提权漏洞被挖出，攻击者可在默认配置下无密码获取 root 权限。这不是什么边角料服务，是几乎所有 Linux 发行版都依赖的核心 C 库——换句话说，你的服务器、容器、IoT 设备大概率都在射程内。\n- **毒舌/硬核点评**：26 年。比很多安全工程师的职业生涯还长。开源社区天天喊\"many eyes make bugs shallow\"，结果这 bug 深得像个马里亚纳海沟。赶紧打补丁，别等你的运维半夜被叫起来。\n- **🔗 传送门**：[点击直达原链接](https://wakefield.co/research/glibc-local-privilege-escalation)\n\n---\n\n### 2. 📌 Google Gemini 模型代码遭未授权外泄 (来源: HackerNews)\n- **核心干货**：Google 官方承认其测试环境中发生了未授权数据外泄，被窃代码与 Gemini AI 模型相关。攻击发生在圣诞假期窗口——典型的\"你放假我上班\"剧本。HN 热度炸裂（1600+ 分），说明整个行业都在盯着这件事的后续。\n- **毒舌/硬核点评**：全球最有钱的 AI 公司之一，测试环境被人摸进去了。安全预算大概都花在发布会 PPT 上了吧？圣诞老人今年送 Google 的礼物是一份渗透测试报告。\n- **🔗 传送门**：[点击直达原链接](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)\n\n---\n\n### 3. 📌 Marlin-4B：2.6GB 小模型吊打 Mistral 24B，跑出 115 tokens/s (来源: GitHub)\n- **核心干货**：开源项目 Marlin-4B 以仅 2.6GB 的体量，在基准测试中击败了 Mistral 24B 和 Gemma 12B，推理速度高达 115 tokens/s。如果数据经得起复现，这意味着消费级硬件本地跑高性能模型的门槛被进一步击穿——参数竞赛的叙事正在被效率革命取代。\n- **毒舌/硬核点评**：大模型圈终于有人想明白了：不是每个任务都需要用 70B 的锤子去砸 4B 的钉子。当然，benchmark 是最好看的小说，等社区复现了再吹不迟。\n- **🔗 传送门**：[点击直达原链接](https://github.com/simeronAI/marlin)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"26 年的 Bug 告诉你：技术债不会消失，它只会利滚利，然后在某个圣诞节连本带利找你算账。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-31\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 潜伏26年的 glibc 漏洞：不用密码直接拿 root (来源: HackerNews)\n- **核心干货**：一个存在于 glibc 中长达 26 年的本地提权漏洞被公开，攻击者可在无需密码的情况下获得 root 权限。考虑到 glibc 几乎存在于每一台 Linux 设备上，这个漏洞的覆盖面堪称\"核弹级\"，HN 上 1369 分的热度也说明了安全圈的震动程度。\n- **毒舌/硬核点评**：26 年没人发现，说明要么代码审计是个玄学，要么大家都在忙着写新的漏洞没空看旧的。好消息是它需要本地访问权限；坏消息是，你的\"本地\"可能早就不是你的了。\n- **🔗 传送门**：[点击直达原链接](https://wakefield.co/research/glibc-local-privilege-escalation)\n\n---\n\n### 2. 📌 字节跳动 UI-TARS 爆出 CVSS 10.0 满分漏洞，3 个 npm 包仍未修复 (来源: Tech RSS)\n- **核心干货**：开源 AI Agent 框架 ByteDance UI-TARS 存在一个满分 10.0 的严重安全漏洞（CVE-2026-81735），本质是关键功能缺失身份认证，且已在野被利用。更离谱的是，受影响的 3 个 npm 包至今仍未打补丁。AI Agent 赛道狂飙的同时，安全债正在集中暴雷。\n- **毒舌/硬核点评**：CVSS 10.0 是什么概念？就是安全评分表上的\"建议直接拔网线\"。AI Agent 能帮你自动干活，也能帮攻击者自动接管你的系统——这才是真正的\"全自动\"。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)\n\n---\n\n### 3. 📌 Ladybird 浏览器正式登陆 Windows (来源: HackerNews)\n- **核心干货**：从零自研引擎的独立浏览器 Ladybird 发布了 Windows Alpha 版本，标志着这个\"不靠 Chromium、不靠 Gecko\"的异类项目迈出关键一步。在浏览器引擎被三大巨头垄断的当下，多一个从零写起的独立引擎，就是多一份对 Web 标准话语权的制衡。\n- **毒舌/硬核点评**：别人都在套 Chromium 的壳省事，Ladybird 偏要从渲染引擎开始手搓——这不是浪漫，这是倔强。Alpha 版别指望日常用，但它的存在本身就是对\"浏览器只剩两种内核\"这个无聊现实的一记耳光。\n- **🔗 传送门**：[点击直达原链接](https://ladybird.org/posts/windows-alpha/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和房贷一样，拖得越久利息越高——区别是房贷有人催，技术债只有黑客替你催。\"",
   "briefing_items": [
     {
-      "title": "26 年陈年老 Bug：glibc 让你免密直通 root",
+      "title": "潜伏26年的 glibc 漏洞：不用密码直接拿 root",
       "source": "HackerNews",
-      "summary": "一个潜伏在 glibc 中长达 26 年的本地提权漏洞被挖出，攻击者可在默认配置下无密码获取 root 权限。这不是什么边角料服务，是几乎所有 Linux 发行版都依赖的核心 C 库——换句话说，你的服务器、容器、IoT 设备大概率都在射程内。",
-      "commentary": "26 年。比很多安全工程师的职业生涯还长。开源社区天天喊\"many eyes make bugs shallow\"，结果这 bug 深得像个马里亚纳海沟。赶紧打补丁，别等你的运维半夜被叫起来。",
+      "summary": "一个存在于 glibc 中长达 26 年的本地提权漏洞被公开，攻击者可在无需密码的情况下获得 root 权限。考虑到 glibc 几乎存在于每一台 Linux 设备上，这个漏洞的覆盖面堪称\"核弹级\"，HN 上 1369 分的热度也说明了安全圈的震动程度。",
+      "commentary": "26 年没人发现，说明要么代码审计是个玄学，要么大家都在忙着写新的漏洞没空看旧的。好消息是它需要本地访问权限；坏消息是，你的\"本地\"可能早就不是你的了。",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
     },
     {
-      "title": "Google Gemini 模型代码遭未授权外泄",
+      "title": "字节跳动 UI-TARS 爆出 CVSS 10.0 满分漏洞，3 个 npm 包仍未修复",
+      "source": "Tech RSS",
+      "summary": "开源 AI Agent 框架 ByteDance UI-TARS 存在一个满分 10.0 的严重安全漏洞（CVE-2026-81735），本质是关键功能缺失身份认证，且已在野被利用。更离谱的是，受影响的 3 个 npm 包至今仍未打补丁。AI Agent 赛道狂飙的同时，安全债正在集中暴雷。",
+      "commentary": "CVSS 10.0 是什么概念？就是安全评分表上的\"建议直接拔网线\"。AI Agent 能帮你自动干活，也能帮攻击者自动接管你的系统——这才是真正的\"全自动\"。",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+      "title": "Ladybird 浏览器正式登陆 Windows",
       "source": "HackerNews",
-      "summary": "Google 官方承认其测试环境中发生了未授权数据外泄，被窃代码与 Gemini AI 模型相关。攻击发生在圣诞假期窗口——典型的\"你放假我上班\"剧本。HN 热度炸裂（1600+ 分），说明整个行业都在盯着这件事的后续。",
-      "commentary": "全球最有钱的 AI 公司之一，测试环境被人摸进去了。安全预算大概都花在发布会 PPT 上了吧？圣诞老人今年送 Google 的礼物是一份渗透测试报告。",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      "summary": "从零自研引擎的独立浏览器 Ladybird 发布了 Windows Alpha 版本，标志着这个\"不靠 Chromium、不靠 Gecko\"的异类项目迈出关键一步。在浏览器引擎被三大巨头垄断的当下，多一个从零写起的独立引擎，就是多一份对 Web 标准话语权的制衡。",
+      "commentary": "别人都在套 Chromium 的壳省事，Ladybird 偏要从渲染引擎开始手搓——这不是浪漫，这是倔强。Alpha 版别指望日常用，但它的存在本身就是对\"浏览器只剩两种内核\"这个无聊现实的一记耳光。",
+      "url": "https://ladybird.org/posts/windows-alpha/"
     },
     {
-      "title": "Marlin-4B：2.6GB 小模型吊打 Mistral 24B，跑出 115 tokens/s",
-      "source": "GitHub",
-      "summary": "开源项目 Marlin-4B 以仅 2.6GB 的体量，在基准测试中击败了 Mistral 24B 和 Gemma 12B，推理速度高达 115 tokens/s。如果数据经得起复现，这意味着消费级硬件本地跑高性能模型的门槛被进一步击穿——参数竞赛的叙事正在被效率革命取代。",
-      "commentary": "大模型圈终于有人想明白了：不是每个任务都需要用 70B 的锤子去砸 4B 的钉子。当然，benchmark 是最好看的小说，等社区复现了再吹不迟。",
-      "url": "https://github.com/simeronAI/marlin"
-    },
-    {
-      "quote": "\"26 年的 Bug 告诉你：技术债不会消失，它只会利滚利，然后在某个圣诞节连本带利找你算账。\""
+      "quote": "\"技术债和房贷一样，拖得越久利息越高——区别是房贷有人催，技术债只有黑客替你催。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51109304",
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "summary": "",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "id": "hn:51090202",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording\n- Accessibility\n- Full Disk Access<p>On macOS, Full Disk Access i",
+      "url": "https://news.ycombinator.com/item?id=51090202",
       "source": "Hacker News",
-      "score": 201,
-      "comments": 33
+      "score": 943,
+      "comments": 650
     },
     {
-      "id": "hn:51109767",
-      "title": "Ask HN: Best short but information dense books?",
-      "summary": "For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery&#x2F;processes in about 150 pages with a bunch of visualizations<p>Any other books like this where it’s information dense but",
-      "url": "https://news.ycombinator.com/item?id=51109767",
+      "id": "hn:51117176",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "summary": "",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
       "source": "Hacker News",
-      "score": 436,
-      "comments": 329
+      "score": 317,
+      "comments": 191
+    },
+    {
+      "id": "hn:51120999",
+      "title": "Ladybird is now available for Windows",
+      "summary": "",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "score": 449,
+      "comments": 184
     },
     {
       "id": "hn:51109070",
@@ -54,44 +63,17 @@
       "summary": "",
       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
       "source": "Hacker News",
-      "score": 931,
-      "comments": 379
+      "score": 1369,
+      "comments": 603
     },
     {
-      "id": "hn:51104011",
-      "title": "Unauthorized exfiltration from a testing environment",
-      "summary": "<a href=\"https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\" rel=\"nofollow\">https:&#x2F;&#x2F;www.theguardian.com&#x2F;technology&#x2F;2026&#x2F;dec&#x2F;29&#x2F;google-sa...</a><p><a href=\"ht",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Hacker News",
-      "score": 1612,
-      "comments": 808
-    },
-    {
-      "id": "hn:51110905",
-      "title": "Why is everyone making the same game?",
+      "id": "hn:51119124",
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
       "summary": "",
-      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
       "source": "Hacker News",
-      "score": 428,
-      "comments": 293
-    },
-    {
-      "id": "hn:51104263",
-      "title": "1700 rave tapes uploaded to the Internet Archive",
-      "summary": "",
-      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-      "source": "Hacker News",
-      "score": 438,
-      "comments": 136
-    },
-    {
-      "id": "hn:51105330",
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "summary": "",
-      "url": "https://github.com/simeronAI/marlin",
-      "source": "Hacker News",
-      "score": 490,
-      "comments": 123
+      "score": 322,
+      "comments": 184
     },
     {
       "id": "lob:my0gqz",
@@ -99,60 +81,29 @@
       "summary": "",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
       "source": "Lobste.rs",
-      "score": 151,
-      "comments": 55,
+      "score": 163,
+      "comments": 63,
       "tags": [
         "linux"
       ]
     },
     {
-      "id": "lob:fltubv",
-      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "id": "hn:51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
       "summary": "",
-      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/",
-      "source": "Lobste.rs",
-      "score": 69,
-      "comments": 20,
-      "tags": [
-        "hardware",
-        "osdev"
-      ]
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "Hacker News",
+      "score": 282,
+      "comments": 43
     },
     {
-      "id": "hn:51105149",
-      "title": "The next wave of software innovation will come from removing layers",
-      "summary": "",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "id": "hn:51077779",
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "summary": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;world&#x2F;titanic-sinking-news-coverage-1912.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo...</a>",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
       "source": "Hacker News",
-      "score": 189,
-      "comments": 92
-    },
-    {
-      "id": "hn:51108394",
-      "title": "We have forgotten that privacy is a means, not a goal [video]",
-      "summary": "",
-      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-      "source": "Hacker News",
-      "score": 185,
-      "comments": 97
-    },
-    {
-      "id": "hn:51106419",
-      "title": "Europe's Electricity, Live",
-      "summary": "",
-      "url": "https://380kv.eu/",
-      "source": "Hacker News",
-      "score": 643,
-      "comments": 270
-    },
-    {
-      "id": "hn:51106581",
-      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-      "summary": "",
-      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-      "source": "Hacker News",
-      "score": 247,
-      "comments": 30
+      "score": 129,
+      "comments": 84
     },
     {
       "id": "lob:b4ne78",
@@ -160,51 +111,122 @@
       "summary": "",
       "url": "https://foal.neocities.org/post/llm_programming",
       "source": "Lobste.rs",
-      "score": 71,
-      "comments": 82,
+      "score": 97,
+      "comments": 114,
       "tags": [
         "programming"
       ]
     },
     {
-      "id": "lob:tkka8h",
-      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "id": "arxiv:2612.47121v1",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained cen",
+      "url": "https://arxiv.org/abs/2612.47121v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.47121v1"
+    },
+    {
+      "id": "hn:51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
       "summary": "",
-      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "score": 115,
+      "comments": 42
+    },
+    {
+      "id": "lob:yyyevd",
+      "title": "I'm Leaving GitHub, Personally",
+      "summary": "",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
       "source": "Lobste.rs",
-      "score": 91,
-      "comments": 21,
+      "score": 31,
+      "comments": 17,
       "tags": [
-        "cryptography",
-        "security"
+        "vcs"
       ]
     },
     {
-      "id": "hn:51111927",
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "id": "hn:51118740",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
       "summary": "",
-      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
       "source": "Hacker News",
-      "score": 214,
-      "comments": 17
+      "score": 139,
+      "comments": 38
     },
     {
-      "id": "hn:51110347",
-      "title": "String operations are evil",
+      "id": "lob:zlspto",
+      "title": "niri v26.12 released",
       "summary": "",
-      "url": "https://boppreh.com/strings",
-      "source": "Hacker News",
-      "score": 132,
-      "comments": 65
+      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
+      "source": "Lobste.rs",
+      "score": 64,
+      "comments": 5,
+      "tags": [
+        "linux",
+        "release"
+      ]
     },
     {
-      "id": "hn:51098506",
-      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "id": "hn:51121362",
+      "title": "Embracing USB-C",
       "summary": "",
-      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
-      "score": 120,
-      "comments": 22
+      "score": 133,
+      "comments": 58
+    },
+    {
+      "id": "lob:iylyjo",
+      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
+      "summary": "",
+      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
+      "source": "Lobste.rs",
+      "score": 53,
+      "comments": 7,
+      "tags": [
+        "release"
+      ]
+    },
+    {
+      "id": "lob:ohjgm2",
+      "title": "The next wave of software innovation will come from removing layers",
+      "summary": "",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Lobste.rs",
+      "score": 26,
+      "comments": 44,
+      "tags": [
+        "performance",
+        "programming"
+      ]
+    },
+    {
+      "id": "hn:51076195",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "summary": "",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "source": "Hacker News",
+      "score": 125,
+      "comments": 38
+    },
+    {
+      "id": "arxiv:2612.47153v1",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interio",
+      "url": "https://arxiv.org/abs/2612.47153v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CR"
+      ],
+      "arxiv_id": "2612.47153v1"
     },
     {
       "id": "rss:2dbf37f881",
@@ -213,19 +235,6 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "source": "Tech RSS",
       "score": 0
-    },
-    {
-      "id": "lob:zlspto",
-      "title": "niri v26.12 released",
-      "summary": "",
-      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
-      "source": "Lobste.rs",
-      "score": 38,
-      "comments": 3,
-      "tags": [
-        "linux",
-        "release"
-      ]
     }
   ],
   "ai_curated": true
