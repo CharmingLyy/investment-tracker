@@ -1,52 +1,52 @@
 {
   "date": "2026-12-31",
-  "update_time": "2026-12-30 19:10:01",
+  "update_time": "2026-12-31 05:41:05",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-31\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 潜伏26年的 glibc 漏洞：不用密码直接拿 root (来源: HackerNews)\n- **核心干货**：一个存在于 glibc 中长达 26 年的本地提权漏洞被公开，攻击者可在无需密码的情况下获得 root 权限。考虑到 glibc 几乎存在于每一台 Linux 设备上，这个漏洞的覆盖面堪称\"核弹级\"，HN 上 1369 分的热度也说明了安全圈的震动程度。\n- **毒舌/硬核点评**：26 年没人发现，说明要么代码审计是个玄学，要么大家都在忙着写新的漏洞没空看旧的。好消息是它需要本地访问权限；坏消息是，你的\"本地\"可能早就不是你的了。\n- **🔗 传送门**：[点击直达原链接](https://wakefield.co/research/glibc-local-privilege-escalation)\n\n---\n\n### 2. 📌 字节跳动 UI-TARS 爆出 CVSS 10.0 满分漏洞，3 个 npm 包仍未修复 (来源: Tech RSS)\n- **核心干货**：开源 AI Agent 框架 ByteDance UI-TARS 存在一个满分 10.0 的严重安全漏洞（CVE-2026-81735），本质是关键功能缺失身份认证，且已在野被利用。更离谱的是，受影响的 3 个 npm 包至今仍未打补丁。AI Agent 赛道狂飙的同时，安全债正在集中暴雷。\n- **毒舌/硬核点评**：CVSS 10.0 是什么概念？就是安全评分表上的\"建议直接拔网线\"。AI Agent 能帮你自动干活，也能帮攻击者自动接管你的系统——这才是真正的\"全自动\"。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html)\n\n---\n\n### 3. 📌 Ladybird 浏览器正式登陆 Windows (来源: HackerNews)\n- **核心干货**：从零自研引擎的独立浏览器 Ladybird 发布了 Windows Alpha 版本，标志着这个\"不靠 Chromium、不靠 Gecko\"的异类项目迈出关键一步。在浏览器引擎被三大巨头垄断的当下，多一个从零写起的独立引擎，就是多一份对 Web 标准话语权的制衡。\n- **毒舌/硬核点评**：别人都在套 Chromium 的壳省事，Ladybird 偏要从渲染引擎开始手搓——这不是浪漫，这是倔强。Alpha 版别指望日常用，但它的存在本身就是对\"浏览器只剩两种内核\"这个无聊现实的一记耳光。\n- **🔗 传送门**：[点击直达原链接](https://ladybird.org/posts/windows-alpha/)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"技术债和房贷一样，拖得越久利息越高——区别是房贷有人催，技术债只有黑客替你催。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2026-12-31\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 Ladybird 浏览器正式登陆 Windows (来源: Hacker News)\n- **核心干货**：独立浏览器引擎 Ladybird 发布 Windows Alpha 版，意味着这个\"从零写起、不靠 Chromium/Gecko 任何人赏饭吃\"的项目终于跨过了最难的一步——从玩具 demo 迈向可用产品。对厌倦了浏览器引擎被 Google 一家垄断的人来说，这是今年最值得盯的工程进展。\n- **毒舌/硬核点评**：HN 1038 分不是白给的。但别高兴太早，Alpha 版的意思是\"能启动、能崩溃\"，现在拿它当主力浏览器的人，勇气可嘉，智商存疑。\n- **🔗 传送门**：[点击直达原链接](https://ladybird.org/posts/windows-alpha/)\n\n---\n\n### 2. 📌 NIST 发布加密算法迁移路线图 (来源: Hacker News)\n- **核心干货**：NIST 官方上线 Cryptographic Algorithm Transitions 项目页，系统梳理从传统 RSA/ECC 向后量子密码（PQC）迁移的算法替换路径与时间表。这是全球基础设施\"换锁芯\"的官方施工图，所有做安全、合规、TLS/证书体系的人必须提前对齐。\n- **毒舌/硬核点评**：量子计算机还没来，但你的证书体系必须先死一遍。301 条评论说明大家心里都清楚：这不是\"要不要迁\"的问题，是\"谁先迁谁少挨打\"的问题。\n- **🔗 传送门**：[点击直达原链接](https://csrc.nist.gov/projects/crypto-transitions)\n\n---\n\n### 3. 📌 Shared Weights, Uneven Forgetting：循环语言模型的遗忘漏洞 (来源: ArXiv)\n- **核心干货**：研究揭示循环复用 transformer 层的语言模型（Looped LM）存在一个反直觉漏洞——权重虽然共享，但\"遗忘\"并不均匀：只要让模型多跑或少跑几圈循环，被 unlearn 掉的事实就能重新被\"回忆\"出来。这意味着当前针对此类模型的机器遗忘（unlearning）安全承诺可能是纸糊的。\n- **毒舌/硬核点评**：你花大价钱做的\"数据删除合规\"，被模型多绕两圈就给记起来了。这论文对 AI 合规行业是一记响亮的耳光，也提醒所有人：遗忘不是删库，是玄学。\n- **🔗 传送门**：[点击直达原链接](https://arxiv.org/abs/2612.49111v1)\n\n---\n\n### 🗣️ 今日顶男金句\n> 技术圈最大的幻觉，是以为\"删掉\"就等于\"忘掉\"——无论对数据、对代码，还是对你昨天立下的 flag。",
   "briefing_items": [
     {
-      "title": "潜伏26年的 glibc 漏洞：不用密码直接拿 root",
-      "source": "HackerNews",
-      "summary": "一个存在于 glibc 中长达 26 年的本地提权漏洞被公开，攻击者可在无需密码的情况下获得 root 权限。考虑到 glibc 几乎存在于每一台 Linux 设备上，这个漏洞的覆盖面堪称\"核弹级\"，HN 上 1369 分的热度也说明了安全圈的震动程度。",
-      "commentary": "26 年没人发现，说明要么代码审计是个玄学，要么大家都在忙着写新的漏洞没空看旧的。好消息是它需要本地访问权限；坏消息是，你的\"本地\"可能早就不是你的了。",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
-    },
-    {
-      "title": "字节跳动 UI-TARS 爆出 CVSS 10.0 满分漏洞，3 个 npm 包仍未修复",
-      "source": "Tech RSS",
-      "summary": "开源 AI Agent 框架 ByteDance UI-TARS 存在一个满分 10.0 的严重安全漏洞（CVE-2026-81735），本质是关键功能缺失身份认证，且已在野被利用。更离谱的是，受影响的 3 个 npm 包至今仍未打补丁。AI Agent 赛道狂飙的同时，安全债正在集中暴雷。",
-      "commentary": "CVSS 10.0 是什么概念？就是安全评分表上的\"建议直接拔网线\"。AI Agent 能帮你自动干活，也能帮攻击者自动接管你的系统——这才是真正的\"全自动\"。",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-    },
-    {
       "title": "Ladybird 浏览器正式登陆 Windows",
-      "source": "HackerNews",
-      "summary": "从零自研引擎的独立浏览器 Ladybird 发布了 Windows Alpha 版本，标志着这个\"不靠 Chromium、不靠 Gecko\"的异类项目迈出关键一步。在浏览器引擎被三大巨头垄断的当下，多一个从零写起的独立引擎，就是多一份对 Web 标准话语权的制衡。",
-      "commentary": "别人都在套 Chromium 的壳省事，Ladybird 偏要从渲染引擎开始手搓——这不是浪漫，这是倔强。Alpha 版别指望日常用，但它的存在本身就是对\"浏览器只剩两种内核\"这个无聊现实的一记耳光。",
+      "source": "Hacker News",
+      "summary": "独立浏览器引擎 Ladybird 发布 Windows Alpha 版，意味着这个\"从零写起、不靠 Chromium/Gecko 任何人赏饭吃\"的项目终于跨过了最难的一步——从玩具 demo 迈向可用产品。对厌倦了浏览器引擎被 Google 一家垄断的人来说，这是今年最值得盯的工程进展。",
+      "commentary": "HN 1038 分不是白给的。但别高兴太早，Alpha 版的意思是\"能启动、能崩溃\"，现在拿它当主力浏览器的人，勇气可嘉，智商存疑。",
       "url": "https://ladybird.org/posts/windows-alpha/"
     },
     {
-      "quote": "\"技术债和房贷一样，拖得越久利息越高——区别是房贷有人催，技术债只有黑客替你催。\""
+      "title": "NIST 发布加密算法迁移路线图",
+      "source": "Hacker News",
+      "summary": "NIST 官方上线 Cryptographic Algorithm Transitions 项目页，系统梳理从传统 RSA/ECC 向后量子密码（PQC）迁移的算法替换路径与时间表。这是全球基础设施\"换锁芯\"的官方施工图，所有做安全、合规、TLS/证书体系的人必须提前对齐。",
+      "commentary": "量子计算机还没来，但你的证书体系必须先死一遍。301 条评论说明大家心里都清楚：这不是\"要不要迁\"的问题，是\"谁先迁谁少挨打\"的问题。",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions"
+    },
+    {
+      "title": "Shared Weights, Uneven Forgetting：循环语言模型的遗忘漏洞",
+      "source": "ArXiv",
+      "summary": "研究揭示循环复用 transformer 层的语言模型（Looped LM）存在一个反直觉漏洞——权重虽然共享，但\"遗忘\"并不均匀：只要让模型多跑或少跑几圈循环，被 unlearn 掉的事实就能重新被\"回忆\"出来。这意味着当前针对此类模型的机器遗忘（unlearning）安全承诺可能是纸糊的。",
+      "commentary": "你花大价钱做的\"数据删除合规\"，被模型多绕两圈就给记起来了。这论文对 AI 合规行业是一记响亮的耳光，也提醒所有人：遗忘不是删库，是玄学。",
+      "url": "https://arxiv.org/abs/2612.49111v1"
+    },
+    {
+      "quote": "技术圈最大的幻觉，是以为\"删掉\"就等于\"忘掉\"——无论对数据、对代码，还是对你昨天立下的 flag。"
     }
   ],
   "candidates": [
     {
-      "id": "hn:51090202",
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "summary": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS.<p>Before you can even see a question, the app blocks you from continuing unless you grant:<p>- Screen Recording\n- Accessibility\n- Full Disk Access<p>On macOS, Full Disk Access i",
-      "url": "https://news.ycombinator.com/item?id=51090202",
+      "id": "hn:51120843",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "summary": "",
+      "url": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
-      "score": 943,
-      "comments": 650
+      "score": 474,
+      "comments": 145
     },
     {
-      "id": "hn:51117176",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "id": "hn:51125724",
+      "title": "NIST – Cryptographic Algorithm Transitions",
       "summary": "",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
       "source": "Hacker News",
-      "score": 317,
-      "comments": 191
+      "score": 461,
+      "comments": 301
     },
     {
       "id": "hn:51120999",
@@ -54,38 +54,8 @@
       "summary": "",
       "url": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
-      "score": 449,
-      "comments": 184
-    },
-    {
-      "id": "hn:51109070",
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "summary": "",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "source": "Hacker News",
-      "score": 1369,
-      "comments": 603
-    },
-    {
-      "id": "hn:51119124",
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "summary": "",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "source": "Hacker News",
-      "score": 322,
-      "comments": 184
-    },
-    {
-      "id": "lob:my0gqz",
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "summary": "",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/",
-      "source": "Lobste.rs",
-      "score": 163,
-      "comments": 63,
-      "tags": [
-        "linux"
-      ]
+      "score": 1038,
+      "comments": 485
     },
     {
       "id": "hn:51120884",
@@ -93,93 +63,44 @@
       "summary": "",
       "url": "https://www.jonathanlhuang.com/llms/",
       "source": "Hacker News",
-      "score": 282,
-      "comments": 43
+      "score": 892,
+      "comments": 191
     },
     {
-      "id": "hn:51077779",
-      "title": "A rare portrait of the newsroom on the night the Titanic sank",
-      "summary": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;world&#x2F;titanic-sinking-news-coverage-1912.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;interactive&#x2F;2026&#x2F;12&#x2F;09&#x2F;wo...</a>",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "id": "hn:51120890",
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "summary": "",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
       "source": "Hacker News",
-      "score": 129,
-      "comments": 84
+      "score": 288,
+      "comments": 134
     },
     {
-      "id": "lob:b4ne78",
-      "title": "Why is everyone excited to be unemployed?",
+      "id": "hn:51127182",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
       "summary": "",
-      "url": "https://foal.neocities.org/post/llm_programming",
-      "source": "Lobste.rs",
-      "score": 97,
-      "comments": 114,
-      "tags": [
-        "programming"
-      ]
-    },
-    {
-      "id": "arxiv:2612.47121v1",
-      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
-      "summary": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained cen",
-      "url": "https://arxiv.org/abs/2612.47121v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.47121v1"
-    },
-    {
-      "id": "hn:51120843",
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "summary": "",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
       "source": "Hacker News",
-      "score": 115,
-      "comments": 42
+      "score": 314,
+      "comments": 86
     },
     {
-      "id": "lob:yyyevd",
-      "title": "I'm Leaving GitHub, Personally",
+      "id": "hn:51123718",
+      "title": "RSS is the modern web at a more sensible pace",
       "summary": "",
-      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
-      "source": "Lobste.rs",
-      "score": 31,
-      "comments": 17,
-      "tags": [
-        "vcs"
-      ]
-    },
-    {
-      "id": "hn:51118740",
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "summary": "",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
       "source": "Hacker News",
-      "score": 139,
-      "comments": 38
-    },
-    {
-      "id": "lob:zlspto",
-      "title": "niri v26.12 released",
-      "summary": "",
-      "url": "https://mastodon.online/@YaLTeR/117870110467920545",
-      "source": "Lobste.rs",
-      "score": 64,
-      "comments": 5,
-      "tags": [
-        "linux",
-        "release"
-      ]
+      "score": 368,
+      "comments": 143
     },
     {
       "id": "hn:51121362",
-      "title": "Embracing USB-C",
+      "title": "Down the USB-C rabbit hole",
       "summary": "",
       "url": "https://chuck.is/usb-c/",
       "source": "Hacker News",
-      "score": 133,
-      "comments": 58
+      "score": 374,
+      "comments": 227
     },
     {
       "id": "lob:iylyjo",
@@ -187,54 +108,123 @@
       "summary": "",
       "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
       "source": "Lobste.rs",
-      "score": 53,
-      "comments": 7,
+      "score": 89,
+      "comments": 15,
       "tags": [
+        "gleam",
         "release"
       ]
     },
     {
-      "id": "lob:ohjgm2",
-      "title": "The next wave of software innovation will come from removing layers",
+      "id": "lob:yyyevd",
+      "title": "I'm Leaving GitHub, Personally",
       "summary": "",
-      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "url": "https://matthewsanabria.com/posts/leaving-github-personally/",
       "source": "Lobste.rs",
-      "score": 26,
-      "comments": 44,
+      "score": 39,
+      "comments": 27,
       "tags": [
-        "performance",
+        "vcs"
+      ]
+    },
+    {
+      "id": "lob:jyoe2x",
+      "title": "String operations are evil (2025)",
+      "summary": "",
+      "url": "https://boppreh.com/strings",
+      "source": "Lobste.rs",
+      "score": 37,
+      "comments": 25,
+      "tags": [
         "programming"
       ]
     },
     {
-      "id": "hn:51076195",
-      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "id": "lob:cyikc0",
+      "title": "Upgrading SSH keys",
       "summary": "",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys/",
+      "source": "Lobste.rs",
+      "score": 34,
+      "comments": 22,
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "hn:51125212",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "summary": "",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
       "source": "Hacker News",
-      "score": 125,
+      "score": 141,
+      "comments": 44
+    },
+    {
+      "id": "hn:51116563",
+      "title": "Why I love Julia",
+      "summary": "",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Hacker News",
+      "score": 104,
+      "comments": 46
+    },
+    {
+      "id": "hn:51127216",
+      "title": "Computer, Please",
+      "summary": "",
+      "url": "https://computerplease.dev/",
+      "source": "Hacker News",
+      "score": 110,
       "comments": 38
     },
     {
-      "id": "arxiv:2612.47153v1",
-      "title": "Trojan Workers in Decentralized LLM Inference",
-      "summary": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interio",
-      "url": "https://arxiv.org/abs/2612.47153v1",
+      "id": "arxiv:2612.49111v1",
+      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
+      "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetti",
+      "url": "https://arxiv.org/abs/2612.49111v1",
       "source": "ArXiv",
       "categories": [
         "cs.LG",
-        "cs.AI",
-        "cs.CR"
+        "cs.CL"
       ],
-      "arxiv_id": "2612.47153v1"
+      "arxiv_id": "2612.49111v1"
     },
     {
-      "id": "rss:2dbf37f881",
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could al",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "id": "rss:92f11cb594",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external contr",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
       "source": "Tech RSS",
       "score": 0
+    },
+    {
+      "id": "rss:94f9a96eb2",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution.\n\nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-7",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:130ab00377",
+      "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+      "summary": "Open source database community takes cues from PostgreSQL as it courts developers",
+      "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:t48tin",
+      "title": "The story of my reward check from Don Knuth",
+      "summary": "",
+      "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
+      "source": "Lobste.rs",
+      "score": 46,
+      "comments": 0,
+      "tags": [
+        "person"
+      ]
     }
   ],
   "ai_curated": true
