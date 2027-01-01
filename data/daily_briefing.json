@@ -1,97 +1,52 @@
 {
   "date": "2027-01-01",
-  "update_time": "2026-12-31 19:38:01",
+  "update_time": "2027-01-01 05:59:37",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2027-01-01\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 ChatGPT Desktop 被曝绕过隐私开关，关闭训练照样上传本地代码 (来源: Hacker News)\n- **核心干货**：有开发者发现 ChatGPT 桌面端即便关闭了「训练数据」和「分析」两个隐私开关，仍会把本地代码上传到服务端。GitHub issue 已累积大量复现证据，HN 上 1020 分、364 条评论炸锅。所谓「隐私选项」更像给你看的装饰灯。\n- **毒舌/硬核点评**：把「关闭上传」做成 UI 开关而不是架构保证，这不叫隐私设计，叫心理安慰剂。企业合规团队现在大概在连夜改条款。\n- **🔗 传送门**：[点击直达原链接](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)\n\n---\n\n### 2. 📌 Claude Desktop 通过伪装子域名向第三方追踪器发送明文聊天标题 (来源: Hacker News / Tom's Hardware)\n- **核心干货**：安全研究员发现 Claude 桌面端把聊天标题以明文形式发给第三方分析商 Sift，走的是 cloaked subdomain（伪装子域名）绕行。遥测里还打包了硬件信息、时间戳和聊天 URL，连企业客户都没有豁免。GitHub 上已有 evidence 仓库被顶到 1307 分。\n- **毒舌/硬核点评**：一边卖「企业级隐私」，一边用 cloaked subdomain 偷传标题——这操作熟练得像老牌广告 SDK，不像一家天天讲安全对齐的公司。\n- **🔗 传送门**：[点击直达原链接](https://github.com/DavidBellamy/claude-sift-beacon-evidence)\n\n---\n\n### 3. 📌 9,502 种编程语言跑进一个自复制 Quine 循环 (来源: Hacker News)\n- **核心干货**：Geoff Huntley 把 9,502 门编程语言串成一个 quine（自复制程序），每种语言的输出喂给下一种，最终回到起点。这不是炫技玩具——它是检验语言生态、编译链和代码生成能力的极限压力测试，对 LLM 代码生成评测也有参考价值。\n- **毒舌/硬核点评**：别人写 Hello World 证明语言能跑，他写 9,502 层套娃证明语言「能互相理解」。工程浪漫主义的正确打开方式，顺便给所有「支持多语言」的营销话术上了一课。\n- **🔗 传送门**：[点击直达原链接](https://ghuntley.com/quine/)\n\n---\n\n### 🗣️ 今日顶男金句\n> 隐私开关是给用户看的，架构才是给审计看的——别把 UI 当承诺，把代码当证据。",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2027-01-01\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 River-1-Base：2.66 万亿参数开源权重模型 (来源: HackerNews)\n- **核心干货**：River AI 扔出了一颗开源核弹——2.66T 参数、权重完全开放的大模型。如果属实，这将是目前开源社区能拿到的最大的稠密/稀疏权重模型之一，直接拉高了\"开源天花板\"的物理上限，对闭源 API 厂商构成正面挑战。\n- **毒舌/硬核点评**：开源 2.66T 参数听着很燃，但先别急着高潮——权重放出来了，你的显卡放得下吗？这更像是给云厂商和国家级实验室发的\"入场券\"，普通开发者看看参数量过过瘾就行了。真正的看点是：这是真开放还是\"开源钓鱼\"，社区几周内就能验出成色。\n- **🔗 传送门**：[点击直达原链接](https://river.ai/river-1-base)\n\n---\n\n### 2. 📌 Claude Desktop 被曝向第三方追踪器 Sift 明文外发聊天标题 (来源: HackerNews)\n- **核心干货**：有开发者取证称，Claude Desktop 通过一个伪装子域名，将用户的明文聊天标题发送给了第三方追踪服务 Sift，且发生在隐私开关之外的隐蔽通道。这不是理论风险，是带 GitHub 证据链的实锤级指控，涉及 AI 桌面客户端的信任底线。\n- **毒舌/硬核点评**：你关掉\"训练数据\"开关，以为就进了安全屋，结果人家从后门把门牌号递了出去。AI 客户端一边高喊隐私合规，一边在遥测管道上耍小聪明——这不叫 bug，这叫产品经理的 KPI。建议：桌面 AI 客户端一律当\"半信任\"对待，敏感对话请自备本地模型。\n- **🔗 传送门**：[点击直达原链接](https://github.com/DavidBellamy/claude-sift-beacon-evidence)\n\n---\n\n### 3. 📌 学术论文的 AI 审计：是诚实错误还是学术造假？ (来源: HackerNews / Science)\n- **核心干货**：Science 报道了用 AI 自动审计科研论文引发的争议——AI 能大规模扫描论文中的图像异常、数据矛盾和引用漏洞，让过去难以发现的\"问题论文\"无所遁形，但也带来了误报、举证责任和学术公平的新问题。这是\"AI 当学术警察\"从实验走向制度化的信号。\n- **毒舌/硬核点评**：过去查造假靠同行\"用爱发电\"式审稿，现在 AI 一晚上扫完你十年没看的附录图——学术界的\"灰色产业\"要慌了。但别高兴太早：AI 抓错人时，谁来赔一个学者的名声？工具越锋利，越需要程序正义兜底。\n- **🔗 传送门**：[点击直达原链接](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"模型参数可以堆到 2.66T，但你的判断力、隐私意识和审计能力，一比特都不能外包。\"",
   "briefing_items": [
     {
-      "title": "ChatGPT Desktop 被曝绕过隐私开关，关闭训练照样上传本地代码",
-      "source": "Hacker News",
-      "summary": "有开发者发现 ChatGPT 桌面端即便关闭了「训练数据」和「分析」两个隐私开关，仍会把本地代码上传到服务端。GitHub issue 已累积大量复现证据，HN 上 1020 分、364 条评论炸锅。所谓「隐私选项」更像给你看的装饰灯。",
-      "commentary": "把「关闭上传」做成 UI 开关而不是架构保证，这不叫隐私设计，叫心理安慰剂。企业合规团队现在大概在连夜改条款。",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "title": "River-1-Base：2.66 万亿参数开源权重模型",
+      "source": "HackerNews",
+      "summary": "River AI 扔出了一颗开源核弹——2.66T 参数、权重完全开放的大模型。如果属实，这将是目前开源社区能拿到的最大的稠密/稀疏权重模型之一，直接拉高了\"开源天花板\"的物理上限，对闭源 API 厂商构成正面挑战。",
+      "commentary": "开源 2.66T 参数听着很燃，但先别急着高潮——权重放出来了，你的显卡放得下吗？这更像是给云厂商和国家级实验室发的\"入场券\"，普通开发者看看参数量过过瘾就行了。真正的看点是：这是真开放还是\"开源钓鱼\"，社区几周内就能验出成色。",
+      "url": "https://river.ai/river-1-base"
     },
     {
-      "title": "Claude Desktop 通过伪装子域名向第三方追踪器发送明文聊天标题",
-      "source": "Hacker News / Tom's Hardware",
-      "summary": "安全研究员发现 Claude 桌面端把聊天标题以明文形式发给第三方分析商 Sift，走的是 cloaked subdomain（伪装子域名）绕行。遥测里还打包了硬件信息、时间戳和聊天 URL，连企业客户都没有豁免。GitHub 上已有 evidence 仓库被顶到 1307 分。",
-      "commentary": "一边卖「企业级隐私」，一边用 cloaked subdomain 偷传标题——这操作熟练得像老牌广告 SDK，不像一家天天讲安全对齐的公司。",
+      "title": "Claude Desktop 被曝向第三方追踪器 Sift 明文外发聊天标题",
+      "source": "HackerNews",
+      "summary": "有开发者取证称，Claude Desktop 通过一个伪装子域名，将用户的明文聊天标题发送给了第三方追踪服务 Sift，且发生在隐私开关之外的隐蔽通道。这不是理论风险，是带 GitHub 证据链的实锤级指控，涉及 AI 桌面客户端的信任底线。",
+      "commentary": "你关掉\"训练数据\"开关，以为就进了安全屋，结果人家从后门把门牌号递了出去。AI 客户端一边高喊隐私合规，一边在遥测管道上耍小聪明——这不叫 bug，这叫产品经理的 KPI。建议：桌面 AI 客户端一律当\"半信任\"对待，敏感对话请自备本地模型。",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
     },
     {
-      "title": "9,502 种编程语言跑进一个自复制 Quine 循环",
-      "source": "Hacker News",
-      "summary": "Geoff Huntley 把 9,502 门编程语言串成一个 quine（自复制程序），每种语言的输出喂给下一种，最终回到起点。这不是炫技玩具——它是检验语言生态、编译链和代码生成能力的极限压力测试，对 LLM 代码生成评测也有参考价值。",
-      "commentary": "别人写 Hello World 证明语言能跑，他写 9,502 层套娃证明语言「能互相理解」。工程浪漫主义的正确打开方式，顺便给所有「支持多语言」的营销话术上了一课。",
-      "url": "https://ghuntley.com/quine/"
+      "title": "学术论文的 AI 审计：是诚实错误还是学术造假？",
+      "source": "HackerNews / Science",
+      "summary": "Science 报道了用 AI 自动审计科研论文引发的争议——AI 能大规模扫描论文中的图像异常、数据矛盾和引用漏洞，让过去难以发现的\"问题论文\"无所遁形，但也带来了误报、举证责任和学术公平的新问题。这是\"AI 当学术警察\"从实验走向制度化的信号。",
+      "commentary": "过去查造假靠同行\"用爱发电\"式审稿，现在 AI 一晚上扫完你十年没看的附录图——学术界的\"灰色产业\"要慌了。但别高兴太早：AI 抓错人时，谁来赔一个学者的名声？工具越锋利，越需要程序正义兜底。",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
     },
     {
-      "quote": "隐私开关是给用户看的，架构才是给审计看的——别把 UI 当承诺，把代码当证据。"
+      "quote": "\"模型参数可以堆到 2.66T，但你的判断力、隐私意识和审计能力，一比特都不能外包。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51133672",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "summary": "<a href=\"https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;71902</a><p><a href=\"https:&#x2F;&#x2F;x.com&#x2F;thsottiaux&#x2F;status&#x2F;2138705110570336332\" rel=\"nofollow\">https:&#x2F;&#x2F",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Hacker News",
-      "score": 1020,
-      "comments": 364
-    },
-    {
-      "id": "hn:51135759",
-      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "id": "hn:51139415",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "summary": "",
-      "url": "https://awfulaitools.com/blog",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
       "source": "Hacker News",
-      "score": 329,
-      "comments": 141
+      "score": 168,
+      "comments": 118
     },
     {
-      "id": "hn:51132881",
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "summary": "",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "id": "hn:51136885",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;river_ai_inc&#x2F;status&#x2F;2138699338805301254</a>",
+      "url": "https://river.ai/river-1-base",
       "source": "Hacker News",
-      "score": 182,
-      "comments": 109
-    },
-    {
-      "id": "hn:51133483",
-      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-      "summary": "",
-      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "source": "Hacker News",
-      "score": 270,
-      "comments": 184
-    },
-    {
-      "id": "hn:51129807",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "summary": "",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "source": "Hacker News",
-      "score": 228,
-      "comments": 72
-    },
-    {
-      "id": "hn:51130170",
-      "title": "Claude Sift Beacon Evidence",
-      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a>",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "source": "Hacker News",
-      "score": 1307,
-      "comments": 427
-    },
-    {
-      "id": "hn:51130763",
-      "title": "Tell HN: Happy New Year",
-      "summary": "from sympy import nextprime<p>print(nextprime(2017))",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "source": "Hacker News",
-      "score": 554,
-      "comments": 208
+      "score": 742,
+      "comments": 180
     },
     {
       "id": "lob:0fidy2",
@@ -99,51 +54,20 @@
       "summary": "<p>I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs",
       "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
       "source": "Lobste.rs",
-      "score": 32,
-      "comments": 14,
+      "score": 47,
+      "comments": 22,
       "tags": [
         "law"
       ]
     },
     {
-      "id": "lob:iylyjo",
-      "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
-      "summary": "",
-      "url": "https://gleam.run/news/banning-zerover-and-verifying-semver/",
-      "source": "Lobste.rs",
-      "score": 99,
-      "comments": 16,
-      "tags": [
-        "gleam",
-        "release"
-      ]
-    },
-    {
-      "id": "hn:51131787",
-      "title": "Performance Prompts",
-      "summary": "",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "id": "hn:51134890",
+      "title": "Claude Sift Beacon Evidence",
+      "summary": "<a href=\"https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340\" rel=\"nofollow\">https:&#x2F;&#x2F;x.com&#x2F;DavidRBellamy&#x2F;status&#x2F;2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
-      "score": 224,
-      "comments": 36
-    },
-    {
-      "id": "hn:51133629",
-      "title": "Niri 26.12 Released",
-      "summary": "",
-      "url": "https://lwn.net/Articles/1117144/",
-      "source": "Hacker News",
-      "score": 124,
-      "comments": 67
-    },
-    {
-      "id": "hn:51132740",
-      "title": "9,502 programming languages in one self-reproducing loop",
-      "summary": "",
-      "url": "https://ghuntley.com/quine/",
-      "source": "Hacker News",
-      "score": 131,
-      "comments": 90
+      "score": 792,
+      "comments": 599
     },
     {
       "id": "lob:xgv2np",
@@ -151,8 +75,8 @@
       "summary": "",
       "url": "https://roblillack.net/write-html-email",
       "source": "Lobste.rs",
-      "score": 25,
-      "comments": 25,
+      "score": 40,
+      "comments": 40,
       "tags": [
         "a11y",
         "email",
@@ -160,59 +84,110 @@
       ]
     },
     {
+      "id": "lob:qudndk",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "summary": "",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "source": "Lobste.rs",
+      "score": 31,
+      "comments": 17,
+      "tags": [
+        "cryptography",
+        "security"
+      ]
+    },
+    {
+      "id": "lob:ejjfrn",
+      "title": "The Mac I Want is Linux",
+      "summary": "",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
+      "source": "Lobste.rs",
+      "score": 31,
+      "comments": 9,
+      "tags": [
+        "linux",
+        "mac"
+      ]
+    },
+    {
+      "id": "arxiv:2612.51113v1",
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading ri",
+      "url": "https://arxiv.org/abs/2612.51113v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "arxiv_id": "2612.51113v1"
+    },
+    {
+      "id": "arxiv:2612.51096v1",
+      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
+      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential r",
+      "url": "https://arxiv.org/abs/2612.51096v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.51096v1"
+    },
+    {
       "id": "lob:qx84tq",
       "title": "I just stole $960 from the lemmy.1095.me spambots",
       "summary": "",
       "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
       "source": "Lobste.rs",
-      "score": 93,
+      "score": 105,
       "comments": 6,
       "tags": [
         "security"
       ]
     },
     {
-      "id": "hn:51134890",
-      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
-      "summary": "",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "id": "hn:51139625",
+      "title": "Open Problems in History",
+      "summary": "The list is at <a href=\"https:&#x2F;&#x2F;historyproblems.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;historyproblems.com&#x2F;</a>",
+      "url": "https://historyproblems.com/about",
       "source": "Hacker News",
-      "score": 158,
+      "score": 135,
+      "comments": 40
+    },
+    {
+      "id": "hn:51137492",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "summary": "",
+      "url": "https://thelastshelf.org/",
+      "source": "Hacker News",
+      "score": 142,
       "comments": 17
     },
     {
-      "id": "hn:51103500",
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "summary": "",
-      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "source": "Hacker News",
-      "score": 88,
-      "comments": 62
-    },
-    {
-      "id": "lob:oycu6b",
-      "title": "How to install Anubis on SteamOS",
-      "summary": "",
-      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
-      "source": "Lobste.rs",
-      "score": 28,
-      "comments": 3,
-      "tags": [
-        "devops",
-        "linux"
-      ]
-    },
-    {
-      "id": "arxiv:2612.49111v1",
-      "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-      "summary": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetti",
-      "url": "https://arxiv.org/abs/2612.49111v1",
+      "id": "arxiv:2612.51184v1",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation",
+      "url": "https://arxiv.org/abs/2612.51184v1",
       "source": "ArXiv",
       "categories": [
-        "cs.LG",
+        "cs.AI",
         "cs.CL"
       ],
-      "arxiv_id": "2612.49111v1"
+      "arxiv_id": "2612.51184v1"
+    },
+    {
+      "id": "arxiv:2612.51117v1",
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accurac",
+      "url": "https://arxiv.org/abs/2612.51117v1",
+      "source": "ArXiv",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "arxiv_id": "2612.51117v1"
     },
     {
       "id": "rss:b4bf72dcfd",
@@ -229,6 +204,52 @@
       "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
       "source": "Tech RSS",
       "score": 0
+    },
+    {
+      "id": "hn:51140829",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "summary": "",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "source": "Hacker News",
+      "score": 82,
+      "comments": 31
+    },
+    {
+      "id": "lob:wmwpyr",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "summary": "",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": "Lobste.rs",
+      "score": 19,
+      "comments": 4,
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "id": "lob:ousfca",
+      "title": "permacomputing 101 (2025)",
+      "summary": "",
+      "url": "https://100r.co/site/permacomputing_101.html",
+      "source": "Lobste.rs",
+      "score": 38,
+      "comments": 1,
+      "tags": [
+        "philosophy"
+      ]
+    },
+    {
+      "id": "lob:szojpw",
+      "title": "Lobsters Interview with Doug Moen",
+      "summary": "<p><a href=\"https://lobste.rs/~doug-moen\" rel=\"ugc\">@doug-moen</a> created <a href=\"https://curv3d.org/\" rel=\"ugc\">Curv</a> to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed:</p>\n<ul>\n<l",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "source": "Lobste.rs",
+      "score": 24,
+      "comments": 6,
+      "tags": [
+        "interview",
+        "person"
+      ]
     }
   ],
   "ai_curated": true
