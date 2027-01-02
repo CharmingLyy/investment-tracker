@@ -1,52 +1,73 @@
 {
   "date": "2027-01-02",
-  "update_time": "2027-01-01 19:33:39",
+  "update_time": "2027-01-02 05:32:27",
   "candidate_count": 20,
-  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2027-01-02\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 ZeroTier 遭零日漏洞攻破，官方急令用户重建网络 (来源: Tech RSS / The Hacker News)\n- **核心干货**：虚拟组网服务商 ZeroTier 披露了一起安全入侵事件，攻击者疑似利用其 Legacy Central 平台的一个零日漏洞，在 2026 年 12 月 18 日至 22 日期间非法访问了内部系统。官方已紧急要求用户重建网络，这意味着你的私有网络拓扑、密钥和节点配置可能已暴露在风险之中。\n- **毒舌/硬核点评**：一家卖\"零信任组网\"的公司自己被零日打穿，这讽刺程度堪比健身教练猝死在跑步机上。用 ZeroTier 搭内网的朋友，别犹豫了，重建网络比重建信任便宜得多。\n- **🔗 传送门**：[点击直达原链接](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)\n\n---\n\n### 2. 📌 The Last Shelf：去中心化\"安娜档案\"的续命计划 (来源: Hacker News | 986 分)\n- **核心干货**：Anna's Archive（全球最大的影子图书馆）推出去中心化项目 The Last Shelf，旨在通过分布式架构将海量图书资源从单点依赖中解放出来。在版权围剿和域名封杀愈演愈烈的背景下，这是知识自由存取的一次架构级反击——把\"图书馆\"变成杀不死的协议，而非容易被拔管的服务器。\n- **毒舌/硬核点评**：出版社追杀了这么多年，终于逼出了一个\"删不掉\"的版本。这告诉我们一个朴素的道理：中心化的一切都会被关停，除了 BitTorrent 和人类的盗版欲望。\n- **🔗 传送门**：[点击直达原链接](https://thelastshelf.org/)\n\n---\n\n### 3. 📌 ChatGPT 桌面端被曝\"关掉开关照样上传代码\" (来源: Lobste.rs)\n- **核心干货**：有研究者发现，ChatGPT 桌面客户端即便用户手动关闭了\"训练数据\"和\"分析\"选项，仍会悄悄上传本地代码文件。换句话说，那个隐私开关更像是个安慰剂按钮——UI 上关了，数据管道没关。对每天把公司代码库喂给 AI 的开发者来说，这不是小 bug，是合规炸弹。\n- **毒舌/硬核点评**：隐私开关的设计哲学大概是\"你可以选择不看，但我们照传不误\"。建议把\"关闭训练数据\"改名为\"关闭你的心理负担\"，至少诚实一点。\n- **🔗 传送门**：[点击直达原链接](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"AI 不会取代你，但一个关不掉上传开关的桌面客户端会——真正危险的不是机器变聪明，而是你连它在干什么都不知道。\"",
+  "briefing_markdown": "# 🗞️ 每日硬核情报简报 | 2027-01-02\n\n> 💡 *\"用最毒舌的视角，看最前沿的科技。\"*\n\n---\n\n### 1. 📌 TRELLIS.3 — 微软把 3D 生成卷成了基础设施 (来源: GitHub/HN)\n- **核心干货**：微软开源了 TRELLIS.3，新一代 3D 资产生成模型，能从单张图片或文本直接产出高质量、可编辑的 3D 网格。HN 750 分、243 条评论，热度碾压当日所有条目——这不是 Demo 玩具，是冲着游戏、影视、电商 3D 内容管线去的生产级工具。\n- **毒舌/硬核点评**：3D 建模师别急着转行，但\"三天出一套场景资产\"的外包公司可以先开始写遗书了。开源 + 微软背书，这波是把 3D 生成的门槛直接焊死在地板上。\n- **🔗 传送门**：[点击直达原链接](https://microsoft.github.io/TRELLIS.3/)\n\n---\n\n### 2. 📌 Vim 漏洞：打开一个文本文件就能执行任意命令 (来源: Hacker News)\n- **核心干货**：Vim 披露高危安全漏洞（GHSA-f7c2-f595-5frh），攻击者构造恶意文本文件，受害者用 Vim 打开即可触发 Linux/macOS 上的命令执行。Vim 是服务器、CI 环境、开发机的标配，影响面覆盖几乎所有后端工程师的日常。\n- **毒舌/硬核点评**：你花十年练就的 `:wq` 肌肉记忆，可能不如一个精心构造的 `.txt` 值钱。赶紧打补丁——毕竟\"用 Vim 的人不需要 IDE，但需要防火墙\"。\n- **🔗 传送门**：[点击直达原链接](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)\n\n---\n\n### 3. 📌 Ask HN：大家都在用什么工具避免被 AI 厂商\"锁死\"？ (来源: Hacker News)\n- **核心干货**：HN 422 分、380 条评论的年度级讨论。背景是 Anthropic 近期\"翻车\"（fall from grace），让大量团队意识到把业务基础设施押在单一 AI 供应商上是战略级风险。帖子里在盘点多模型路由、本地推理、抽象层封装等反锁定方案。\n- **毒舌/硬核点评**：2026 年最贵的一课不是模型不够强，而是你把身家性命交给了一个随时改价的 API。所谓\"AI 原生公司\"，一半是原生，一半是裸奔。\n- **🔗 传送门**：[点击直达原链接](https://news.ycombinator.com/item?id=51147014)\n\n---\n\n### 🗣️ 今日顶男金句\n> \"真正的技术护城河，不是你接入了哪个模型，而是模型涨价十倍时你还能笑着切换。\"",
   "briefing_items": [
     {
-      "title": "ZeroTier 遭零日漏洞攻破，官方急令用户重建网络",
-      "source": "Tech RSS / The Hacker News",
-      "summary": "虚拟组网服务商 ZeroTier 披露了一起安全入侵事件，攻击者疑似利用其 Legacy Central 平台的一个零日漏洞，在 2026 年 12 月 18 日至 22 日期间非法访问了内部系统。官方已紧急要求用户重建网络，这意味着你的私有网络拓扑、密钥和节点配置可能已暴露在风险之中。",
-      "commentary": "一家卖\"零信任组网\"的公司自己被零日打穿，这讽刺程度堪比健身教练猝死在跑步机上。用 ZeroTier 搭内网的朋友，别犹豫了，重建网络比重建信任便宜得多。",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+      "title": "TRELLIS.3 — 微软把 3D 生成卷成了基础设施",
+      "source": "GitHub/HN",
+      "summary": "微软开源了 TRELLIS.3，新一代 3D 资产生成模型，能从单张图片或文本直接产出高质量、可编辑的 3D 网格。HN 750 分、243 条评论，热度碾压当日所有条目——这不是 Demo 玩具，是冲着游戏、影视、电商 3D 内容管线去的生产级工具。",
+      "commentary": "3D 建模师别急着转行，但\"三天出一套场景资产\"的外包公司可以先开始写遗书了。开源 + 微软背书，这波是把 3D 生成的门槛直接焊死在地板上。",
+      "url": "https://microsoft.github.io/TRELLIS.3/"
     },
     {
-      "title": "The Last Shelf：去中心化\"安娜档案\"的续命计划",
-      "source": "Hacker News | 986 分",
-      "summary": "Anna's Archive（全球最大的影子图书馆）推出去中心化项目 The Last Shelf，旨在通过分布式架构将海量图书资源从单点依赖中解放出来。在版权围剿和域名封杀愈演愈烈的背景下，这是知识自由存取的一次架构级反击——把\"图书馆\"变成杀不死的协议，而非容易被拔管的服务器。",
-      "commentary": "出版社追杀了这么多年，终于逼出了一个\"删不掉\"的版本。这告诉我们一个朴素的道理：中心化的一切都会被关停，除了 BitTorrent 和人类的盗版欲望。",
-      "url": "https://thelastshelf.org/"
+      "title": "Vim 漏洞：打开一个文本文件就能执行任意命令",
+      "source": "Hacker News",
+      "summary": "Vim 披露高危安全漏洞（GHSA-f7c2-f595-5frh），攻击者构造恶意文本文件，受害者用 Vim 打开即可触发 Linux/macOS 上的命令执行。Vim 是服务器、CI 环境、开发机的标配，影响面覆盖几乎所有后端工程师的日常。",
+      "commentary": "你花十年练就的 `:wq` 肌肉记忆，可能不如一个精心构造的 `.txt` 值钱。赶紧打补丁——毕竟\"用 Vim 的人不需要 IDE，但需要防火墙\"。",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh"
     },
     {
-      "title": "ChatGPT 桌面端被曝\"关掉开关照样上传代码\"",
-      "source": "Lobste.rs",
-      "summary": "有研究者发现，ChatGPT 桌面客户端即便用户手动关闭了\"训练数据\"和\"分析\"选项，仍会悄悄上传本地代码文件。换句话说，那个隐私开关更像是个安慰剂按钮——UI 上关了，数据管道没关。对每天把公司代码库喂给 AI 的开发者来说，这不是小 bug，是合规炸弹。",
-      "commentary": "隐私开关的设计哲学大概是\"你可以选择不看，但我们照传不误\"。建议把\"关闭训练数据\"改名为\"关闭你的心理负担\"，至少诚实一点。",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      "title": "Ask HN：大家都在用什么工具避免被 AI 厂商\"锁死\"？",
+      "source": "Hacker News",
+      "summary": "HN 422 分、380 条评论的年度级讨论。背景是 Anthropic 近期\"翻车\"（fall from grace），让大量团队意识到把业务基础设施押在单一 AI 供应商上是战略级风险。帖子里在盘点多模型路由、本地推理、抽象层封装等反锁定方案。",
+      "commentary": "2026 年最贵的一课不是模型不够强，而是你把身家性命交给了一个随时改价的 API。所谓\"AI 原生公司\"，一半是原生，一半是裸奔。",
+      "url": "https://news.ycombinator.com/item?id=51147014"
     },
     {
-      "quote": "\"AI 不会取代你，但一个关不掉上传开关的桌面客户端会——真正危险的不是机器变聪明，而是你连它在干什么都不知道。\""
+      "quote": "\"真正的技术护城河，不是你接入了哪个模型，而是模型涨价十倍时你还能笑着切换。\""
     }
   ],
   "candidates": [
     {
-      "id": "hn:51146184",
-      "title": "localhost has automatic subdomains",
-      "summary": "",
-      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "id": "hn:51092557",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "summary": "<a href=\"https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets-a-crafted-text-file-run-commands-when-opened&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bleepingcomputer.com&#x2F;news&#x2F;security&#x2F;vim-flaw-lets...</a>",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
       "source": "Hacker News",
-      "score": 676,
-      "comments": 146
+      "score": 187,
+      "comments": 48
     },
     {
-      "id": "hn:51146328",
-      "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "Last time I posted this, 11\nmonths ago: https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=46796779",
-      "url": "https://news.ycombinator.com/item?id=51146328",
+      "id": "hn:51147014",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "summary": "If 2026 has taught us anything, it&#x27;s that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic&#x27;s recent fall from grace people are also re-learning that relying on a single vendo",
+      "url": "https://news.ycombinator.com/item?id=51147014",
       "source": "Hacker News",
-      "score": 165,
-      "comments": 365
+      "score": 422,
+      "comments": 380
+    },
+    {
+      "id": "lob:y8xygr",
+      "title": "Agents Don’t Hallucinate",
+      "summary": "<p>I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful.</p>\n",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "source": "Lobste.rs",
+      "score": 64,
+      "comments": 35,
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "id": "hn:51146566",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "summary": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my &quot;retirement plan&quot; except I was able to do it before I retired...<p>AI Disclaimer: site was written with heavy AI assistance (<a href=\"https:&#x2F;&#",
+      "url": "https://ooopsie.dev/",
+      "source": "Hacker News",
+      "score": 203,
+      "comments": 99
     },
     {
       "id": "hn:51147917",
@@ -54,38 +75,26 @@
       "summary": "",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "source": "Hacker News",
-      "score": 203,
-      "comments": 223
+      "score": 542,
+      "comments": 486
     },
     {
-      "id": "hn:51137492",
-      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "id": "hn:51151577",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
       "summary": "",
-      "url": "https://thelastshelf.org/",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
       "source": "Hacker News",
-      "score": 986,
-      "comments": 213
+      "score": 197,
+      "comments": 63
     },
     {
-      "id": "hn:51143406",
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "id": "hn:51155182",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
       "summary": "",
-      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
       "source": "Hacker News",
-      "score": 536,
-      "comments": 183
-    },
-    {
-      "id": "lob:0fidy2",
-      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
-      "summary": "<p>I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "source": "Lobste.rs",
-      "score": 52,
-      "comments": 25,
-      "tags": [
-        "law"
-      ]
+      "score": 193,
+      "comments": 105
     },
     {
       "id": "hn:51148915",
@@ -93,8 +102,8 @@
       "summary": "",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "source": "Hacker News",
-      "score": 273,
-      "comments": 102
+      "score": 750,
+      "comments": 243
     },
     {
       "id": "lob:ejjfrn",
@@ -102,12 +111,21 @@
       "summary": "",
       "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
       "source": "Lobste.rs",
-      "score": 79,
-      "comments": 30,
+      "score": 96,
+      "comments": 42,
       "tags": [
         "linux",
         "mac"
       ]
+    },
+    {
+      "id": "hn:51155532",
+      "title": "Stewart Brand has died",
+      "summary": "<a href=\"https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-brand-dead.html\" rel=\"nofollow\">https:&#x2F;&#x2F;unwall.app&#x2F;www.nytimes.com&#x2F;2027&#x2F;01&#x2F;01&#x2F;us&#x2F;stewart-bra...</a>, <a href=\"https:&#x2F;&#x2F;archive.ph&#x2F;U14RQ\" rel",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "source": "Hacker News",
+      "score": 253,
+      "comments": 41
     },
     {
       "id": "lob:xgv2np",
@@ -115,8 +133,8 @@
       "summary": "",
       "url": "https://roblillack.net/write-html-email",
       "source": "Lobste.rs",
-      "score": 49,
-      "comments": 47,
+      "score": 54,
+      "comments": 50,
       "tags": [
         "a11y",
         "email",
@@ -129,58 +147,21 @@
       "summary": "",
       "url": "https://just-use-rsa-4096-and-stop-caring.com/",
       "source": "Lobste.rs",
-      "score": 49,
-      "comments": 30,
+      "score": 55,
+      "comments": 33,
       "tags": [
         "cryptography",
         "security"
       ]
     },
     {
-      "id": "lob:wmwpyr",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "id": "hn:51152038",
+      "title": "Detecting speech without AI in just 18 KiB of C",
       "summary": "",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "source": "Lobste.rs",
-      "score": 27,
-      "comments": 12,
-      "tags": [
-        "security"
-      ]
-    },
-    {
-      "id": "arxiv:2612.51113v1",
-      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
-      "summary": "Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading ri",
-      "url": "https://arxiv.org/abs/2612.51113v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.51113v1"
-    },
-    {
-      "id": "arxiv:2612.51096v1",
-      "title": "Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer",
-      "summary": "Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential r",
-      "url": "https://arxiv.org/abs/2612.51096v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.51096v1"
-    },
-    {
-      "id": "hn:51148557",
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "summary": "",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "url": "https://arxiv.org/abs/2612.49265",
       "source": "Hacker News",
-      "score": 128,
-      "comments": 34
+      "score": 183,
+      "comments": 31
     },
     {
       "id": "lob:wptag8",
@@ -188,12 +169,21 @@
       "summary": "",
       "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/",
       "source": "Lobste.rs",
-      "score": 14,
-      "comments": 22,
+      "score": 24,
+      "comments": 28,
       "tags": [
         "culture",
         "programming"
       ]
+    },
+    {
+      "id": "hn:51154827",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "summary": "",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "Hacker News",
+      "score": 135,
+      "comments": 59
     },
     {
       "id": "lob:3lymhc",
@@ -201,7 +191,7 @@
       "summary": "<p>Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress.  Here he demo's hardware 3d acceleration and the ability to play ioquake3.</p>\n",
       "url": "https://mstdn.ca/@jmcneill/117878391142282560",
       "source": "Lobste.rs",
-      "score": 38,
+      "score": 39,
       "comments": 4,
       "tags": [
         "graphics",
@@ -209,44 +199,39 @@
       ]
     },
     {
-      "id": "hn:51147592",
-      "title": "Public Domain Day 2027 in Literature",
-      "summary": "",
-      "url": "https://standardebooks.org/blog/public-domain-day-2027",
-      "source": "Hacker News",
-      "score": 125,
-      "comments": 26
-    },
-    {
-      "id": "arxiv:2612.51184v1",
-      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
-      "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation",
-      "url": "https://arxiv.org/abs/2612.51184v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.AI",
-        "cs.CL"
-      ],
-      "arxiv_id": "2612.51184v1"
-    },
-    {
-      "id": "arxiv:2612.51117v1",
-      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
-      "summary": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accurac",
-      "url": "https://arxiv.org/abs/2612.51117v1",
-      "source": "ArXiv",
-      "categories": [
-        "cs.CL",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "arxiv_id": "2612.51117v1"
-    },
-    {
       "id": "rss:b4bf72dcfd",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.\n\nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted i",
       "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "lob:zremyf",
+      "title": "What are you doing this weekend?",
+      "summary": "<p>Feel free to tell what you plan on doing this weekend and even ask for help or feedback.</p>\n<p>Please keep in mind it’s more than OK to do nothing at all too!</p>\n",
+      "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+      "source": "Lobste.rs",
+      "score": 14,
+      "comments": 20,
+      "tags": [
+        "ask",
+        "programming"
+      ]
+    },
+    {
+      "id": "rss:2d20377173",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.\n\n\"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and",
+      "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "Tech RSS",
+      "score": 0
+    },
+    {
+      "id": "rss:cdbf53389c",
+      "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+      "summary": "Plus other end-of-year releases from EndeavourOS, Kali Linux, Salix, Zorin OS, and more",
+      "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
       "source": "Tech RSS",
       "score": 0
     }
